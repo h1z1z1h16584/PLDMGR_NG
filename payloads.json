@@ -675,19 +675,19 @@
       "release_notes": "Added support for older firmwares. Now supports 3.XX to 13.XX using wobkot. Runs under 4 seconds.\r\n\r\n"
     },
     {
-      "id": "ps5upload-ps5upload-13.0.2",
+      "id": "ps5upload-ps5upload-13.0.3",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.2_v13.0.2.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.2_v13.0.2.elf",
+      "filename": "ps5upload-13.0.3_v13.0.3.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.3_v13.0.3.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.2/ps5upload-13.0.2.elf",
-      "description": "v13.0.2 by phantomptr",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.3/ps5upload-13.0.3.elf",
+      "description": "v13.0.3 by phantomptr",
       "last_update": "2026-11-28",
-      "version": "v13.0.2",
+      "version": "v13.0.3",
       "author": "phantomptr",
       "category": "Networking & Servers",
-      "checksum": "50af546cdb423c4db816e04d9cf360183fe56948ad5d7a90b208a273a11d0309",
-      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.2-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.2-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.2-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.2-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.2-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.2-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.2-android.apk` (older 32-bit phones: `PS5Upload-13.0.2-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.2-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.2-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Play Rooms: who is a friend is checked, not claimed.** When you let someone in from your invite, their device keeps a secret pass from your PS5Upload. Only a device that shows that pass is marked \"Played with you before\" on its ask (with when and which game, when known). Everyone else who finds your room by themselves is marked \"New here\", and someone using a friend's name without the pass is marked \"Not the <name> you played with\". The marks show wherever you answer an ask: the app, the web UI, over the picture and in PS5Upload Play. Friends joining from a browser or the app get a pass now too (it was PS5Upload Play only).\n- A friend's pass no longer lets them straight into a room that was closed: when Play again opens your room for them, you are always asked.\n- **Your name in rooms.** A room's default name used your computer's name (\"DESKTOP-4F2A1C's room\", \"Android device's room\"). It now uses your name: set \"Your name\" where you create a room. Until you do, PS5Upload uses the owner's name when your computer's name has one, or else a friendly name that stays the same on that install. Guests see you under that name too.\n- **Room settings stay.** \"Create a Play Room\" now opens with your last room's set..."
+      "checksum": "541fb8d90cfab80b710f7f6fc3674c1619e2d7581f49bd566d5a236904615ec0",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.3-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.3-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.3-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.3-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.3-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.3-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.3-android.apk` (older 32-bit phones: `PS5Upload-13.0.3-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.3-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.3-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Saving and importing files:** the app only writes an export (settings, logs, a bug report, a screenshot) to a place you picked in the save dialog or to its own Downloads folder, and only imports a `.json` file you picked. Before, it wrote wherever the page asked.\n- **Shell on the PS5:** `rm -r` and `chmod -R` no longer go into a save, image or drive mounted inside the folder (deleting a folder could empty a mounted save). `find`, `grep -r` and `du` stop after 30 seconds and say so, instead of holding up every other request to the PS5 for as long as they ran.\n- Unpacking a compressed image no longer removes someone else's `.part` file when it stops before it starts (no room, or a place it may not write).\n- **Set up Play: the offline sign-in step waits for the restart (#971, #990).** The sign-in only works after the PS5 restarts, but the step ticked seconds after it ran and the list moved on to \"Allow\" and \"Pair\", which the PS5 then refused (80108b03) with Enable Remote Play still greyed out. The step now stays open and says \"Restart the PS5 now\" until the console has restarted.\n- After pressing Sign in, the app reads back what the sign-in left on the PS5. If nothing appeared, it says so instead of \"ran\"...."
     },
     {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
@@ -765,19 +765,19 @@
       "release_notes": "# PS5 Time & Date Sync by Deckerr97\n\nInitial public release.\n\nA standalone, one-shot PS5 payload that restores the console date and time using public NTP servers. It is designed for consoles whose CMOS/RTC battery no longer retains the clock after a complete shutdown.\n\n## Features\n\n- Automatic NTP date and time synchronization\n- Published Cloudflare numeric fallbacks when PS5 DNS is unavailable\n- Cloudflare, pool.ntp.org, and Google Public NTP hostname fallbacks\n- NTP endpoint, version, mode, stratum, request timestamp, and date validation\n- Clock read-back verification after updating\n- Preserves the configured PS5 timezone\n- One notification per payload execution\n- No application installation or file modification\n- Automatically exits after completion\n\n## Requirements\n\n- Compatible PS5 exploit and ELF payload loader\n- Internet access with outbound UDP port 123\n- An execution environment that permits `settimeofday`\n\nBuilt using a PS5 Payload SDK package containing firmware definitions through 13.60. Actual runtime compatibility depends on the firmware, exploit, loader, and available permissions.\n\n## Acknowledgements\n\nSpecial thanks to **John Törnblom** and every contributor to the [PS5 Payload SDK](https://github.com/ps5-payload-dev/sdk) for creating and maintaining the toolchain that made this payload possible.\n\n## Build verification\n\n- File: `ps5-date-time-sync.elf`\n- Size: 130,240 bytes\n- SHA-256: `91806229803845930B2173174E1AFEADF509E4C171F6396788F929558FAD6849`"
     },
     {
-      "id": "ps5-payload-manager-pldmgr_v0.6.3",
+      "id": "ps5-payload-manager-pldmgr_v0.6.4",
       "name": "ps5-payload-manager",
-      "filename": "pldmgr_v0.6.3.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/pldmgr_v0.6.3.elf",
+      "filename": "pldmgr_v0.6.4.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/pldmgr_v0.6.4.elf",
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
-      "description": "v0.6.3 by itsPLK",
-      "last_update": "2026-10-19",
-      "version": "v0.6.3",
+      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
+      "description": "v0.6.4 by itsPLK",
+      "last_update": "2026-11-28",
+      "version": "v0.6.4",
       "author": "itsPLK",
       "category": "System Utilities",
-      "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4",
-      "release_notes": "## Changelog\r\n\r\n### 🛠️ Bug Fixes\r\n* Hotfix for v0.6.2: fixed emojis not appearing on PS5.\r\n\r\nFull Changelog: https://github.com/itsPLK/ps5-payload-manager/compare/v0.6.2...v0.6.3\r\n\r\n---\r\n\r\n## 📝 How to update\r\nYou do **not** need to manually download or replace your original `pldmgr.elf` file.  \r\nSimply install the update directly within the Payload Manager app (from the repository).  \r\nThe updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new `.elf` file initially. "
+      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
+      "release_notes": "## Changelog\r\n\r\n### 🚀 Features & UX Improvements\r\n* **Go Home After Autoload**: Added an optional **Go Home After Autoload** setting, disabled by default. About 3 seconds after all payloads load successfully, Payload Manager goes to the PS5 home screen and the browser closes. It only applies when Payload Manager opened the browser itself, and the browser stays open if any payload fails or is skipped ([#145](https://github.com/itsPLK/ps5-payload-manager/issues/145)).\r\n* **New Language**:\r\n  * **Hungarian** (thanks to isty1974)\r\n\r\n### 🛠️ Bug Fixes\r\n* **Unreadable Payload Folders**: A single unreadable payload folder (for example on a damaged storage block) no longer empties the payload list, breaks autoload, or makes installs fail with \"Failed to scan installed slots\". Such folders are now skipped and named in the logs ([#151](https://github.com/itsPLK/ps5-payload-manager/issues/151), [#168](https://github.com/itsPLK/ps5-payload-manager/issues/168)).\r\n* **Payloads After elfldr in Autoload**: Payloads launched right after elfldr in the autoload sequence no longer fail with \"0 bytes sent\". Launching elfldr replaces the running loader, and Payload Manager now retries the connection for up to 5 seconds while the new one starts ([#154](https://github.com/itsPLK/ps5-payload-manager/issues/154)).\r\n* **Web Server Health Check**: Payload Manager now checks every few seconds that its web server still responds and restarts it if it doesn't, including when it failed to start earlier. This should fix rare cases where it stayed unreachable, for example after waking from Rest Mode until the network was toggled ([#166](https://github.com/itsPLK/ps5-payload-manager/issues/166)).\r\n* **Wake-up Notification**: Fixed an extra server restart and an \"IP: 0.0.0.0\" notification while the network reconnects after Rest Mode.\r\n* **Updates Pinned in Get Payloads**: Payloads with an available update are pinned to the top of **Get Payloads** again in every sort mode. This was lost in v0.6.0 ([#165](https://github.com/itsPLK/ps5-paylo..."
     },
     {
       "id": "ps5-pkg-manager-pkg-manager_v1.5.1",
