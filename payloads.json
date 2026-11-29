@@ -675,19 +675,19 @@
       "release_notes": "Added support for older firmwares. Now supports 3.XX to 13.XX using wobkot. Runs under 4 seconds.\r\n\r\n"
     },
     {
-      "id": "ps5upload-ps5upload-13.0.4",
+      "id": "ps5upload-ps5upload-13.0.5",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.4_v13.0.4.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.4_v13.0.4.elf",
+      "filename": "ps5upload-13.0.5_v13.0.5.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.5_v13.0.5.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.4/ps5upload-13.0.4.elf",
-      "description": "v13.0.4 by phantomptr",
-      "last_update": "2026-11-28",
-      "version": "v13.0.4",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.5/ps5upload-13.0.5.elf",
+      "description": "v13.0.5 by phantomptr",
+      "last_update": "2026-11-29",
+      "version": "v13.0.5",
       "author": "phantomptr",
       "category": "Networking & Servers",
-      "checksum": "219663b0a24e9a48965c7dcc26aeaac52cd3c89d2ef22614c2cf05e5afa1a9f7",
-      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.4-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.4-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.4-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.4-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.4-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.4-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.4-android.apk` (older 32-bit phones: `PS5Upload-13.0.4-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.4-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.4-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **From another full review of the code:**\n  - Room passwords: a knock waiting its turn can't wait for ever, whatever happens to the one before it.\n  - The Rooms list shows at once from the rooms service while the app's engine is slow to answer (it could sit empty for half a minute).\n  - Instant replay keeps to its memory limit when the PS5 stops sending keyframes (a long session could run out of memory).\n  - Setting the PS5's clock refuses dates that don't exist (31 February became 3 March).\n  - A saved server that could not be written to disk is not kept until the next restart and then lost.\n  - Sync and preview of a folder upload name their PS5 like every other upload, never \"the default one\".\n  - A long game search in Chinese, Japanese, Korean or Cyrillic keeps its filter on the rooms service.\n- **Remove PS5Upload from this PS5:** the helper is asked once more, after you confirm and before anything is deleted, whether it can go ahead. If the removal still stops after the boot copies of the helper were deleted, the message now names the copies that are already gone and says to run the removal again. Before, it only said it couldn't remove.\n- **Imported playlists:** a playlists file from someone else can..."
+      "checksum": "a1be3bf9e3eac3a985f20c4e2b009b1e8ff24febf8f0686a948e6bb2c063126f",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.5-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.5-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.5-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.5-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.5-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.5-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.5-android.apk` (older 32-bit phones: `PS5Upload-13.0.5-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.5-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.5-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Remote Play: a camera that kept turning by itself.** A controller your computer does not recognize is played in the usual layout as a guess. On some of them the right stick's place is taken by a trigger, which rests all the way over, so the camera turned and never stopped; another device your computer lists as a controller could do the same, and your real controller could not stop it. Now such an axis is left out as the right stick after about two seconds. Play › Settings › Controls › Controllers says so and asks you to map the buttons, and shows for each controller what it reports (layout, buttons, each axis), which is also in bug reports. A worn stick that drifts is a different thing: set **Stick dead zones** there.\n- **Minion, games on drives and shares (#1001):**\n  - An update or add-on kept in a subfolder of a game's folder is found now. The scan stopped six folders down, so a package seven folders into a share was missing and nothing said so. It now looks twelve folders down, and tells you when a share has folders deeper than that.\n  - A game, its update and its add-ons are each listed under \"What's here\" as Game, Update or Add-on with their version. An update kept in a \"backport\" folder is..."
     },
     {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
