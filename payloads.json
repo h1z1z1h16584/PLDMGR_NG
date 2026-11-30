@@ -331,19 +331,19 @@
       "release_notes": "- Parallel downloads now use persistent connections and write ranges directly\n  into the temporary file, avoiding a final segment-copy pass. New configurations\n  default to 16 connections, with a single-stream fallback for incompatible hosts.\n- RAR/RAR5 and 7z archive cache downloads use the same parallel engine. Paused\n  downloads resume from checked checkpoints, and paused extraction restarts from\n  the completed cache without downloading again.\n- Completed RAR caches survive password prompts and wrong passwords. UTF-8\n  passwords and retries for legacy encrypted RAR files are handled correctly.\n- Extraction progress now counts bytes across files. Cancellation and\n  finalization are coordinated to avoid committing cancelled work.\n- Archive replacement failures restore the previous destination, stored RAR\n  entries receive CRC checks, and failed format probes clean up their temporary\n  files.\n"
     },
     {
-      "id": "ps5-fpsunlocker-gta6-gtavi.unlockfps_v1.20",
+      "id": "ps5-fpsunlocker-gta6-gtavi.unlockfps_v1.21",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "GTAVI.UnlockFPS_v1.20.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/GTAVI.UnlockFPS_v1.20.elf",
+      "filename": "GTAVI.UnlockFPS_v1.21.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/GTAVI.UnlockFPS_v1.21.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
-      "description": "GTAVI Unlock FPS v1.20 by HSgod",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf",
+      "description": "GTAVI Unlock FPS v1.21 by HSgod",
       "last_update": "2026-11-30",
-      "version": "v1.20",
+      "version": "v1.21",
       "author": "HSgod",
       "category": "Homebrew",
-      "checksum": "62458e07ec2dc84de3fd5aaa96cfa749a0d281f5bdcc1fd60e492db8cbfe88b6",
-      "release_notes": "FPS Unlocker is now better than ever.\r\n\r\n### New Features\r\n- **Built-in HDMI 120 Hz Output Support (Rewritten):**\r\n  - 120 Hz output negotiation (`sceVideoOutIsOutputSupported` / `sceVideoOutConfigureOutput` mode `15`) is now integrated directly into the payload via a lightweight `sceVideoOutOpen` GOT hook — **`ps-patch-system` is no longer required**.\r\n  - Rewritten to target the known `sceVideoOutOpen` GOT slot (`0xa3eaa00`) directly (falling back to scanning only if needed) with read-only RELRO symbol storage (`0xa3eda00`), making it significantly faster than the original method with minimal boot-time freeze.\r\n  - Credits to [illusionyy/ps-patch-system](https://github.com/illusionyy/ps-patch-system) for the original 120 Hz output negotiation method.\r\n- **Automatic Refresh Rate Detection (`refresh_hz=auto`, new default):**\r\n  - Automatically enables HDMI 120 Hz and applies the 120 Hz `sceVideoOutSetFlipRate` dividers (`0x3c` → `0x78`, `0x3d` → `0x79`) only after confirming 120 Hz succeeded, and safely falls back to 60 Hz on 60 Hz displays (preventing the 30 FPS lock when switching between 120 Hz and 60 Hz screens).\r\n  - `refresh_hz=120` remains supported with the same safe 60 Hz fallback; `refresh_hz=60` keeps stock 60 Hz behavior with no `sceVideoOutOpen` hook.\r\n\r\n### Bug Fixes & Improvements\r\n- **Fixed `motion_blur=0` live global update:** Moved the live `MotionBlur` write before the early return in `update_live_globals()` so it still applies when the target FPS is already active.\r\n- **Smarter Boot Polling & Session Handling:**\r\n  - Split `1 ms` fast polling (`pro_highres` / `base_highres` only) from `50 ms` early polling (`120 Hz` and graphics tweaks) to reduce polling overhead.\r\n  - Launching the payload on an already-running GTAVI session cleanly skips 120 Hz dividers instead of locking to 30 FPS, and re-running on a 60 Hz fallback session cleanly reports the active state.\r\n\r\n### Important Notes for Existing Users\r\n- **Remove `ps-patch-system` 120 Hz patch:** If you previously used `ps-patch-syst..."
+      "checksum": "e3ef72d0d9981a6220c27b396803fa93d82827295574e82bc3431cffebd6d748",
+      "release_notes": "### Bug Fixes\r\n\r\n* **Built-in 120 Hz across all PS5 firmwares:** Fixed two startup issues that prevented `refresh_hz=auto` / `120` from activating on base PS5 (Fat/Slim) units and `PPSA38500` builds (`libSceVideoOut symbols not ready` and `.text` cave conflicts). Built-in 120 Hz negotiation now works reliably across **PS5 Fat, Slim, and PS5 Pro** on all supported Title IDs (`PPSA01547`, `PPSA29660`, `PPSA38500`) when connected to a 120 Hz display (and safely falls back to 60 Hz on 60 Hz TVs).\r\n\r\n> **Note:** Make sure **120 Hz Output → Automatic** is enabled in PS5 Settings, remove any old `ps-patch-system` 120 Hz patch, and load the payload **before** starting GTAVI."
     },
     {
       "id": "ps5-linux-loader-ps5-linux-loader",
