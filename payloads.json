@@ -540,6 +540,21 @@
       "release_notes": "**Kstuff Lite 1.11 Beta Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @zecoxao, @flatz, @idlesauce, @buzzer-re, @Al-Azif, @drakmor and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n🔹 Changelog\r\nAdded 13.xx Support\r\nAdded 1.xx/2.xx Support @drakmor \r\nAdded Fpkg Upto 11.40 @drakmor \r\nPerformance tuning @drakmor\r\nPS4 media app support @drakmor\r\nFixed Fpkg For 11.60 @ArkSama \r\nFixed int3 For 13.xx @idlesauce \r\nAdded Misc Kit Stuff\r\n\r\n** @drakmor put alot of work into fpkg so make sure you thank him.. **\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
     },
     {
+      "id": "kstuff-ng-kstuff",
+      "name": "kstuff-ng",
+      "filename": "kstuff_v1.00.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/kstuff_v1.00.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "description": "Kstuff-ng v1.00 by EchoStretch",
+      "last_update": "2026-11-30",
+      "version": "v1.00",
+      "author": "EchoStretch",
+      "category": "Kernel & Exploitation",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "release_notes": "**Kstuff-ng 1.00 Beta Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n🔹 Changelog\r\nNew Kstuff-NG design by @EchoStretch\r\nFPKG support method for firmware 12.00–13.60 by @AsakuraFuuko\r\nIntegrated FPKG support for firmware 12.00–13.60 by @drakmor\r\nCleaned up code by @drakmor\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
+    },
+    {
       "id": "onionhen-onionhen",
       "name": "onionHEN",
       "filename": "OnionHEN_v0.9.0.elf",
@@ -675,19 +690,19 @@
       "release_notes": "Added support for older firmwares. Now supports 3.XX to 13.XX using wobkot. Runs under 4 seconds.\r\n\r\n"
     },
     {
-      "id": "ps5upload-ps5upload-13.0.9",
+      "id": "ps5upload-ps5upload-13.0.10",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.9_v13.0.9.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.9_v13.0.9.elf",
+      "filename": "ps5upload-13.0.10_v13.0.10.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.10_v13.0.10.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.9/ps5upload-13.0.9.elf",
-      "description": "v13.0.9 by phantomptr",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.10/ps5upload-13.0.10.elf",
+      "description": "v13.0.10 by phantomptr",
       "last_update": "2026-11-30",
-      "version": "v13.0.9",
+      "version": "v13.0.10",
       "author": "phantomptr",
       "category": "Networking & Servers",
-      "checksum": "e8c9ad42e763639a7b53b1c3ae3f55f5bbe041a03ecd0e2c9d0c935be01c434c",
-      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.9-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.9-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.9-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.9-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.9-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.9-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.9-android.apk` (older 32-bit phones: `PS5Upload-13.0.9-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.9-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.9-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Minion Games: a backport package kept in a backport folder is listed (#1001).** A backport folder often holds the files laid over the game (`sce_sys`, `fakelib`) and the backported package next to them. The scan listed that folder and stopped there, so the package beside it never showed. It is now listed too, as an update with its Backport tag. Send the helper again after updating, then press Scan.\n- **Minion Games: Scan reads only the place you picked (#1001).** With one share (or this PS5) chosen in \"On drives and shares\", Scan reads only that one instead of every share. With All chosen it reads everything, as before.\n- **Minion Settings: \"Faster copy from network shares (experimental)\" (#1017).** A copy from a share read a piece, wrote it to the PS5, then read the next one, so the network waited while the PS5 wrote. Turned on, the next piece is already read while the last one is written, which can make copies and installs from a share faster. It is new and off by default; turn it off again if a copy stalls or the console misbehaves. Tested on a computer only, not yet on a PS5.\n- **Bug reports include the network share log (#1001, #1017).** The log of Minion's shares (each package a scan could not rea..."
+      "checksum": "1efef2b7784808e5f79e4391df2dbe781eb9127c4bca1c0c9020c82141275b57",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.10-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.10-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.10-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.10-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.10-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.10-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.10-android.apk` (older 32-bit phones: `PS5Upload-13.0.10-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.10-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.10-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **0x80B21104 can mean the install drive is full.** The PS5 installs games to the drive set in its Settings › Storage › Installation location, not to the one with the most room. A large game failed with 0x80B21104 because that drive (an M.2) was short of space, while internal storage had plenty, and the app said the package itself was not accepted. Now, before an install, the app warns when a drive the PS5 can install to has less free space than the game needs (about 1.2 times the package), names that drive and points to the setting. After 0x80B21104 it checks again and, if a drive is short, says so first. The app cannot read which drive the setting picks, so it names every drive that is short. It is a warning: you can still install.\n- **\"Skip files already there (fast)\" skips them again.** Files sent to the PS5 kept the time they were uploaded instead of their own, so the fast check (same size and same time) never matched and every file was sent again. Files now keep their own modified time on the PS5, and a second upload of the same folder skips them. A copy on the PS5 keeps the original's time too. Checked on a PS5 on firmware 13.60. Send the helper again after updating.\n- **Sending anothe..."
     },
     {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
