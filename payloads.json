@@ -627,7 +627,7 @@
       "author": "drakmor",
       "category": "Networking & Servers",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-      "release_notes": "- IPv6 support\r\n- Quiet mode\r\n- Yandex.DNS fix (remove old nanodns.ini)\r\n\r\nFW PS5 1.00-13.60, PS4 1.00-13.52 "
+      "release_notes": "- IPv6 support\r\n- Quiet mode\r\n- Yandex.DNS fix (remove old nanodns.ini)\r\n\r\nFW PS5 1.00-13.60, PS4 1.00-14.02 "
     },
     {
       "id": "ps5-web-file-manager-web-file-mgr-v1.15",
