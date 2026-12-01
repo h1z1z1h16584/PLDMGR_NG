@@ -612,7 +612,7 @@
       "author": "drakmor",
       "category": "Networking & Servers",
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-      "release_notes": "- Added LOWER and UPPER commands to recursively change the case of file, directory, and symlink names. The server checks for name collisions before renaming; STOP can cancel the operation.\r\n- Added a virtual /proc directory on PS5 for browsing process lists and details over FTP. DELE /proc/<pid> terminates a process with SIGKILL.\r\n- Added SELF decryption support for PS5 firmware 13.00, 13.20, 13.40, 13.42, and 13.60.\r\n- PS4 support up to 13.52, PS5 up to 13.60"
+      "release_notes": "- Added LOWER and UPPER commands to recursively change the case of file, directory, and symlink names. The server checks for name collisions before renaming; STOP can cancel the operation.\r\n- Added a virtual /proc directory on PS5 for browsing process lists and details over FTP. DELE /proc/<pid> terminates a process with SIGKILL.\r\n- Added SELF decryption support for PS5 firmware 13.00, 13.20, 13.40, 13.42, and 13.60.\r\n- PS4 support up to 13.52, PS5 up to 14.02"
     },
     {
       "id": "nanodns-nanodns",
