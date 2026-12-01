@@ -331,19 +331,19 @@
       "release_notes": "- Parallel downloads now use persistent connections and write ranges directly\n  into the temporary file, avoiding a final segment-copy pass. New configurations\n  default to 16 connections, with a single-stream fallback for incompatible hosts.\n- RAR/RAR5 and 7z archive cache downloads use the same parallel engine. Paused\n  downloads resume from checked checkpoints, and paused extraction restarts from\n  the completed cache without downloading again.\n- Completed RAR caches survive password prompts and wrong passwords. UTF-8\n  passwords and retries for legacy encrypted RAR files are handled correctly.\n- Extraction progress now counts bytes across files. Cancellation and\n  finalization are coordinated to avoid committing cancelled work.\n- Archive replacement failures restore the previous destination, stored RAR\n  entries receive CRC checks, and failed format probes clean up their temporary\n  files.\n"
     },
     {
-      "id": "ps5-fpsunlocker-gta6-gtavi.unlockfps_v1.21",
+      "id": "ps5-fpsunlocker-gta6-gtavi.unlockfps_v1.30",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "GTAVI.UnlockFPS_v1.21.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/GTAVI.UnlockFPS_v1.21.elf",
+      "filename": "GTAVI.UnlockFPS_v1.30.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/GTAVI.UnlockFPS_v1.30.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf",
-      "description": "GTAVI Unlock FPS v1.21 by HSgod",
-      "last_update": "2026-11-30",
-      "version": "v1.21",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "description": "GTAVI Unlock FPS v1.30 by HSgod",
+      "last_update": "2026-12-01",
+      "version": "v1.30",
       "author": "HSgod",
       "category": "Homebrew",
-      "checksum": "e3ef72d0d9981a6220c27b396803fa93d82827295574e82bc3431cffebd6d748",
-      "release_notes": "### Bug Fixes\r\n\r\n* **Built-in 120 Hz across all PS5 firmwares:** Fixed two startup issues that prevented `refresh_hz=auto` / `120` from activating on base PS5 (Fat/Slim) units and `PPSA38500` builds (`libSceVideoOut symbols not ready` and `.text` cave conflicts). Built-in 120 Hz negotiation now works reliably across **PS5 Fat, Slim, and PS5 Pro** on all supported Title IDs (`PPSA01547`, `PPSA29660`, `PPSA38500`) when connected to a 120 Hz display (and safely falls back to 60 Hz on 60 Hz TVs).\r\n\r\n> **Note:** Make sure **120 Hz Output → Automatic** is enabled in PS5 Settings, remove any old `ps-patch-system` 120 Hz patch, and load the payload **before** starting GTAVI."
+      "checksum": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0",
+      "release_notes": "This release introduces **experimental Frame Generation** directly on PS5, allowing you to double your base framerate (**30 → 60 FPS** or **40 → 80 FPS**) on 60 Hz and 120 Hz displays.\n\n### How is this different from other Frame Generation tools?\n* **Zero input lag:** Traditional Frame Generation (like Lossless Scaling) has to hold back a real frame so it can blend between two frames, which adds noticeable input delay. This implementation predicts the in-between frame forward, so real frames are displayed immediately — keeping controller responsiveness identical to native FPS.\n* **100% native on PS5:** Everything runs directly on the PS5 GPU. You don't need a PC, capture card, or any external streaming app.\n* **Uses real game motion data:** Instead of guessing pixels from the final image, it reads the game's own motion data. That means cleaner motion, far less \"wobbly/jelly\" distortion, and protected static HUD areas (minimap and top bar).\n* **Brings 30 FPS into PS5 VRR range:** Running `30 → 60 FPS` outputs real 60 frames per second to the display, putting the game inside the PS5's 48–120 Hz VRR window.\n\n### Recommended Settings\n* **For 120 Hz displays (40 → 80 FPS):** `fps=40`, `res_pct=50` (or `55`), `hz=auto`, `mb=0`, `fg=1`\n* **For 60 Hz / 120 Hz displays (30 → 60 FPS):** `fps=30`, `res_pct=60`, `hz=auto`, `mb=0`, `fg=1`\n\n*(Turning Motion Blur off with `mb=0` is strongly recommended for the cleanest image.)*\n\n### Experimental Status & Known Limitations\nFrame Generation is still **experimental**:\n* Occasional distortion or slight ghosting can still happen during fast camera movement, especially on semi-transparent pop-up prompts in the middle of the screen (e.g., car interaction prompts).\n* In very heavy scenes (bridges, dense traffic), if the GPU hits 100%, Frame Generation temporarily steps aside and drops to base FPS to avoid visual glitches. Lowering `res_pct` (e.g., to `50`) helps keep it locked.\n\n### Found a bug or glitch?\nPlease report it via **GitHub Issues** or on **Discord** — an..."
     },
     {
       "id": "ps5-linux-loader-ps5-linux-loader",
