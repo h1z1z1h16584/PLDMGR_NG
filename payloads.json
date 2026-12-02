@@ -542,17 +542,17 @@
     {
       "id": "kstuff-ng-kstuff",
       "name": "kstuff-ng",
-      "filename": "kstuff_v1.01.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/kstuff_v1.01.elf",
+      "filename": "kstuff_v1.02.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/kstuff_v1.02.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.01/kstuff.elf",
-      "description": "Kstuff-ng v1.01 by EchoStretch",
-      "last_update": "2026-11-30",
-      "version": "v1.01",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "description": "Kstuff-ng v1.02 by EchoStretch",
+      "last_update": "2026-12-02",
+      "version": "v1.02",
       "author": "EchoStretch",
       "category": "Kernel & Exploitation",
-      "checksum": "44eccc2eb8e7869f5d89bb0092970ba1ef9aa0a66f7d31c46c68ba533b69a44c",
-      "release_notes": "**Kstuff-ng 1.01 Beta Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n🔹 Changelog\r\n- Improved FPKG installation reliability, including MDSR stabilization and GET_BACKTRACE response handling.\r\n- Fixed repeated FPKG installation attempts on 12.xx firmware.\r\n- Optimized PFS AES-XTS reads and HMAC processing.\r\n- Reduced repeated memory mappings during SELF loading and chained crypto requests.\r\n- Added automated release builds, CodeQL checks, and pinned crypto library submodules.\r\n\r\n\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
+      "release_notes": "**Kstuff-ng 1.02 Beta Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n🔹 Changelog\r\n- Added Devkit/Testkit support\r\n- Fixed a regression in SELF launching from version 1.01\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
     },
     {
       "id": "onionhen-onionhen",
@@ -690,19 +690,19 @@
       "release_notes": "Added support for older firmwares. Now supports 3.XX to 13.XX using wobkot. Runs under 4 seconds.\r\n\r\n"
     },
     {
-      "id": "ps5upload-ps5upload-13.0.16",
+      "id": "ps5upload-ps5upload-13.0.17",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.16_v13.0.16.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.16_v13.0.16.elf",
+      "filename": "ps5upload-13.0.17_v13.0.17.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.17_v13.0.17.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
-      "description": "v13.0.16 by phantomptr",
-      "last_update": "2026-12-01",
-      "version": "v13.0.16",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf",
+      "description": "v13.0.17 by phantomptr",
+      "last_update": "2026-12-02",
+      "version": "v13.0.17",
       "author": "phantomptr",
       "category": "Networking & Servers",
-      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60",
-      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.16-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.16-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.16-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.16-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.16-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.16-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.16-android.apk` (older 32-bit phones: `PS5Upload-13.0.16-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.16-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.16-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **The install queue shows free space on every drive a game can install to (#1042).** Upload & Install showed \"free on internal storage\" next to your installs even when the PS5 installs games to its M.2 drive, so a Stream & Install that went to the M.2 drive showed the wrong drive's space. The PS5 installs to the drive set in its Settings › Storage › Installation location, which PS5Upload can't read, so the queue now names each drive with its free space (for example \"Internal storage (80 GB free), M.2 drive (900 GB free)\") and says which drives the installs won't fit on. This is the same check each install already makes before it starts.\n- **Closing the window keeps PS5Upload running in the menu bar or tray again.** Since 13.0.0, with \"Keep running in the menu bar when the window is closed\" (or \"Close to the system tray\") on, the red close button quit the whole app and the icon went away. Closing now hides the window, and on a Mac its Dock icon too, as the setting says; Show from the icon brings it back, and Quit there (or Cmd+Q) quits. Cmd+H still hides the app the usual Mac way, with the Dock icon kept.\n\n"
+      "checksum": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.17-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.17-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.17-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.17-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.17-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.17-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.17-android.apk` (older 32-bit phones: `PS5Upload-13.0.17-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.17-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.17-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Bug report: Post to GitHub fills the right boxes (#1053).** \"How often?\" and \"When did it start?\" went into the steps box, and the platform names on iPhone and in the browser didn't match the issue form's choices. Each answer now goes to its own field, the PS5 model is picked from what you typed (CFI number, Phat, Slim or Pro), and the link carries only the newest few warnings, so the page opens lighter on a phone. The zip still has everything.\n- **Installs that the PS5 refuses for lack of space say so (#1050).** When the PS5 answers \"not enough storage space\" (0x80B22410), the app now says so and points to Settings › Storage › Installation location, naming any drive that is short. Before a stream install, a game that asks the PS5 for more space than a drive has free gets a note (it doesn't stop the install). If the PS5 reads only the start of the package and then nothing for 20 seconds, the install now says the PS5 may be refusing it (check its screen) or waiting for another install, instead of looking like it is still going. The log now records each install drive's free space, the size estimate, the size the game asks for, and your answer to the space question. Not tested on a PS5 yet.\n-..."
     },
     {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
