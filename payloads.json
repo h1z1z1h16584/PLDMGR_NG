@@ -690,21 +690,6 @@
       "release_notes": "Added support for older firmwares. Now supports 3.XX to 13.XX using wobkot. Runs under 4 seconds.\r\n\r\n"
     },
     {
-      "id": "ps5upload-ps5upload-13.0.19",
-      "name": "ps5upload",
-      "filename": "ps5upload-13.0.19_v13.0.19.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.19_v13.0.19.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.19/ps5upload-13.0.19.elf",
-      "description": "v13.0.19 by phantomptr",
-      "last_update": "2026-12-02",
-      "version": "v13.0.19",
-      "author": "phantomptr",
-      "category": "Networking & Servers",
-      "checksum": "8d36bc44c8c3b2306f7fea18c3ff2ef8579d1dfe2ed907cf134cac63b27ca7e4",
-      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.19-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.19-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.19-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.19-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.19-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.19-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.19-android.apk` (older 32-bit phones: `PS5Upload-13.0.19-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.19-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.19-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Play: the keyboard and mouse can always be taken back from a stream.** On Windows, a stream could keep the mouse while none of your keys reached it, so Ctrl+Alt and holding Esc did nothing and only turning the PS5 off gave the mouse back. Now Ctrl+Alt (pressed and let go) or holding Esc for about 1.5 seconds always gives them back, even when the picture isn't getting your keys; on Windows the app reads these keys from the system itself. They are also given back when another window comes to the front, when the window loses focus, when the stream ends or fails, and when the app closes or crashes, and every key and button held on the PS5 is let go. The log now records when the mouse was taken and given back, and why. Not tested on Windows yet.\n- **PS5Upload Play as a .pkg.** Each release now also has PS5Upload Play as a PS5 package (`PS5Upload-Play-FAKE99261-<version>.pkg`), for consoles set up to install fake packages. Installing from ProsperoStore or from PS5Upload stays the main way. Not tested on a PS5 yet.\n- **PS5Upload Play: a real rooms page on Join.** Join now lists rooms as cards like the website's Rooms page: the game, the host, players and seats, viewers, language and region, whether i..."
-    },
-    {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
       "name": "PS5-Custom-Tool-Manager-",
       "filename": "PS5.Custom.Tool.Manager.V1.elf",
@@ -1047,21 +1032,6 @@
       "category": "Pre-release",
       "checksum": "33f73d8602c0b31549599eb5ce8c1c5302d5e9e35e878d968cccd98fbdde58e4",
       "release_notes": "## 26.11.28 beta\r\n\r\n### New: Widgets in the Control Center\r\nPress the PS button and your Welcome Hub widgets show up in the Control Center, above the function bar. The Control Center keeps running during games, so this is how you see widgets in-game.\r\n- Shows the custom widgets you placed on the Welcome Hub, in the same order and sizes (up to three columns).\r\n- **L2 / R2** switches between your widgets and the stock action cards.\r\n- **Welcome Hub Settings → Control Center** picks which view each open starts with: **Widgets** (default) or **Cards**.\r\n- Down from a bottom tile moves to the function bar. Back from an entered tile leaves the tile instead of closing the Control Center.\r\n- If ShellUI ever restarts while the panel is open, the next start shows the stock cards once, so a crash can't repeat right away.\r\n- Verified on 13.20. 13.60 uses the same Control Center bundle.\r\n\r\n### Improvements\r\n- **More hub builds supported (#6):** consoles on the same firmware can run different Welcome Hub builds (built-in or downloaded by the console). The payload now carries several per firmware. Adds the 13.60 built-in hub.\r\n- **wh.log names your hub:** each install logs the hub version and build hash in use, and whether this payload supports it. Include these lines when reporting an unsupported hub.\r\n- **More reliable installs:** installs no longer collide after a ShellUI restart. The first install retries short memory hiccups.\r\n- **Fix (#7):** the payload creates `/data/wh-widgets` on start, so consoles set up only through the Widget Store work.\r\n- Hub and widget settings too large to save are now refused instead of being saved as broken files.\r\n- Network Info widget updated (26.11.28 beta) to work in the Control Center.\r\n- SDK: `wh.NativeModules` works in both the hub and the Control Center.\r\n\r\n### Install\r\n**Payload Manager (custom source)**\r\n1. Settings > Manage Sources > Add Source\r\n2. Enter `https://raw.githubusercontent.com/geodox/ps5-wh-widgets/main/repo.json`\r\n3. Install **Welcome Hub Bridge** from the list...."
-    },
-    {
-      "id": "ps5upload-ps5upload-13.0.11-prerelease",
-      "name": "ps5upload [Pre-release]",
-      "filename": "ps5upload-13.0.11_v13.0.11 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/ps5upload-13.0.11_v13.0.11%20%5BPre-release%5D.elf",
-      "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.11/ps5upload-13.0.11.elf",
-      "description": "v13.0.11 [Pre-release] by phantomptr",
-      "last_update": "2026-11-30",
-      "version": "v13.0.11",
-      "author": "phantomptr",
-      "category": "Pre-release",
-      "checksum": "dd7beb4661ed7d3deecd01050abad4b3e1b946cf8c8d135da2a400ceb63825d7",
-      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.11-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.11-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.11-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.11-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.11-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.11-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.11-android.apk` (older 32-bit phones: `PS5Upload-13.0.11-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.11-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.11-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **A fake package can have a different name in each language (#1024).** \"Name on the PS5\" on Upload & Install has a new **Per language** view: one field per language the package has, labelled with the language (for example \"Japanese (ja-JP)\") and filled with its current name. Change any of them and press **Save names**: only the names you changed are written into the package, and every other language keeps its own. The names in all languages share the space the package has for them, so a counter shows how many bytes are left, and Save stays off, with the reason, while they don't fit (make one shorter to make room for another). Languages the package doesn't have can't be added. The one-name field works as before. Not yet tried on a PS5.\n- **The PS5's Downloads list shows the game's name and cover.** A package installed from this computer showed up there as \"PPSA01234 (Base)\" with a grey box. It now shows the game's own name (\"Title (Update 01.08)\" for an update) and its cover; from a saved server, the name only. A package already on the PS5 still shows its ID and kind, without a cover. If the PS5 does not take the name, the install goes ahead with the ID as before. Checked on a PS5 on firmware 13...."
     },
     {
       "id": "spotless-spotless-restore-prerelease",
