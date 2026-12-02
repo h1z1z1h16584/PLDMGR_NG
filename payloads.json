@@ -690,19 +690,19 @@
       "release_notes": "Added support for older firmwares. Now supports 3.XX to 13.XX using wobkot. Runs under 4 seconds.\r\n\r\n"
     },
     {
-      "id": "ps5upload-ps5upload-13.0.17",
+      "id": "ps5upload-ps5upload-13.0.18",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.17_v13.0.17.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.17_v13.0.17.elf",
+      "filename": "ps5upload-13.0.18_v13.0.18.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ps5upload-13.0.18_v13.0.18.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf",
-      "description": "v13.0.17 by phantomptr",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.18/ps5upload-13.0.18.elf",
+      "description": "v13.0.18 by phantomptr",
       "last_update": "2026-12-02",
-      "version": "v13.0.17",
+      "version": "v13.0.18",
       "author": "phantomptr",
       "category": "Networking & Servers",
-      "checksum": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4",
-      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.17-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.17-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.17-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.17-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.17-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.17-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.17-android.apk` (older 32-bit phones: `PS5Upload-13.0.17-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.17-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.17-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Bug report: Post to GitHub fills the right boxes (#1053).** \"How often?\" and \"When did it start?\" went into the steps box, and the platform names on iPhone and in the browser didn't match the issue form's choices. Each answer now goes to its own field, the PS5 model is picked from what you typed (CFI number, Phat, Slim or Pro), and the link carries only the newest few warnings, so the page opens lighter on a phone. The zip still has everything.\n- **Installs that the PS5 refuses for lack of space say so (#1050).** When the PS5 answers \"not enough storage space\" (0x80B22410), the app now says so and points to Settings › Storage › Installation location, naming any drive that is short. Before a stream install, a game that asks the PS5 for more space than a drive has free gets a note (it doesn't stop the install). If the PS5 reads only the start of the package and then nothing for 20 seconds, the install now says the PS5 may be refusing it (check its screen) or waiting for another install, instead of looking like it is still going. The log now records each install drive's free space, the size estimate, the size the game asks for, and your answer to the space question. Not tested on a PS5 yet.\n-..."
+      "checksum": "9e88eb5de8e01cc4f1e4bdaecd9631f08ed58fc8d89d8193d5b1e03f478df99a",
+      "release_notes": "<!-- downloads -->\n### Which file do I download?\n\n| For | Download |\n|---|---|\n| Windows | `PS5Upload-13.0.18-win-x64-setup.exe` (ARM PCs: `PS5Upload-13.0.18-win-arm64-setup.exe`; to run without installing: `PS5Upload-13.0.18-win-x64.zip`) |\n| Mac | `PS5Upload-13.0.18-mac-arm64.dmg` (Apple Silicon) or `PS5Upload-13.0.18-mac-x64.dmg` (Intel) |\n| Linux | `PS5Upload-13.0.18-linux-x64.AppImage`, `.deb` (Debian, Ubuntu) or `.rpm` (Fedora, Bazzite); ARM: the `linux-arm64` files |\n| Android | `PS5Upload-13.0.18-android.apk` (older 32-bit phones: `PS5Upload-13.0.18-android-armv7.apk`) |\n| iPhone | `PS5Upload-13.0.18-ios-unsigned.ipa`, installed with AltStore or Sideloadly (see the README) |\n| Engine only (servers, Docker, advanced) | `ps5upload-engine-13.0.18-<system>`: not the app, it has no window |\n\n<!-- /downloads -->\n\n\n- **Tailscale: the app switches to Tailscale as soon as the PS5 stops answering at home (#1055).** After turning Wi-Fi off, Play, the helper and the Connection check could keep trying the PS5's home address for a while and say \"The PS5 does not answer on the network\", although Tailscale was on. Now, when the home address doesn't answer, the app checks again at once and goes through Tailscale if the PS5 is there. Through the Tailscale app, the PS5 also gets more time to answer over a relay before it counts as offline. Pairing Remote Play now works over Tailscale too (it used to try only the home address, and a pairing that got no answer showed \"os error 11\"); send the helper again after updating. The Connection check now says when Tailscale wasn't tried because this device doesn't know the PS5's Tailscale address yet, and the log records each address tried for a PS5 and what it answered. Not tested on a PS5 yet.\n"
     },
     {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
@@ -946,17 +946,17 @@
     {
       "id": "onionhen-onionhen-prerelease",
       "name": "onionHEN [Pre-release]",
-      "filename": "OnionHEN_nightly [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly%20%5BPre-release%5D.elf",
+      "filename": "OnionHEN_nightly-2026-12-02 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly-2026-12-02%20%5BPre-release%5D.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly/OnionHEN.elf",
-      "description": "Nightly build (426ba6a) [Pre-release] by aydencharles",
-      "last_update": "2026-11-12",
-      "version": "nightly",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-02/OnionHEN.elf",
+      "description": "Nightly build 2026-12-02 (e04927e) [Pre-release] by aydencharles",
+      "last_update": "2026-12-02",
+      "version": "nightly-2026-12-02",
       "author": "aydencharles",
       "category": "Pre-release",
-      "checksum": "d0620cc430c10ac2bc7776bd10265742075c7b782b5c8c3fd05cf46e752ed49e",
-      "release_notes": "Automated **Release** build of `main` at [`426ba6a`](https://github.com/aydencharles/onionHEN/commit/426ba6a8d54755891f2370aa3b46876f60d7d76d), built 2026-11-30 05:56 UTC.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since the previous nightly: [`3850dfb...426ba6a`](https://github.com/aydencharles/onionHEN/compare/3850dfb4011cd337f2a5cbdc214288906bf4191e...426ba6a8d54755891f2370aa3b46876f60d7d76d)\n- Changes since v0.9.0: [`v0.9.0...426ba6a`](https://github.com/aydencharles/onionHEN/compare/v0.9.0...426ba6a8d54755891f2370aa3b46876f60d7d76d)\n- `OnionHEN.elf` SHA-256: `8188e52591865fee9601c3472c55d3ab96fe49d65e75c962a440e2b379da00f1`\n"
+      "checksum": "d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155",
+      "release_notes": "Automated **Release** build of `main` for **2026-12-02** at [`e04927e`](https://github.com/aydencharles/onionHEN/commit/e04927ed7fef768931571a1c5c56b4927b087f96), built 2026-12-02 13:17 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since v0.9.0: [`v0.9.0...e04927e`](https://github.com/aydencharles/onionHEN/compare/v0.9.0...e04927ed7fef768931571a1c5c56b4927b087f96)\n- `OnionHEN.elf` SHA-256: `d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155`\n"
     },
     {
       "id": "ps5-pkg-manager-pkgmgr_v1.2.1-prerelease",
