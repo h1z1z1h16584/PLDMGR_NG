@@ -542,17 +542,17 @@
     {
       "id": "kstuff-ng-kstuff",
       "name": "kstuff-ng",
-      "filename": "kstuff_v1.02.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/kstuff_v1.02.elf",
+      "filename": "kstuff_v1.03.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/kstuff_v1.03.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "description": "Kstuff-ng v1.02 by EchoStretch",
-      "last_update": "2026-12-02",
-      "version": "v1.02",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "description": "Kstuff-ng v1.03 by EchoStretch",
+      "last_update": "2026-12-03",
+      "version": "v1.03",
       "author": "EchoStretch",
       "category": "Kernel & Exploitation",
-      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
-      "release_notes": "**Kstuff-ng 1.02 Beta Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n🔹 Changelog\r\n- Added Devkit/Testkit support\r\n- Fixed a regression in SELF launching from version 1.01\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
+      "release_notes": "### Kstuff-ng 1.03 Beta\r\n**Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n**Changes since v1.02:**\r\n- Improved FPKG installation reliability: retry the bootstrap on the other A53 lane and, when both lanes run the stock handler, retry the full installation cycle.\r\n- Use the GET_BACKTRACE dispatch table for the 11.60+ FPKG bootstrap.\r\n- Fix A53 D-cache invalidation so the worker also reads the final cache line of its request. Thanks to @Pharaoh2k for [PR #24](https://github.com/EchoStretch/kstuff-ng/pull/24).\r\n- Prevent duplicate FPKG scope and plaintext latch slots for the same thread. Thanks to @Pharaoh2k for [PR #26](https://github.com/EchoStretch/kstuff-ng/pull/26).\r\n- Return EFAULT when remote syscall preparation fails after resolution. Thanks to @Pharaoh2k for [PR #25](https://github.com/EchoStretch/kstuff-ng/pull/25).\r\n- Retry ShellUI patches as the process and trophy libraries become ready, and improve the bounded ShellCore patch scan on DevKit and TestKit.\r\n- Remove unused folder and image mounting code.\r\n\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
     },
     {
       "id": "onionhen-onionhen",
