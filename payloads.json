@@ -795,19 +795,19 @@
       "release_notes": "- Added support for PS5 backport patches that previously appeared as unknown packages\n- Show an \"SDK target\" badge for PS5 packages when the executable's SDK version can be read reliably\n- Improved installed-version detection so newer PS5 patches can be installed and already installed updates are correctly recognized\n\nFull Changelog: https://github.com/itsPLK/ps5-pkg-manager/compare/v1.5.0...v1.5.1\n"
     },
     {
-      "id": "ps5-playtime-tracker-gowithme.club_v1.3.0",
+      "id": "ps5-playtime-tracker-gowithme.club_v1.3.1",
       "name": "ps5-playtime-tracker",
-      "filename": "gowithme.club_v1.3.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.3.0.elf",
+      "filename": "gowithme.club_v1.3.1.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.3.1.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker/releases",
-      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.3.0/gowithme.club_v1.3.0.elf",
-      "description": "PS5 playtime tracker 1.3.0 by gowithme-club",
-      "last_update": "2026-11-26",
-      "version": "v1.3.0",
+      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.3.1/gowithme.club_v1.3.1.elf",
+      "description": "PS5 playtime tracker 1.3.1 by gowithme-club",
+      "last_update": "2026-12-03",
+      "version": "v1.3.1",
       "author": "gowithme-club",
       "category": "System Utilities",
-      "checksum": "513f07e596d143bd25a408aabc8e3630a05713c91cab9702d39fad138eb4f5cf",
-      "release_notes": "- When a newer release is out, the tile's footer shows \"Update to 1.3.1\" in green beside the version, linking to the release, and a notification says so once per version.\n- A game left loaded in the background no longer counts as played. The console keeps a game in memory after you go to the home screen, start another game or switch users; the payload now follows the system's own record of when a game is played. Before, a copy of the payload started after a switch could credit the loaded game to the new user.\n- Local co-op: every profile signed in on the console gets the game, each from the moment they joined, and \"playing now\" shows all of them. Before, only the profile that started the game got it.\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked. From this version on, the tile says when a newer one is out.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.3.0.elf` | `513f07e596d143bd25a408aabc8e3630a05713c91cab9702d39fad138eb4f5cf` |\n"
+      "checksum": "843403518a18867fef965d1beb728d46e340f74d3c42c1dcc8eae2778106e051",
+      "release_notes": "- The console tells gowithme.club its firmware, and your settings there show it beside the console's name, for example \"PS5-123 (13.40)\".\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.3.1.elf` | `843403518a18867fef965d1beb728d46e340f74d3c42c1dcc8eae2778106e051` |\n\n"
     },
     {
       "id": "cheatrunner-cheatrunner-prerelease",
@@ -931,17 +931,17 @@
     {
       "id": "onionhen-onionhen-prerelease",
       "name": "onionHEN [Pre-release]",
-      "filename": "OnionHEN_nightly-2026-12-02 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly-2026-12-02%20%5BPre-release%5D.elf",
+      "filename": "OnionHEN_v1.0.0-beta2 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_v1.0.0-beta2%20%5BPre-release%5D.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-02/OnionHEN.elf",
-      "description": "Nightly build 2026-12-02 (e04927e) [Pre-release] by aydencharles",
-      "last_update": "2026-12-02",
-      "version": "nightly-2026-12-02",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "description": "OnionHEN v1.0.0-beta2 [Pre-release] by aydencharles",
+      "last_update": "2026-12-03",
+      "version": "v1.0.0-beta2",
       "author": "aydencharles",
       "category": "Pre-release",
-      "checksum": "d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155",
-      "release_notes": "Automated **Release** build of `main` for **2026-12-02** at [`e04927e`](https://github.com/aydencharles/onionHEN/commit/e04927ed7fef768931571a1c5c56b4927b087f96), built 2026-12-02 13:17 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since v0.9.0: [`v0.9.0...e04927e`](https://github.com/aydencharles/onionHEN/compare/v0.9.0...e04927ed7fef768931571a1c5c56b4927b087f96)\n- `OnionHEN.elf` SHA-256: `d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155`\n"
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
+      "release_notes": "# OnionHEN v1.0.0-beta2\n\nOnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, adds a Toolbox to Settings and the home screen, and brings cheats, XML game patches, an in-game overlay, payload management, and plugin support.\n\n**Version:** `v1.0.0-beta2` is the latest release following `v1.0.0-beta1`, bringing together all updates since [v0.9.0](https://github.com/aydencharles/onionHEN/releases/tag/v0.9.0).\n\n**Firmware:** Supports the same firmware range as `v0.9.0`, plus consoles on the **4.03 OTA** home screen. Please include your exact firmware and what happened when reporting a problem.\n\n**Download:** `OnionHEN.elf` (Release build; `4.17 MiB`; SHA-256: `1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922`).\n\n---\n\n## Important changes since v0.9.0\n\n### kstuff is no longer included\n\nOnionHEN no longer bundles or launches `kstuff` for you. **Load your own `kstuff` first, then send `OnionHEN.elf`.** If `kstuff` is not running yet, OnionHEN will show a notice and stop instead of continuing half-loaded.\n\n### Update your plugins to v0.0.3\n\nPlugin communication was updated in v1.0.0, so **older `v0.0.1` / `v0.0.2` plugin files will not start** with this build. Please update your plugins to `v0.0.3`:\n\n- [onionHEN-ftpsrv-plugin v0.0.3](https://github.com/OnionBuddies/onionHEN-ftpsrv-plugin/releases/tag/v0.0.3) (`FTPS00001.elf`)\n- [onionHEN-ntp-plugin v0.0.3](https://github.com/OnionBuddies/onionHEN-ntp-plugin/releases/tag/v0.0.3) (`NTPS00001.elf`)\n\n---\n\n## What changed since v0.9.0\n\n### Game Patches (XML) & Cheats\n\n- **XML Game Patches:** Added a standalone Game Patches menu for `PS-Game-Patch` XML files in `/data/OnionHEN/patches/xml/`. Your per-game choices are saved and applied automatically when a game starts.\n- **More patch & cheat formats:** Added Illusion XML and pattern patch support ([#127](https://github.com/aydencharles/onionHEN/pull/127)), along with fixes for PS2 master codes ([#126](https://github.com/aydencharles/onionHEN/pull/126)..."
     },
     {
       "id": "ps5-pkg-manager-pkgmgr_v1.2.1-prerelease",
