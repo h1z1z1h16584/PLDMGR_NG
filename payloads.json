@@ -795,19 +795,19 @@
       "release_notes": "- Added support for PS5 backport patches that previously appeared as unknown packages\n- Show an \"SDK target\" badge for PS5 packages when the executable's SDK version can be read reliably\n- Improved installed-version detection so newer PS5 patches can be installed and already installed updates are correctly recognized\n\nFull Changelog: https://github.com/itsPLK/ps5-pkg-manager/compare/v1.5.0...v1.5.1\n"
     },
     {
-      "id": "ps5-playtime-tracker-gowithme.club_v1.3.1",
+      "id": "ps5-playtime-tracker-gowithme.club_v1.4.0",
       "name": "ps5-playtime-tracker",
-      "filename": "gowithme.club_v1.3.1.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.3.1.elf",
+      "filename": "gowithme.club_v1.4.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.4.0.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker/releases",
-      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.3.1/gowithme.club_v1.3.1.elf",
-      "description": "PS5 playtime tracker 1.3.1 by gowithme-club",
-      "last_update": "2026-12-03",
-      "version": "v1.3.1",
+      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.4.0/gowithme.club_v1.4.0.elf",
+      "description": "PS5 playtime tracker 1.4.0 by gowithme-club",
+      "last_update": "2026-12-04",
+      "version": "v1.4.0",
       "author": "gowithme-club",
       "category": "System Utilities",
-      "checksum": "843403518a18867fef965d1beb728d46e340f74d3c42c1dcc8eae2778106e051",
-      "release_notes": "- The console tells gowithme.club its firmware, and your settings there show it beside the console's name, for example \"PS5-123 (13.40)\".\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.3.1.elf` | `843403518a18867fef965d1beb728d46e340f74d3c42c1dcc8eae2778106e051` |\n\n"
+      "checksum": "f6b743866eb46bf1d0b2e9f3710b1be7e34a9bbcb9d96c7bfadb21176e14353c",
+      "release_notes": "- A Notifications switch in the tile's footer turns off the routine ones: the tracker started, the minutes recorded after a game, a new version. The pairing code and the notices that the console or a profile isn't linked still show.\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.4.0.elf` | `f6b743866eb46bf1d0b2e9f3710b1be7e34a9bbcb9d96c7bfadb21176e14353c` |\n"
     },
     {
       "id": "cheatrunner-cheatrunner-prerelease",
@@ -931,17 +931,17 @@
     {
       "id": "onionhen-onionhen-prerelease",
       "name": "onionHEN [Pre-release]",
-      "filename": "OnionHEN_nightly-2026-12-04 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly-2026-12-04%20%5BPre-release%5D.elf",
+      "filename": "OnionHEN_nightly-2026-12-05 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly-2026-12-05%20%5BPre-release%5D.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-04/OnionHEN.elf",
-      "description": "Nightly build 2026-12-04 (286de65) [Pre-release] by aydencharles",
-      "last_update": "2026-12-03",
-      "version": "nightly-2026-12-04",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
+      "description": "Nightly build 2026-12-05 (77de7c2) [Pre-release] by aydencharles",
+      "last_update": "2026-12-04",
+      "version": "nightly-2026-12-05",
       "author": "aydencharles",
       "category": "Pre-release",
-      "checksum": "aee41bc2c47c18b0c22f26a7346998e06384db34bc6bb4ceb7bbd4b5e52c6108",
-      "release_notes": "Automated **Release** build of `main` for **2026-12-04** at [`286de65`](https://github.com/aydencharles/onionHEN/commit/286de65a797f6420dbb84da1d201704d9c70bf6a), built 2026-12-04 01:11 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since previous nightly (`nightly-2026-12-02`): [`e04927e...286de65`](https://github.com/aydencharles/onionHEN/compare/e04927ed7fef768931571a1c5c56b4927b087f96...286de65a797f6420dbb84da1d201704d9c70bf6a)\n- Changes since v1.0.0-beta2: [`v1.0.0-beta2...286de65`](https://github.com/aydencharles/onionHEN/compare/v1.0.0-beta2...286de65a797f6420dbb84da1d201704d9c70bf6a)\n- `OnionHEN.elf` SHA-256: `aee41bc2c47c18b0c22f26a7346998e06384db34bc6bb4ceb7bbd4b5e52c6108`\n"
+      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
+      "release_notes": "Automated **Release** build of `main` for **2026-12-05** at [`77de7c2`](https://github.com/aydencharles/onionHEN/commit/77de7c27a3c13d3de1f36b345f3bae0109cf4875), built 2026-12-05 06:28 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since previous nightly (`nightly-2026-12-04`): [`286de65...77de7c2`](https://github.com/aydencharles/onionHEN/compare/286de65a797f6420dbb84da1d201704d9c70bf6a...77de7c27a3c13d3de1f36b345f3bae0109cf4875)\n- Changes since v1.0.0-beta2: [`v1.0.0-beta2...77de7c2`](https://github.com/aydencharles/onionHEN/compare/v1.0.0-beta2...77de7c27a3c13d3de1f36b345f3bae0109cf4875)\n- `OnionHEN.elf` SHA-256: `ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b`\n"
     },
     {
       "id": "ps5-pkg-manager-pkgmgr_v1.2.1-prerelease",
