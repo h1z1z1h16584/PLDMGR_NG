@@ -765,19 +765,19 @@
       "release_notes": "# PS5 Time & Date Sync by Deckerr97\n\nInitial public release.\n\nA standalone, one-shot PS5 payload that restores the console date and time using public NTP servers. It is designed for consoles whose CMOS/RTC battery no longer retains the clock after a complete shutdown.\n\n## Features\n\n- Automatic NTP date and time synchronization\n- Published Cloudflare numeric fallbacks when PS5 DNS is unavailable\n- Cloudflare, pool.ntp.org, and Google Public NTP hostname fallbacks\n- NTP endpoint, version, mode, stratum, request timestamp, and date validation\n- Clock read-back verification after updating\n- Preserves the configured PS5 timezone\n- One notification per payload execution\n- No application installation or file modification\n- Automatically exits after completion\n\n## Requirements\n\n- Compatible PS5 exploit and ELF payload loader\n- Internet access with outbound UDP port 123\n- An execution environment that permits `settimeofday`\n\nBuilt using a PS5 Payload SDK package containing firmware definitions through 13.60. Actual runtime compatibility depends on the firmware, exploit, loader, and available permissions.\n\n## Acknowledgements\n\nSpecial thanks to **John Törnblom** and every contributor to the [PS5 Payload SDK](https://github.com/ps5-payload-dev/sdk) for creating and maintaining the toolchain that made this payload possible.\n\n## Build verification\n\n- File: `ps5-date-time-sync.elf`\n- Size: 130,240 bytes\n- SHA-256: `91806229803845930B2173174E1AFEADF509E4C171F6396788F929558FAD6849`"
     },
     {
-      "id": "ps5-payload-manager-pldmgr_v0.6.5",
+      "id": "ps5-payload-manager-pldmgr_v0.6.6",
       "name": "ps5-payload-manager",
-      "filename": "pldmgr_v0.6.5.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/pldmgr_v0.6.5.elf",
+      "filename": "pldmgr_v0.6.6.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/pldmgr_v0.6.6.elf",
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
-      "description": "v0.6.5 by itsPLK",
-      "last_update": "2026-11-30",
-      "version": "v0.6.5",
+      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+      "description": "v0.6.6 by itsPLK",
+      "last_update": "2026-12-05",
+      "version": "v0.6.6",
       "author": "itsPLK",
       "category": "System Utilities",
-      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
-      "release_notes": "## Changelog\r\n\r\n### 🚀 Features & UX Improvements\r\n* **Payload API**: Other payloads can now check for and install their own updates, and start installed payloads, through a small HTTP API (`/api/v1/`) instead of touching Payload Manager's files. Updates come from the same catalog the payload was installed from. It can be turned off with the new **Payload API** setting. See [PAYLOAD_API.md](PAYLOAD_API.md) for details ([#170](https://github.com/itsPLK/ps5-payload-manager/issues/170)).\r\n* **New Payload Categories**: Added translations for the **Games**, **Files & Saves** and **Monitoring & Debugging** categories used by the official repository.\r\n\r\nFull Changelog: https://github.com/itsPLK/ps5-payload-manager/compare/v0.6.4...v0.6.5\r\n\r\n\r\n---\r\n\r\n\r\n## 📝 How to update\r\nYou do **not** need to manually download or replace your original `pldmgr.elf` file.  \r\nSimply install the update directly within the Payload Manager app (from the repository).  \r\nThe updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new `.elf` file initially. "
+      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
+      "release_notes": "## Changelog\r\n\r\n### 🛠️ Bug Fixes\r\n* **\"Service Restored\" Notifications**: Removed the web server health check added in v0.6.4. On some setups it kept restarting the server and showing \"Service Restored\" every few seconds ([#190](https://github.com/itsPLK/ps5-payload-manager/issues/190)).\r\n* **Stuck \"Could not resolve hostname\"**: Fixed DNS lookups staying broken after one failure when the secondary DNS is set to `127.0.0.2` (common in NanoDNS setups) ([#183](https://github.com/itsPLK/ps5-payload-manager/issues/183), [#186](https://github.com/itsPLK/ps5-payload-manager/pull/186)).\r\n\r\nFull Changelog: https://github.com/itsPLK/ps5-payload-manager/compare/v0.6.5...v0.6.6\r\n\r\n\r\n---\r\n\r\n\r\n## 📝 How to update\r\nYou do **not** need to manually download or replace your original `pldmgr.elf` file.  \r\nSimply install the update directly within the Payload Manager app (from the repository).  \r\nThe updated version will automatically launch on every subsequent startup, regardless of whether you load the old or new `.elf` file initially. "
     },
     {
       "id": "ps5-pkg-manager-pkg-manager_v1.5.1",
@@ -795,19 +795,19 @@
       "release_notes": "- Added support for PS5 backport patches that previously appeared as unknown packages\n- Show an \"SDK target\" badge for PS5 packages when the executable's SDK version can be read reliably\n- Improved installed-version detection so newer PS5 patches can be installed and already installed updates are correctly recognized\n\nFull Changelog: https://github.com/itsPLK/ps5-pkg-manager/compare/v1.5.0...v1.5.1\n"
     },
     {
-      "id": "ps5-playtime-tracker-gowithme.club_v1.4.0",
+      "id": "ps5-playtime-tracker-gowithme.club_v1.5.0",
       "name": "ps5-playtime-tracker",
-      "filename": "gowithme.club_v1.4.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.4.0.elf",
+      "filename": "gowithme.club_v1.5.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.5.0.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker/releases",
-      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.4.0/gowithme.club_v1.4.0.elf",
-      "description": "PS5 playtime tracker 1.4.0 by gowithme-club",
-      "last_update": "2026-12-04",
-      "version": "v1.4.0",
+      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.5.0/gowithme.club_v1.5.0.elf",
+      "description": "PS5 playtime tracker 1.5.0 by gowithme-club",
+      "last_update": "2026-12-05",
+      "version": "v1.5.0",
       "author": "gowithme-club",
       "category": "System Utilities",
-      "checksum": "f6b743866eb46bf1d0b2e9f3710b1be7e34a9bbcb9d96c7bfadb21176e14353c",
-      "release_notes": "- A Notifications switch in the tile's footer turns off the routine ones: the tracker started, the minutes recorded after a game, a new version. The pairing code and the notices that the console or a profile isn't linked still show.\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.4.0.elf` | `f6b743866eb46bf1d0b2e9f3710b1be7e34a9bbcb9d96c7bfadb21176e14353c` |\n"
+      "checksum": "a3fb28673c88d58c1566b75045335459e160c7a944ad719bd2e09e42dbf90e5c",
+      "release_notes": "- Support for 28 languages: notifications and the tile follow the console's language.\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.5.0.elf` | `a3fb28673c88d58c1566b75045335459e160c7a944ad719bd2e09e42dbf90e5c` |\n"
     },
     {
       "id": "cheatrunner-cheatrunner-prerelease",
