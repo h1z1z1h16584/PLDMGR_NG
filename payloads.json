@@ -393,17 +393,17 @@
     {
       "id": "ps5-usb-formatierer-usb_format",
       "name": "ps5-usb-formatierer",
-      "filename": "usb_format_v2.6.74.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/usb_format_v2.6.74.elf",
+      "filename": "usb_format_v2.6.75.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/usb_format_v2.6.75.elf",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.74/usb_format.elf",
-      "description": "USB Formatter 2.6.74 by strongt1me",
-      "last_update": "2026-12-01",
-      "version": "v2.6.74",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.75/usb_format.elf",
+      "description": "USB Formatter 2.6.75 by strongt1me",
+      "last_update": "2026-12-05",
+      "version": "v2.6.75",
       "author": "strongt1me",
       "category": "Homebrew",
-      "checksum": "996982f49f7320b27b19fb7f93aeedebd084ddb54c31e67fedec06b7f65979fb",
-      "release_notes": "## Fixed\n\n- PC program: \"Cancel\" during an image backup to the PS5 and \"Resume …\" for a partial backup only showed \"Unexpected error\" – the backup could not be cancelled or resumed from the PC. Both work again.\n- Authenticity check: on fake sticks whose address wraps around at a power of two but that hold even less memory, the reported \"real\" size was too large and included an area that swallows data. The real size now never reaches beyond the first lost spot (quick and full check). If the address wraps around at an unusual boundary (not a power of two), the quick check now finds it exactly instead of reporting a multiple of it.\n- \"Repair\" (exFAT) often fixes errors by removing damaged entries – a folder then disappears with everything in it. The result now says so instead of only \"errors found and fixed\"; the guide mentions it too.\n- Restoring an image: if it is cancelled or fails part-way, the beginning of the target is erased, so neither the PS5 nor the PC mounts a half-overwritten drive with broken content. Cancelling during the final read-back says that the image was written completely (before: \"only partially written\").\n- PS5: before a stick is unplugged by software, pending writes are flushed to it first.\n- Renaming FAT32 with a damaged boot sector: if the entry would lie outside the partition, really nothing is changed now (before, the label in the boot sector was already rewritten).\n- PS5 formatter: it could end in the middle of a save job when a browser or the PC program disconnected at the wrong moment. A save download no longer starts once quitting has been accepted, and the history entry is written before a job reports \"done\".\n- Web interface: read requests to the formatter coming from other websites are rejected as well (so far only changing ones), and its responses can no longer be embedded in other pages.\n- Web interface: \"Clean up …\" is also offered when no game is left on the drive (leftover checksums, backport folders, old saves). The dialog names old saves correctly, and restoring..."
+      "checksum": "ee6138d21eddb2f64301c3540ea632eaef469f33458f5ff7350cc7f6df9812be",
+      "release_notes": "## Changed\n\n- Drives are now shown as usb0, usb1 … (the names the PS5 uses) instead of da0, da1 … in the web interface, the PC program and the messages. A drive that is not mounted still shows its device name.\n\n## Updating\n\nThe easiest way is \"Send ELF\" in the PS5 USB Formatter. For the app tile, copy the folder `PPSA86920` from the ZIP to `/data/homebrew/` and choose \"Re-register tile\" in the web interface.\n\n| File | Purpose |\n|---|---|\n| `PS5-USB-Formatierer.exe` | Windows: on the PS5 (over the network) and on the PC, with built-in ELF |\n| `USB-Formatierer.exe` | Windows without PS5 features: all file systems, partitions, image backup |\n| `…-x86_64.AppImage`, `…-aarch64.AppImage` | the same programs for Linux (Intel/AMD or ARM64), `.zsync` for \"Update now\" |\n| `…-linux-x86_64.tar.gz`, `…-linux-aarch64.tar.gz` | Linux as an archive: extract and start |\n| `usb_format.elf` | formatter as a payload for the ELF loader (port 9021) |\n| `PPSA86920.zip` | app tile |\n| `SHA256SUMS` | checksums of all files |\n\n\n<details><summary>Deutsch</summary>\n\n#### Geändert\n\n- Laufwerke heißen jetzt usb0, usb1 … (wie auf der PS5) statt da0, da1 … – in der Weboberfläche, im PC-Programm und in den Meldungen. Ein nicht eingebundenes Laufwerk zeigt weiter seinen Gerätenamen.\n\n#### Aktualisieren\n\nAm einfachsten im PS5-USB-Formatierer auf „ELF senden“ klicken. Für die App-Kachel den Ordner `PPSA86920` aus dem ZIP nach `/data/homebrew/` kopieren und in der Weboberfläche „Kachel neu anmelden“ wählen. `.exe` für Windows, `.AppImage`/`.tar.gz` für Linux, `usb_format.elf` für den ELF-Loader (Port 9021), `SHA256SUMS` mit den Prüfsummen.\n\n</details>\n"
     },
     {
       "id": "ps5-y2jb-autoloader-usb-y2jb-installer",
