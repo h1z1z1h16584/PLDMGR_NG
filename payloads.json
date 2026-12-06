@@ -642,7 +642,7 @@
       "author": "owendswang",
       "category": "Networking & Servers",
       "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-      "release_notes": "**Change logs:**\r\n- Added NTFS USB drive support. Read/Write and PKG install from.\r\n- Fixed PKG files remaining locked after installation transfers or icon previews.\r\n- Updated browser fullscreen submodule. Only added a fixed offsets for FW 10.20.\r\n- Other small tweaks.\r\n\r\nNothing changed for `wfm-7zip-helper.elf`."
+      "release_notes": "**Change logs:**\r\n- Added NTFS USB drive support. Read/Write and PKG install from.\r\n- Fixed PKG files remaining locked after installation transfers or icon previews.\r\n- Updated browser fullscreen submodule. Only added a fixed offsets for FW 10.20.\r\n- Other small tweaks.\r\n\r\n`wfm-7zip-helper.elf` updated to [`v26.06-0`](https://github.com/owendswang/wfm-7zip-helper/releases/tag/v26.06-0)."
     },
     {
       "id": "ps5-web-file-manager-wfm-7zip-helper",
@@ -657,7 +657,7 @@
       "author": "owendswang",
       "category": "Networking & Servers",
       "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
-      "release_notes": "**Change logs:**\r\n- Added NTFS USB drive support. Read/Write and PKG install from.\r\n- Fixed PKG files remaining locked after installation transfers or icon previews.\r\n- Updated browser fullscreen submodule. Only added a fixed offsets for FW 10.20.\r\n- Other small tweaks.\r\n\r\nNothing changed for `wfm-7zip-helper.elf`."
+      "release_notes": "**Change logs:**\r\n- Added NTFS USB drive support. Read/Write and PKG install from.\r\n- Fixed PKG files remaining locked after installation transfers or icon previews.\r\n- Updated browser fullscreen submodule. Only added a fixed offsets for FW 10.20.\r\n- Other small tweaks.\r\n\r\n`wfm-7zip-helper.elf` updated to [`v26.06-0`](https://github.com/owendswang/wfm-7zip-helper/releases/tag/v26.06-0)."
     },
     {
       "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v0.8.4",
