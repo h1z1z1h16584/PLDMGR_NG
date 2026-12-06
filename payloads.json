@@ -931,17 +931,17 @@
     {
       "id": "onionhen-onionhen-prerelease",
       "name": "onionHEN [Pre-release]",
-      "filename": "OnionHEN_nightly-2026-12-05 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly-2026-12-05%20%5BPre-release%5D.elf",
+      "filename": "OnionHEN_nightly-2026-12-07 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly-2026-12-07%20%5BPre-release%5D.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
-      "description": "Nightly build 2026-12-05 (77de7c2) [Pre-release] by aydencharles",
-      "last_update": "2026-12-04",
-      "version": "nightly-2026-12-05",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-07/OnionHEN.elf",
+      "description": "Nightly build 2026-12-07 (446944d) [Pre-release] by aydencharles",
+      "last_update": "2026-12-06",
+      "version": "nightly-2026-12-07",
       "author": "aydencharles",
       "category": "Pre-release",
-      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
-      "release_notes": "Automated **Release** build of `main` for **2026-12-05** at [`77de7c2`](https://github.com/aydencharles/onionHEN/commit/77de7c27a3c13d3de1f36b345f3bae0109cf4875), built 2026-12-05 06:28 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since previous nightly (`nightly-2026-12-04`): [`286de65...77de7c2`](https://github.com/aydencharles/onionHEN/compare/286de65a797f6420dbb84da1d201704d9c70bf6a...77de7c27a3c13d3de1f36b345f3bae0109cf4875)\n- Changes since v1.0.0-beta2: [`v1.0.0-beta2...77de7c2`](https://github.com/aydencharles/onionHEN/compare/v1.0.0-beta2...77de7c27a3c13d3de1f36b345f3bae0109cf4875)\n- `OnionHEN.elf` SHA-256: `ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b`\n"
+      "checksum": "b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4",
+      "release_notes": "Automated **Release** build of `main` for **2026-12-07** at [`446944d`](https://github.com/aydencharles/onionHEN/commit/446944d8bd355e5796114758947de1183ce00950), built 2026-12-07 06:21 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since previous nightly (`nightly-2026-12-05`): [`77de7c2...446944d`](https://github.com/aydencharles/onionHEN/compare/77de7c27a3c13d3de1f36b345f3bae0109cf4875...446944d8bd355e5796114758947de1183ce00950)\n- Changes since v1.0.0-beta2: [`v1.0.0-beta2...446944d`](https://github.com/aydencharles/onionHEN/compare/v1.0.0-beta2...446944d8bd355e5796114758947de1183ce00950)\n- `OnionHEN.elf` SHA-256: `b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4`\n"
     },
     {
       "id": "ps5-pkg-manager-pkgmgr_v1.2.1-prerelease",
