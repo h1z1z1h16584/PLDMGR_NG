@@ -662,17 +662,17 @@
     {
       "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v1.0",
       "name": "ps5-webkit-autoloader",
-      "filename": "webkit-autoloader-installer_v1.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/webkit-autoloader-installer_v1.0.elf",
+      "filename": "webkit-autoloader-installer_v1.0_1.0.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/webkit-autoloader-installer_v1.0_1.0.0.elf",
       "source": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases/download/v1.0/webkit-autoloader-installer_v1.0.elf",
-      "description": "v1.0 by h1z1z1h16584",
+      "source_direct": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases/download/1.0.0/webkit-autoloader-installer_v1.0.elf",
+      "description": "v1.0.0 (ELF Only Build) by h1z1z1h16584",
       "last_update": "2026-12-07",
-      "version": "v1.0",
+      "version": "1.0.0",
       "author": "h1z1z1h16584",
       "category": "Networking & Servers",
       "checksum": "30aabc4facbc384e0b161e28b6b8bb868320081b64e1d34f3bddf573f992a852",
-      "release_notes": "This is an automated build containing only the installer ELF payload. The unified-autoloader submodule is pinned to v0.1.5-915a65e."
+      "release_notes": "This is an automated build containing only the installer ELF payload. The unified-autoloader submodule is pinned to v0.1.5-915a65e.\r\n\r\n**FULLY OFFLINE BUILD**"
     },
     {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
