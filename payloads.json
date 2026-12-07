@@ -1004,6 +1004,21 @@
       "release_notes": "> [!WARNING]\n> This is a **pre-release / test build** from branch `main`. It is intended for early testing and may contain bugs, experimental features, or unfinished changes.\n\n## Downloads\n\n| Platform | File |\n|---|---|\n| **PS5** (installer payload) | [webkit-autoloader-installer_v0.8.3-kp-fix.elf](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-installer_v0.8.3-kp-fix.elf) |\n| **Linux / macOS / WSL** (installer-host) | [webkit-autoloader-host_v0.8.3-kp-fix.py](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-host_v0.8.3-kp-fix.py) |\n| **Windows** (installer-host) | [webkit-autoloader-host_v0.8.3-kp-fix.exe](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-host_v0.8.3-kp-fix.exe) |\n\n---\n\n**Full Changelog** (since [v0.6.1-kp-fix](https://github.com/srbraboo/ps5-webkit-autoloader/releases/tag/v0.6.1-kp-fix)): https://github.com/srbraboo/ps5-webkit-autoloader/compare/v0.6.1-kp-fix...v0.8.3-kp-fix\n"
     },
     {
+      "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v0.9.0-pre-20261207193450-prerelease",
+      "name": "ps5-webkit-autoloader [Pre-release]",
+      "filename": "webkit-autoloader-installer_v0.9.0-pre-20261207193450 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/webkit-autoloader-installer_v0.9.0-pre-20261207193450%20%5BPre-release%5D.elf",
+      "source": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases",
+      "source_direct": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases/download/v0.9.0-pre-20261207193450/webkit-autoloader-installer_v0.9.0-pre-20261207193450.elf",
+      "description": "v0.9.0-pre-20261207193450 (ELF Only Build) [Pre-release] by h1z1z1h16584",
+      "last_update": "2026-12-07",
+      "version": "v0.9.0-pre-20261207193450",
+      "author": "h1z1z1h16584",
+      "category": "Pre-release",
+      "checksum": "30aabc4facbc384e0b161e28b6b8bb868320081b64e1d34f3bddf573f992a852",
+      "release_notes": "This is an automated build containing only the installer ELF payload. The unified-autoloader submodule is pinned to v0.1.5-915a65e."
+    },
+    {
       "id": "ps5-wh-widgets-wh_bridge-prerelease",
       "name": "ps5-wh-widgets [Pre-release]",
       "filename": "wh_bridge_26.12.4beta [Pre-release].elf",
