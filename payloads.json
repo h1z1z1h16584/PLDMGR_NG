@@ -403,7 +403,7 @@
       "author": "strongt1me",
       "category": "Homebrew",
       "checksum": "ee5704a8d2581930497f826a6ddb9a7449e5f55fc0b9f9f18b34f8817e4224b5",
-      "release_notes": "## Added\n\n- Save games: the save data of the Switch emulator ProsperoEden (`/data/prosperoeden`) appear as one entry “ProsperoEden” tagged “Switch”, as in the PS5 Cooling & System Center. They are backed up and restored with the raw backup in the same format (made-up user `00000000`, title `PPSA99008`), including the state before and the check afterwards; “Back up all” takes them along. “As ZIP” is refused for them – they are ordinary files.\n\n## Changed\n\n- Importing a PS5 save ZIP over a save the user already has now rebuilds it inside a copy of the console's own save image instead of a freshly created one, as Garlic SaveMgr 2.0 intends: newer games reject a freshly formatted image as corrupted. Size, header and block counts stay those of the existing save (also for copy-on-write images); `param.sfo` and the save database get its block counts. A new image is only created when the user does not have the save yet or the files do not fit.\n\n## Updating\n\nThe easiest way is \"Send ELF\" in the PS5 USB Formatter. For the app tile, copy the folder `PPSA86920` from the ZIP to `/data/homebrew/` and choose \"Re-register tile\" in the web interface.\n\n| File | Purpose |\n|---|---|\n| `PS5-USB-Formatierer.exe` | Windows: on the PS5 (over the network) and on the PC, with built-in ELF |\n| `USB-Formatierer.exe` | Windows without PS5 features: all file systems, partitions, image backup |\n| `…-x86_64.AppImage`, `…-aarch64.AppImage` | the same programs for Linux (Intel/AMD or ARM64), `.zsync` for \"Update now\" |\n| `…-linux-x86_64.tar.gz`, `…-linux-aarch64.tar.gz` | Linux as an archive: extract and start |\n| `usb_format.elf` | formatter as a payload for the ELF loader (port 9021) |\n| `PPSA86920.zip` | app tile |\n| `SHA256SUMS` | checksums of all files |\n\n\n<details><summary>Deutsch</summary>\n\n#### Hinzugefügt\n\n- Spielstände: Die Spielstände des Switch-Emulators ProsperoEden (`/data/prosperoeden`) stehen als ein Eintrag „ProsperoEden“ mit dem Kennzeichen „Switch“ in der Liste, wie im PS5 Cooling & Syst..."
+      "release_notes": "## Added\r\n\r\n- Save games: the save data of the emulator ProsperoEden (`/data/prosperoeden`) appear as one entry “ProsperoEden”, as in the PS5 Cooling & System Center. They are backed up and restored with the raw backup in the same format (made-up user `00000000`, title `PPSA99008`), including the state before and the check afterwards; “Back up all” takes them along. “As ZIP” is refused for them – they are ordinary files.\r\n\r\n## Changed\r\n\r\n- Importing a PS5 save ZIP over a save the user already has now rebuilds it inside a copy of the console's own save image instead of a freshly created one, as Garlic SaveMgr 2.0 intends: newer games reject a freshly formatted image as corrupted. Size, header and block counts stay those of the existing save (also for copy-on-write images); `param.sfo` and the save database get its block counts. A new image is only created when the user does not have the save yet or the files do not fit.\r\n\r\n## Updating\r\n\r\nThe easiest way is \"Send ELF\" in the PS5 USB Formatter. For the app tile, copy the folder `PPSA86920` from the ZIP to `/data/homebrew/` and choose \"Re-register tile\" in the web interface.\r\n\r\n| File | Purpose |\r\n|---|---|\r\n| `PS5-USB-Formatierer.exe` | Windows: on the PS5 (over the network) and on the PC, with built-in ELF |\r\n| `USB-Formatierer.exe` | Windows without PS5 features: all file systems, partitions, image backup |\r\n| `…-x86_64.AppImage`, `…-aarch64.AppImage` | the same programs for Linux (Intel/AMD or ARM64), `.zsync` for \"Update now\" |\r\n| `…-linux-x86_64.tar.gz`, `…-linux-aarch64.tar.gz` | Linux as an archive: extract and start |\r\n| `usb_format.elf` | formatter as a payload for the ELF loader (port 9021) |\r\n| `PPSA86920.zip` | app tile |\r\n| `SHA256SUMS` | checksums of all files |\r\n\r\n\r\n<details><summary>Deutsch</summary>\r\n\r\n#### Hinzugefügt\r\n\r\n- Spielstände: Die Spielstände des Switch-Emulators ProsperoEden (`/data/prosperoeden`) stehen als ein Eintrag „ProsperoEden“ in der Liste, wie im PS5 Cooling & System Center. Sie werden mit der roh..."
     },
     {
       "id": "ps5-y2jb-autoloader-usb-y2jb-installer",
@@ -660,19 +660,19 @@
       "release_notes": "## Changelog\r\n### Dependencies\r\n* Updated @ufm42's Wobkot to [`728f988`](https://github.com/ufm42/wobkot/tree/728f988)\r\n  - Relapse now works fully offline.\r\n* Updated [ps5-unified-autoloader](https://github.com/itsPLK/ps5-unified-autoloader) to v0.1.8\r\n  - includes bundled [Payload Manager](https://github.com/itsPLK/ps5-payload-manager) v0.6.6\r\n* Updated [ps5-elfldr](https://github.com/itsPLK/ps5-elfldr) to v0.28\r\n\r\n### Changed\r\n* Dropped the Poops payload; Wobkot Relapse is the only kernel exploit.\r\n\r\n---\r\n\r\n### [Setup Instructions - see README](https://github.com/itsPLK/ps5-webkit-autoloader#setup-instructions)\r\n\r\n[Discussion thread for this release](https://github.com/itsPLK/ps5-webkit-autoloader/discussions/31)\r\n\r\n---\r\n\r\n## Downloads\r\n\r\n| Platform | File |\r\n|---|---|\r\n| **PS5** (installer payload) | [webkit-autoloader-installer_v0.9.0.elf](https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf) |\r\n| **Linux / macOS / WSL** (installer-host) | [webkit-autoloader-host_v0.9.0.py](https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-host_v0.9.0.py) |\r\n| **Windows** (installer-host) | [webkit-autoloader-host_v0.9.0.exe](https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-host_v0.9.0.exe) |\r\n\r\n---\r\n\r\n**Full Changelog** (since [v0.8.4](https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.8.4)): https://github.com/itsPLK/ps5-webkit-autoloader/compare/v0.8.4...v0.9.0\r\n"
     },
     {
-      "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v0.9.2",
+      "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v1.0",
       "name": "ps5-webkit-autoloader",
-      "filename": "webkit-autoloader-installer_v0.9.2.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/webkit-autoloader-installer_v0.9.2.elf",
+      "filename": "webkit-autoloader-installer_v1.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/webkit-autoloader-installer_v1.0.elf",
       "source": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases/download/0.9.2/webkit-autoloader-installer_v0.9.2.elf",
-      "description": "v0.9.2 (ELF Only Build) by h1z1z1h16584",
-      "last_update": "2026-11-23",
-      "version": "0.9.2",
+      "source_direct": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases/download/v1.0/webkit-autoloader-installer_v1.0.elf",
+      "description": "v1.0 by h1z1z1h16584",
+      "last_update": "2026-12-07",
+      "version": "v1.0",
       "author": "h1z1z1h16584",
       "category": "Networking & Servers",
-      "checksum": "d7887a5f87f02f8f1410aeb61c26d4beadb37f4a76ab63237db4b4e338c9d770",
-      "release_notes": "Added support for older firmwares. Now supports 3.XX to 13.XX using wobkot. Runs under 4 seconds.\r\n\r\n"
+      "checksum": "30aabc4facbc384e0b161e28b6b8bb868320081b64e1d34f3bddf573f992a852",
+      "release_notes": "This is an automated build containing only the installer ELF payload. The unified-autoloader submodule is pinned to v0.1.5-915a65e."
     },
     {
       "id": "ps5-custom-tool-manager--ps5.custom.tool.manager.v1",
@@ -1002,21 +1002,6 @@
       "category": "Pre-release",
       "checksum": "a9200b4a0c8c094bcbc05514cc7a4ffd397ca531fb2b70d3985f366df64260d5",
       "release_notes": "> [!WARNING]\n> This is a **pre-release / test build** from branch `main`. It is intended for early testing and may contain bugs, experimental features, or unfinished changes.\n\n## Downloads\n\n| Platform | File |\n|---|---|\n| **PS5** (installer payload) | [webkit-autoloader-installer_v0.8.3-kp-fix.elf](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-installer_v0.8.3-kp-fix.elf) |\n| **Linux / macOS / WSL** (installer-host) | [webkit-autoloader-host_v0.8.3-kp-fix.py](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-host_v0.8.3-kp-fix.py) |\n| **Windows** (installer-host) | [webkit-autoloader-host_v0.8.3-kp-fix.exe](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-host_v0.8.3-kp-fix.exe) |\n\n---\n\n**Full Changelog** (since [v0.6.1-kp-fix](https://github.com/srbraboo/ps5-webkit-autoloader/releases/tag/v0.6.1-kp-fix)): https://github.com/srbraboo/ps5-webkit-autoloader/compare/v0.6.1-kp-fix...v0.8.3-kp-fix\n"
-    },
-    {
-      "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v0.9.0-pre-20261207193450-prerelease",
-      "name": "ps5-webkit-autoloader [Pre-release]",
-      "filename": "webkit-autoloader-installer_v0.9.0-pre-20261207193450 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/webkit-autoloader-installer_v0.9.0-pre-20261207193450%20%5BPre-release%5D.elf",
-      "source": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/h1z1z1h16584/ps5-webkit-autoloader/releases/download/v0.9.0-pre-20261207193450/webkit-autoloader-installer_v0.9.0-pre-20261207193450.elf",
-      "description": "v0.9.0-pre-20261207193450 (ELF Only Build) [Pre-release] by h1z1z1h16584",
-      "last_update": "2026-12-07",
-      "version": "v0.9.0-pre-20261207193450",
-      "author": "h1z1z1h16584",
-      "category": "Pre-release",
-      "checksum": "30aabc4facbc384e0b161e28b6b8bb868320081b64e1d34f3bddf573f992a852",
-      "release_notes": "This is an automated build containing only the installer ELF payload. The unified-autoloader submodule is pinned to v0.1.5-915a65e."
     },
     {
       "id": "ps5-wh-widgets-wh_bridge-prerelease",
