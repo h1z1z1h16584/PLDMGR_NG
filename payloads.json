@@ -555,21 +555,6 @@
       "release_notes": "### Kstuff-NG 1.04 Beta\r\n**Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n**Changes since v1.03:**\r\n\r\n- Faster startup and FPKG patch installation  (Thanks to @Pharaoh2k).\r\n- Fixed a kernel panic that could occur when launching a kstuff (Thanks to @Pharaoh2k). \r\n- Improved stability during rest mode, game loading, and ShellUI patching.\r\n- Fixed occasional app.db patch failures.\r\n- Hardened SELF, RIF, and legacy EEKPFS handling with additional bounds checks.\r\n- Removed unused debugger code and disabled pre-worker A53 reads; improved build reliability and diagnostics.\r\n\r\nRecommended startup sequence for maximum loading speed: kstuff-ng -> shadowmountplus -> nanodns -> ftpsrv\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
     },
     {
-      "id": "onionhen-onionhen",
-      "name": "onionHEN",
-      "filename": "OnionHEN_v0.9.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/OnionHEN_v0.9.0.elf",
-      "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
-      "description": "OnionHEN v0.9.0 by aydencharles",
-      "last_update": "2026-10-15",
-      "version": "v0.9.0",
-      "author": "aydencharles",
-      "category": "Kernel & Exploitation",
-      "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
-      "release_notes": "# OnionHEN v0.9.0\n\nOnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, injects a Toolbox into the home screen, and adds cheats, a game overlay, payload management, and background services.\n\n**Version:** v0.9.0 is the stable release following v0.9.0-beta1 and v0.9.0-beta2. It brings together their changes since [v0.0.13](https://github.com/aydencharles/onionHEN/releases/tag/v0.0.13).\n\n**Firmware:** Adds support for **13.0-13.6** and **some 5.50 consoles**, alongside the firmware supported by v0.0.13. Please include your exact firmware and console behavior when reporting a problem.\n\n**Download:** `OnionHEN.elf` (Release build; SHA-256: `1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212`).\n\n## What changed since v0.0.13\n\n### Firmware compatibility\n\nThis release adds support for firmware **13.0-13.6** and **some 5.50 consoles**. Reports from real hardware are welcome.\n\n### Cheats\n\nOn firmware 4.03, opening the cheats menu for a game with no cheats could take about 40 seconds, then leave the home screen unresponsive until a forced reboot ([#97](https://github.com/aydencharles/onionHEN/issues/97), [#103](https://github.com/aydencharles/onionHEN/issues/103)). The beta2 fix makes an empty menu return in a few seconds without stalling ShellUI. The reporter on #103 confirmed the problem was gone in an early beta2 build.\n\nLong cheat names are also truncated on UTF-8 boundaries.\n\n### elfldr\n\nv0.0.13 needed elfldr v0.22 because it loaded the cache through a `file:` URI. v0.9.0 sends a normal ELF to port **9021**, so older elfldr builds work again. An external elfldr must still be listening on 9021.\n\n### Also\n\n- The bundled kstuff is **kstuff-lite 1.11**, up from 1.10 in v0.0.13.\n- Toolbox strings cover the remaining PS5 system languages. Startup toasts credit the author and thank contributors; the thanks toast can be turned off in Preferences. The About page lists testers and donors.\n- Daemon, bootstrapper, and ShellUI share `/data/OnionHEN/OnionH..."
-    },
-    {
       "id": "ps5debug-ng-ps5debug-ng_v1.3.3",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_v1.3.3.elf",
@@ -931,17 +916,17 @@
     {
       "id": "onionhen-onionhen-prerelease",
       "name": "onionHEN [Pre-release]",
-      "filename": "OnionHEN_nightly-2026-12-07 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_nightly-2026-12-07%20%5BPre-release%5D.elf",
+      "filename": "OnionHEN_v1.0.0-beta3 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/OnionHEN_v1.0.0-beta3%20%5BPre-release%5D.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-07/OnionHEN.elf",
-      "description": "Nightly build 2026-12-07 (446944d) [Pre-release] by aydencharles",
-      "last_update": "2026-12-06",
-      "version": "nightly-2026-12-07",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "description": "OnionHEN v1.0.0-beta3 [Pre-release] by aydencharles",
+      "last_update": "2026-12-07",
+      "version": "v1.0.0-beta3",
       "author": "aydencharles",
       "category": "Pre-release",
-      "checksum": "b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4",
-      "release_notes": "Automated **Release** build of `main` for **2026-12-07** at [`446944d`](https://github.com/aydencharles/onionHEN/commit/446944d8bd355e5796114758947de1183ce00950), built 2026-12-07 06:21 CST.\n\nThis is an untested development build. Use the latest stable release unless you want to try new changes early.\n\n- Changes since previous nightly (`nightly-2026-12-05`): [`77de7c2...446944d`](https://github.com/aydencharles/onionHEN/compare/77de7c27a3c13d3de1f36b345f3bae0109cf4875...446944d8bd355e5796114758947de1183ce00950)\n- Changes since v1.0.0-beta2: [`v1.0.0-beta2...446944d`](https://github.com/aydencharles/onionHEN/compare/v1.0.0-beta2...446944d8bd355e5796114758947de1183ce00950)\n- `OnionHEN.elf` SHA-256: `b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4`\n"
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+      "release_notes": "# OnionHEN v1.0.0-beta3\n\nOnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. It prepares the system, adds a Toolbox to Settings and the home screen, and brings cheats, XML game patches, an in-game overlay, payload management, and plugin support.\n\n**Version:** `v1.0.0-beta3` is the latest release following [v1.0.0-beta2](https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta2), bringing stability fixes for ShellUI and Rest Mode recovery on top of all v1.0.0 updates since [v0.9.0](https://github.com/aydencharles/onionHEN/releases/tag/v0.9.0).\n\n**Firmware:** Supports the same firmware range as `v0.9.0`, plus consoles on the **4.03 OTA** home screen. Please include your exact firmware and what happened when reporting a problem.\n\n**Download:** `OnionHEN.elf` (Release build; `4.16 MiB`; SHA-256: `a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8`).\n\n---\n\n## What's new since v1.0.0-beta2\n\n### ShellUI Stability & Rest Mode Recovery\n\n- **Eliminated ShellUI UI-thread hangs:** Removed blocking `pthread_join` calls from the ShellUI UI main thread in plugin progress dialogs and Remote Play pairing, added a 100ms pairing poll interval, deferred PUI/UILib scene bindings to `OnRender_Hook` on worker fallback, and widened the foreground main-thread handoff window.\n- **Fixed false Rest Mode recovery:** Properly distinguished genuine standby/resume cycles from awake mid-session `SceShellUI` restarts so awake restarts no longer trigger unnecessary Rest Mode delays or notifications.\n- **Prevented duplicate ShellUI injections & helper interference:** Ignored non-`SceShellUI` child helper processes (such as `WebProcess`) under `NPXS40087` so they cannot clear Toolbox readiness, added a per-PID `ShelluiInstanceLock` (`O_CLOEXEC` `flock`) to prevent duplicate detours inside the same `SceShellUI` process, and made daemon ShellUI recovery queueing non-blocking with prompt exit abort.\n- **Cleanup:** Removed unused legacy code, headers, and obsolete icon assets.\n\n---\n\n## Impo..."
     },
     {
       "id": "ps5-pkg-manager-pkgmgr_v1.2.1-prerelease",
