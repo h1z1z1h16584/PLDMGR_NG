@@ -418,7 +418,7 @@
       "author": "h1z1z1h16584",
       "category": "Homebrew",
       "checksum": "94709ba8a1b784a928b3bb5acb5ab947794fd7c79e8192a8e729557ca9032ea9",
-      "release_notes": "## v2.0\n\nAutomated stable build from `main` @ `52b01d79554c5d81603f88ca88baccaffe971029`.\n\n### Assets\n- `download0.dat` — raw UFS2 image (~321 MB). FTP to `/user/download/PPSA0165*/`.\n- `download0.dat.zip` — same image, zipped (~1–2 MB). **Extract before use.**\n- `y2jb_update.zip` — place on the root of a USB drive to update the autoloader.\n- `usb-y2jb-installer.elf` — standalone payload to install `download0.dat` from USB.\n\n### Recent changes\nSee [CHANGELOG.md](https://github.com/h1z1z1h16584/ps5-y2jb-autoloader/blob/main/CHANGELOG.md) for the full history.\n"
+      "release_notes": "## v2.0\r\n\r\nAutomated stable build from `main` @ `828d4e82fe03cc1b6a88e22bb88d0fa6d07cee59`.\r\n\r\n### Assets\r\n- `download0.dat` — raw UFS2 image (~321 MB). FTP to `/user/download/PPSA0165*/`.\r\n- `download0.dat.zip` — same image, zipped (~1–2 MB). **Extract before use.**\r\n- `y2jb_update.zip` — place on the root of a USB drive to update the autoloader.\r\n- `usb-y2jb-installer.elf` — standalone payload to install `download0.dat` from USB (also works with download0.dat.zip).\r\n\r\n### Recent changes\r\nSee [CHANGELOG.md](https://github.com/h1z1z1h16584/ps5-y2jb-autoloader/blob/main/CHANGELOG.md) for the full history.\r\n"
     },
     {
       "id": "ps5shopappkg-dpiv2",
