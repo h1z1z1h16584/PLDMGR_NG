@@ -412,13 +412,13 @@
       "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/usb-y2jb-installer_latest.elf",
       "source": "https://github.com/h1z1z1h16584/ps5-y2jb-autoloader/releases",
       "source_direct": "https://github.com/h1z1z1h16584/ps5-y2jb-autoloader/releases/download/latest/usb-y2jb-installer.elf",
-      "description": "v1.0-feda857 by h1z1z1h16584",
+      "description": "v2.0-dccd3ef by h1z1z1h16584",
       "last_update": "2026-11-04",
       "version": "latest",
       "author": "h1z1z1h16584",
       "category": "Homebrew",
       "checksum": "4fec4fde4cce04732f913123804583b64fe727ea6b877bb1dd992e45fd82829d",
-      "release_notes": "## v1.0-feda857\r\nThis version run under 4 seconds.\r\n\r\n- `download0.dat` — raw UFS2 image (~321 MB). FTP to `/user/download/PPSA0165*/`.\r\n- `download0.dat.zip` — same image, zipped (~1–2 MB). **Extract before use.**\r\n- `y2jb_update.zip` — place on the root of a USB drive to update the autoloader.\r\n- `usb-y2jb-installer.elf` — standalone payload to install `download0.dat` from USB. [Guide](https://github.com/h1z1z1h16584/ps5-y2jb-autoloader#default-recommended-usb-installer-payload)"
+      "release_notes": "## v2.0-dccd3ef\n\nAutomated stable build from `main` @ `dccd3ef2b47268be6ff58aca9c93271a1fcf9a30`.\n\n### Assets\n- `download0.dat` — raw UFS2 image (~321 MB). FTP to `/user/download/PPSA0165*/`.\n- `download0.dat.zip` — same image, zipped (~1–2 MB). **Extract before use.**\n- `y2jb_update.zip` — place on the root of a USB drive to update the autoloader.\n- `usb-y2jb-installer.elf` — standalone payload to install `download0.dat` from USB.\n\n### Recent changes\nSee [CHANGELOG.md](https://github.com/h1z1z1h16584/ps5-y2jb-autoloader/blob/main/CHANGELOG.md) for the full history.\n"
     },
     {
       "id": "ps5shopappkg-dpiv2",
