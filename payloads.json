@@ -555,6 +555,20 @@
       "release_notes": "### Kstuff-NG 1.04 Beta\r\n**Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n**Changes since v1.03:**\r\n\r\n- Faster startup and FPKG patch installation  (Thanks to @Pharaoh2k).\r\n- Fixed a kernel panic that could occur when launching a kstuff (Thanks to @Pharaoh2k). \r\n- Improved stability during rest mode, game loading, and ShellUI patching.\r\n- Fixed occasional app.db patch failures.\r\n- Hardened SELF, RIF, and legacy EEKPFS handling with additional bounds checks.\r\n- Removed unused debugger code and disabled pre-worker A53 reads; improved build reliability and diagnostics.\r\n\r\nRecommended startup sequence for maximum loading speed: kstuff-ng -> shadowmountplus -> nanodns -> ftpsrv\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
     },
     {
+      "id": "nexhen-nexhen-ps5",
+      "name": "nexHEN",
+      "filename": "nexHEN-PS5_v1.00.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.00.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "description": "v1.00 RELEASE by ItsJokerZz",
+      "last_update": "2026-12-08",
+      "version": "v1.00",
+      "author": "ItsJokerZz",
+      "category": "Kernel & Exploitation",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0"
+    },
+    {
       "id": "ps5debug-ng-ps5debug-ng_v1.3.3",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_v1.3.3.elf",
