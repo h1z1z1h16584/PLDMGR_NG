@@ -57,7 +57,7 @@ github:gowithme-club/ps5-playtime-tracker
 github:HSgod/ps5-fpsunlocker-gta6
 github:zerodayofficial/NoUpdate
 github:EchoStretch/kstuff-ng
-github:
+github:ItsJokerZz/nexHEN
 github:
 github:
 github:
