@@ -557,16 +557,17 @@
     {
       "id": "nexhen-nexhen-ps5",
       "name": "nexHEN",
-      "filename": "nexHEN-PS5_v1.00.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.00.elf",
+      "filename": "nexHEN-PS5_v1.05.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.05.elf",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
-      "description": "v1.00 RELEASE by ItsJokerZz",
-      "last_update": "2026-12-08",
-      "version": "v1.00",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "description": "v1.05 RELEASE by ItsJokerZz",
+      "last_update": "2026-12-09",
+      "version": "v1.05",
       "author": "ItsJokerZz",
       "category": "Kernel & Exploitation",
-      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0"
+      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
+      "release_notes": "This release brings PS5 support for Itemzflow, more reliable PS5 folders, and package discovery from the root of USB and external drives. It also fixes several PS4 and PS5 issues with folders, plugins, package installs, cheats, the FPS counter, and updates.  \r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/main/CHANGELOG.md) for the full list of changes."
     },
     {
       "id": "ps5debug-ng-ps5debug-ng_v1.3.3",
