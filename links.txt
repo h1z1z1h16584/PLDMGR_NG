@@ -58,7 +58,7 @@ github:HSgod/ps5-fpsunlocker-gta6
 github:zerodayofficial/NoUpdate
 github:EchoStretch/kstuff-ng
 github:ItsJokerZz/nexHEN
-github:
+github:hadobedo/FruitBasket
 github:
 github:
 github:
