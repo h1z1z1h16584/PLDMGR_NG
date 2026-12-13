@@ -528,17 +528,17 @@
     {
       "id": "ytps5-sponsorblock-ytps5",
       "name": "ytps5-sponsorblock",
-      "filename": "ytps5_v1.2.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ytps5_v1.2.0.elf",
+      "filename": "ytps5_v1.3.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ytps5_v1.3.0.elf",
       "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases",
-      "source_direct": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.2.0/ytps5.elf",
-      "description": "v1.2.0 — firmware-agnostic (8.20 and 11.40 verified) by MasterShivnath007",
-      "last_update": "2026-11-05",
-      "version": "v1.2.0",
+      "source_direct": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.3.0/ytps5.elf",
+      "description": "v1.3.0 — comments, channel logo/Description/Subscribe restored; update-check toggle by MasterShivnath007",
+      "last_update": "2026-12-13",
+      "version": "v1.3.0",
       "author": "MasterShivnath007",
       "category": "Homebrew",
-      "checksum": "bbbf486e1e5c632916a22f86381e2948cbefd8d8bbd3ffa33978b954499b1036",
-      "release_notes": "**Firmware-agnostic release — 8.20 and 11.40 verified.**\n\nKernel addresses are now resolved at runtime from the PS5 payload SDK, so the\nsame ELF follows firmware **1.00 through 13.60** instead of a hard-coded\ntable. The kernel layer is firmware-agnostic; the app-side hook still matches\nthe `HTMLScriptExecute` signature of the YouTube build.\n\n## Verified on real hardware\n\n- PS5 **8.20**, YouTube `01.000.003` (`PPSA01652`)\n- PS5 **11.40**, YouTube `01.000.003` (`PPSA01652`) — community test\n\n## What changed\n\n- `allproc` / `root_vnode` come from the SDK's `KERNEL_ADDRESS_*` values;\n  proc fields use `KERNEL_OFFSET_PROC_P_*`.\n- 12.x and 13.x added to the fallback table: 1.00–13.60 is complete (67\n  versions checked).\n- Process walks are bounded; unknown firmware now stops with a clear\n  notification instead of walking a bad pointer.\n- Memory writes are chunked, retried after `mprotect`, then tried through\n  `kernel_proc_copyin`, with a `write[...]` line per region in the log.\n- The app is resumed instead of staying frozen if a pre-hook write fails.\n\n## Install\n\n1. Download `ytps5.elf`.\n2. Payload Manager → local payloads → add `ytps5.elf`.\n3. Run it and wait for **`ytps5: waiting for PPSA01652`**.\n4. Open YouTube (`PPSA01652`).\n\n## Notes\n\n- `PPSA01650`/`PPSA01651` are refused by default (Y2JB daily drivers). Opt in\n  with `allow_y2jb=1` in `/data/ytps5-sponsorblock/config.txt`.\n- Other firmware: the kernel layer should attach from 1.00 to 13.60, but the\n  app build may differ. If it stops at `target not found`, send\n  `/data/ytps5-sponsorblock/injector.log`.\n- Not affiliated with Sony, Google or YouTube. No app packages, keys, DRM\n  tools or copyrighted files are distributed.\n\nSHA-256 of `ytps5.elf`: `bbbf486e1e5c632916a22f86381e2948cbefd8d8bbd3ffa33978b954499b1036`\n"
+      "checksum": "522327b90f73e28b1ae047fcdd7fb0b994087d32e312adaeda1c64f125ef89ac",
+      "release_notes": "- Based on stable 1.2.0 native layer (firmware 1.00-13.60; verified on 8.20 and 11.40).\n- Comments fixed: comment bodies exempt (frameworkUpdates exempt, sponsor free-text scan removed).\n- Channel logo / Description / Subscribe restored: transportControls promotedActions exempt, owner/header ancestor protection, ownerBadges no longer an ad marker.\n- New setting \"Check for updates on startup\": check_update in config.txt, default on, persisted from the settings panel.\n- Ads and sponsored content are still blocked.\n- 11 regression tests pass (source and minified payload).\n"
     },
     {
       "id": "pizza-hen-pizza-hen-v2.00",
@@ -1124,34 +1124,19 @@
       "release_notes": "First public beta of Spotless: the native Spotify app on a jailbroken PS5, signed in with your Spotify account, no PSN required.\n\n### What works\n- Sign-in with the on-screen code or Spotify Connect from your phone\n- Home, browsing, songs, videos and the rest of the native app\n- Background playback while gaming\n- Pause, previous and next from the Now Playing card\n- One-time setup that persists across launches and reboots\n- `Spotless-Restore.elf` puts the original app back\n\n### Tested\nFirmware 13.00 with Spotify 01.017.000 (PPSA05688). Other firmware versions are untested; reports welcome. Spotless refuses frontend versions it does not recognise.\n\n### Install\n1. Install Spotify 01.017.000 ([package guide](https://github.com/abhi245y/spotless/blob/main/docs/PACKAGES.md)).\n2. Load `Spotless.elf` with your ELF loader or Payload Manager.\n3. Open Spotify and wait on the login screen for *UI patch installed*.\n4. Close Spotify fully, reopen and sign in.\n\nFull guide: [INSTALL.md](https://github.com/abhi245y/spotless/blob/main/INSTALL.md)\n\n### Known issues\n- **Music > Music sources > Spotify** still shows *Link* and opens Sony's account-linking flow. Spotify itself is signed in and works normally.\n\n### Assets\n- `Spotless.elf`, `Spotless-Restore.elf` and their `.sha256` files\n- `Spotless.meta.json` for loaders that read metadata\n- `merge_pkg.py` and `cleanup_console.py` (optional tools, see the docs)\n- `SHA256SUMS` covering every file\n"
     },
     {
-      "id": "ytps5-sponsorblock-ytps5-locate-prerelease",
-      "name": "ytps5-sponsorblock [Pre-release]",
-      "filename": "ytps5-locate_v1.2.2-beta.1 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/ytps5-locate_v1.2.2-beta.1%20%5BPre-release%5D.elf",
-      "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases",
-      "source_direct": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.2.2-beta.1/ytps5-locate.elf",
-      "description": "v1.2.2-beta.1 - universal app-build signatures [Pre-release] by MasterShivnath007",
-      "last_update": "2026-12-08",
-      "version": "v1.2.2-beta.1",
-      "author": "MasterShivnath007",
-      "category": "Pre-release",
-      "checksum": "7e7a456c75be5b9c5d9f34e577fd495cfd673b75e9a1d6187bf0cc18d0c14908",
-      "release_notes": "Signatures for the newer YouTube app builds. No other behaviour changes.\n\n**Added**\n\n- Scan patterns for YouTube `01.009.253` (the build used on firmware 13.60 with `PPSA01650`), contributed by [@imloualvaro](https://github.com/imloualvaro) in #3 and re-implemented here as three variants: an exact match, a wildcarded version for stack size and member offset, and an `endbr64` variant.\n- The scanner still tries the older patterns first, so one build covers `01.000.003` (8.20 / 11.40), `01.000.030` (12.20+) and `01.009.253` (13.60).\n\n**Carried over from 1.2.1**\n\n- No generic fallback signature: an unrecognised app build reports `target not found` instead of patching a look-alike function.\n- Revert on silence: if no script executes within 12 seconds, the original bytes are restored and the app keeps running unpatched.\n- One-shot injection, and the already-running guard that leaves a resident app alone.\n\n**Status**\n\n- `01.009.253` is verified by its contributor on 13.60, not by us. If the pattern misses, the revert path restores the app instead of leaving a dead hook.\n- `PPSA01650` is the Y2JB title and is refused by default: it needs `patch_title=PPSA01650` **and** `allow_y2jb=1`, plus starting the payload before opening YouTube.\n\n**Assets**\n\n- `ytps5.elf` - SHA-256 `40c19ab49acd604904560926557507b277d4b06def1a24cb6f7547bc7d5e2c31`\n- `ytps5-locate.elf` - SHA-256 `7e7a456c75be5b9c5d9f34e577fd495cfd673b75e9a1d6187bf0cc18d0c14908`\n\n\n## Verified\n\n- Ad stripping, the ytps5 settings row and SponsorBlock confirmed working on firmware 8.20 with YouTube `01.000.003`: pre-roll, mid-roll and the sponsored card in the home feed are removed.\n- `01.009.253` (13.60) is contributed and credited, and still needs confirmation on 13.60 hardware.\n- Tests must start the payload before opening YouTube. An app that is already running is left untouched by design and reports `ytps5: <title> is already open - close it first`.\n"
-    },
-    {
       "id": "ytps5-sponsorblock-ytps5-prerelease",
       "name": "ytps5-sponsorblock [Pre-release]",
-      "filename": "ytps5_v1.2.2-beta.1 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/ytps5_v1.2.2-beta.1%20%5BPre-release%5D.elf",
+      "filename": "ytps5_v1.2.0-beta.2 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/ytps5_v1.2.0-beta.2%20%5BPre-release%5D.elf",
       "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases",
-      "source_direct": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.2.2-beta.1/ytps5.elf",
-      "description": "v1.2.2-beta.1 - universal app-build signatures [Pre-release] by MasterShivnath007",
-      "last_update": "2026-12-08",
-      "version": "v1.2.2-beta.1",
+      "source_direct": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.2.0-beta.2/ytps5.elf",
+      "description": "v1.2.0-beta.2 — firmware-agnostic test build (1.00–13.60) [Pre-release] by MasterShivnath007",
+      "last_update": "2026-11-05",
+      "version": "v1.2.0-beta.2",
       "author": "MasterShivnath007",
       "category": "Pre-release",
-      "checksum": "40c19ab49acd604904560926557507b277d4b06def1a24cb6f7547bc7d5e2c31",
-      "release_notes": "Signatures for the newer YouTube app builds. No other behaviour changes.\n\n**Added**\n\n- Scan patterns for YouTube `01.009.253` (the build used on firmware 13.60 with `PPSA01650`), contributed by [@imloualvaro](https://github.com/imloualvaro) in #3 and re-implemented here as three variants: an exact match, a wildcarded version for stack size and member offset, and an `endbr64` variant.\n- The scanner still tries the older patterns first, so one build covers `01.000.003` (8.20 / 11.40), `01.000.030` (12.20+) and `01.009.253` (13.60).\n\n**Carried over from 1.2.1**\n\n- No generic fallback signature: an unrecognised app build reports `target not found` instead of patching a look-alike function.\n- Revert on silence: if no script executes within 12 seconds, the original bytes are restored and the app keeps running unpatched.\n- One-shot injection, and the already-running guard that leaves a resident app alone.\n\n**Status**\n\n- `01.009.253` is verified by its contributor on 13.60, not by us. If the pattern misses, the revert path restores the app instead of leaving a dead hook.\n- `PPSA01650` is the Y2JB title and is refused by default: it needs `patch_title=PPSA01650` **and** `allow_y2jb=1`, plus starting the payload before opening YouTube.\n\n**Assets**\n\n- `ytps5.elf` - SHA-256 `40c19ab49acd604904560926557507b277d4b06def1a24cb6f7547bc7d5e2c31`\n- `ytps5-locate.elf` - SHA-256 `7e7a456c75be5b9c5d9f34e577fd495cfd673b75e9a1d6187bf0cc18d0c14908`\n\n\n## Verified\n\n- Ad stripping, the ytps5 settings row and SponsorBlock confirmed working on firmware 8.20 with YouTube `01.000.003`: pre-roll, mid-roll and the sponsored card in the home feed are removed.\n- `01.009.253` (13.60) is contributed and credited, and still needs confirmation on 13.60 hardware.\n- Tests must start the payload before opening YouTube. An app that is already running is left untouched by design and reports `ytps5: <title> is already open - close it first`.\n"
+      "checksum": "5a63a26262cbc91782cc463679596c100cf8b4d0293624a68643c3745484f594",
+      "release_notes": "**Experimental firmware-agnostic build — testers wanted.**\n\nThis is the first build that is not tied to one firmware. Kernel addresses\nare resolved at runtime from the PS5 payload SDK, so the same ELF follows\nfirmware **1.00 through 13.60** instead of a hard-coded table.\n\n## What changed\n\n- `allproc` and `root_vnode` now come from the SDK's runtime\n  `KERNEL_ADDRESS_*` values; proc fields use `KERNEL_OFFSET_PROC_P_*`.\n- Process walks are bounded, and the pid is re-read through the struct. An\n  unknown firmware now stops with a notification instead of walking a bad\n  pointer and hanging.\n- 12.x and 13.x added to the fallback table: 1.00 to 13.60 is now complete\n  (67 versions checked).\n- Memory writes are chunked into 4 KB, retried after `mprotect`, and then\n  tried through `kernel_proc_copyin`, with one `write[...]` log line per\n  region that includes the protection, error number and verification.\n- If a pre-hook write fails, the app is resumed instead of staying frozen.\n\n## Verified\n\nFirmware **8.20**, YouTube `01.000.003` (`PPSA01652`): attach, target\nscan, all six writes, hook installed, **1 script injected**.\n\n## Still unverified\n\n- **Firmware 11.40:** this build targets the `write failed` reported in\n  issue #1. It should now either succeed or name the exact failing region in\n  `injector.log`. Not confirmed yet.\n- **12.x / 13.x:** the kernel addresses are covered by the SDK, but the\n  YouTube app build on those firmwares may use a different\n  `HTMLScriptExecute` signature. If so, it stops safely at\n  `target not found`.\n\n## If you test it\n\nRun `ytps5.elf` as usual. If it fails, send\n`/data/ytps5-sponsorblock/injector.log`. The log now contains\n`build: fw-agnostic diag`, `sdk: fw=`, `sections:`, and one\n`write[...]` line per region.\n\nSHA-256 of `ytps5.elf`: `5a63a26262cbc91782cc463679596c100cf8b4d0293624a68643c3745484f594`\n"
     },
     {
       "id": "archived-etahen-99.0",
