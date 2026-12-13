@@ -617,17 +617,17 @@
     {
       "id": "nexhen-nexhen-ps5",
       "name": "nexHEN",
-      "filename": "nexHEN-PS5_v1.05.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.05.elf",
+      "filename": "nexHEN-PS5_v1.10.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.10.elf",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
-      "description": "v1.05 RELEASE by ItsJokerZz",
-      "last_update": "2026-12-09",
-      "version": "v1.05",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
+      "description": "v1.10 RELEASE by ItsJokerZz",
+      "last_update": "2026-12-13",
+      "version": "v1.10",
       "author": "ItsJokerZz",
       "category": "Kernel & Exploitation",
-      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
-      "release_notes": "This release brings PS5 support for Itemzflow, more reliable PS5 folders, and package discovery from the root of USB and external drives. It also fixes several PS4 and PS5 issues with folders, plugins, package installs, cheats, the FPS counter, and updates.  \r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/main/CHANGELOG.md) for the full list of changes."
+      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
+      "release_notes": "This release fixes the PS5 system UI crash on 5.10, 9.00 and 9.20, brings folders and the Control Center entry to firmware 6.xx through 8.xx, and gets nexHEN loading on 3.xx. Payloads and plugins from other HENs are now found in their own folders, SELF payloads and plugins load on both consoles, and PS4 adds PS4-Kernel-SDK and legacy ELF payloads. It also fixes package installs from uploads and links, FTP uploads of plugins, the game overlay, the PS4 FPS counter, and PS5 notifications, and adds debug switches to the toolbox.\r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/main/CHANGELOG.md) for the full list of changes."
     },
     {
       "id": "ps5debug-ng-ps5debug-ng_v1.3.3",
