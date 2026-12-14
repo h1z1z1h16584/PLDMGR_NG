@@ -855,19 +855,19 @@
       "release_notes": "- Added support for PS5 backport patches that previously appeared as unknown packages\n- Show an \"SDK target\" badge for PS5 packages when the executable's SDK version can be read reliably\n- Improved installed-version detection so newer PS5 patches can be installed and already installed updates are correctly recognized\n\nFull Changelog: https://github.com/itsPLK/ps5-pkg-manager/compare/v1.5.0...v1.5.1\n"
     },
     {
-      "id": "ps5-playtime-tracker-gowithme.club_v1.5.0",
+      "id": "ps5-playtime-tracker-gowithme.club_v1.6.0",
       "name": "ps5-playtime-tracker",
-      "filename": "gowithme.club_v1.5.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.5.0.elf",
+      "filename": "gowithme.club_v1.6.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/System%20Utilities/gowithme.club_v1.6.0.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker/releases",
-      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.5.0/gowithme.club_v1.5.0.elf",
-      "description": "PS5 playtime tracker 1.5.0 by gowithme-club",
-      "last_update": "2026-12-05",
-      "version": "v1.5.0",
+      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.0/gowithme.club_v1.6.0.elf",
+      "description": "PS5 Playtime Tracker 1.6.0 by gowithme-club",
+      "last_update": "2026-12-14",
+      "version": "v1.6.0",
       "author": "gowithme-club",
       "category": "System Utilities",
-      "checksum": "a3fb28673c88d58c1566b75045335459e160c7a944ad719bd2e09e42dbf90e5c",
-      "release_notes": "- Support for 28 languages: notifications and the tile follow the console's language.\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.5.0.elf` | `a3fb28673c88d58c1566b75045335459e160c7a944ad719bd2e09e42dbf90e5c` |\n"
+      "checksum": "b8ee0aa99529750cc3967678341347d8826f312d50f70eec0d59f285e1845a17",
+      "release_notes": "- Added hours played before the tracker was installed, for games still installed.\n- Added names for sessions of games deleted from the console.\n- Added PS4 trophies earned while the tracker was not running.\n- Added autoload under Payload Manager.\n- Added a Settings screen to the tile, with Notifications and Autoload.\n- Added the latest sessions sent to the tile.\n- Added a Help screen to the tile, with QR codes for Telegram, Discord and GitHub.\n- Added Send a report to the Help screen: the tracker's logs go to support, and you get a code to quote.\n- Added the time left before the pairing code changes.\n- Changed the tile's screens to match the Switch and PS3 trackers.\n- Changed the first load of play history to take seconds.\n- Changed the tile's icon.\n\n**Install:** see the [README](https://github.com/gowithme-club/ps5-playtime-tracker#install). To update, load the new file; the console stays linked.\n\n| File | SHA-256 |\n| --- | --- |\n| `gowithme.club_v1.6.0.elf` | `b8ee0aa99529750cc3967678341347d8826f312d50f70eec0d59f285e1845a17` |\n"
     },
     {
       "id": "cheatrunner-cheatrunner-prerelease",
