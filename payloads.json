@@ -602,17 +602,17 @@
     {
       "id": "kstuff-ng-kstuff",
       "name": "kstuff-ng",
-      "filename": "kstuff_v1.04.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/kstuff_v1.04.elf",
+      "filename": "kstuff_v1.05.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/kstuff_v1.05.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "description": "Kstuff-NG v1.04 by EchoStretch",
-      "last_update": "2026-12-04",
-      "version": "v1.04",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "description": "Kstuff-NG v1.05 by EchoStretch",
+      "last_update": "2026-12-16",
+      "version": "v1.05",
       "author": "EchoStretch",
       "category": "Kernel & Exploitation",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "release_notes": "### Kstuff-NG 1.04 Beta\r\n**Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @ArkSama, @AsakuraFuuko,  @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif  and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n**Changes since v1.03:**\r\n\r\n- Faster startup and FPKG patch installation  (Thanks to @Pharaoh2k).\r\n- Fixed a kernel panic that could occur when launching a kstuff (Thanks to @Pharaoh2k). \r\n- Improved stability during rest mode, game loading, and ShellUI patching.\r\n- Fixed occasional app.db patch failures.\r\n- Hardened SELF, RIF, and legacy EEKPFS handling with additional bounds checks.\r\n- Removed unused debugger code and disabled pre-worker A53 reads; improved build reliability and diagnostics.\r\n\r\nRecommended startup sequence for maximum loading speed: kstuff-ng -> shadowmountplus -> nanodns -> ftpsrv\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)"
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "release_notes": "**Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @Pharaoh2k, @ArkSama, @AsakuraFuuko, @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n**Changes since v1.04:**\r\n\r\n- Significantly reduced background CPU overhead during normal system use and game launches by pre-filtering ShellCore NPDRM ioctl hooks and caching the active firmware profile per CPU, verified on FW 4.03 and 13.60 (Thanks to @Pharaoh2k).\r\n- Fixed a rare CPU hang that could occur when a thread entered UELF with a pending floating-point exception (Thanks to @Pharaoh2k).\r\n- Improved Rest Mode stability by handling standby resume states cleanly and rolling back suspend hooks if sleep preparation fails (Thanks to @Pharaoh2k).\r\n- Hardened PS5 FPKG patching, plaintext mounting, fake-key handling, and FSELF verification for more reliable game loading (Thanks to @Pharaoh2k).\r\n- Improved ShellUI patching safety and reduced idle background polling when ShellUI is already patched (Thanks to @Pharaoh2k).\r\n- Fixed internal syscall lookup, debug-register cleanup, diagnostic snapshot bounds checks, and incremental build dependencies (Thanks to @Pharaoh2k).\r\n\r\nRecommended startup sequence for maximum loading speed: kstuff-ng -> *shadowmountplus -> nanodns -> ftpsrv\r\n*Use shadowmountplus only if needed.\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)\r\n"
     },
     {
       "id": "nexhen-nexhen-ps5",
