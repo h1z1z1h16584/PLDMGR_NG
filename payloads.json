@@ -442,13 +442,13 @@
       "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/patchdl_0.3.17_v0.3.17.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
       "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
-      "description": "v0.3.17 by knutwurst",
+      "description": "PatchDL 0.3.17 by knutwurst",
       "last_update": "2026-12-15",
       "version": "v0.3.17",
       "author": "knutwurst",
       "category": "Homebrew",
       "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
-      "release_notes": "**Full Changelog**: https://github.com/knutwurst/ps5-patchdl/compare/v0.3.16...v0.3.17"
+      "release_notes": "- When the version list for \"Other versions\" can't be loaded, the dialog now says why: which step failed, the HTTP status and the curl result, for example \"page, timeout, HTTP 200, curl 28\". It doesn't make the list load more often, but a bug report now shows whether the catalog was slow or changed (#38).\n- Every release now carries `payloads.json` next to the ELF. Adding `https://github.com/knutwurst/ps5-patchdl/releases/latest/download/payloads.json` as a custom source in the Payload Manager should let it fetch PatchDL updates itself. I haven't tried that on a console yet (#37).\n\nSend `patchdl_0.3.17.elf` to your PS5 with your ELF loader and open the address from the notification.\n\nSHA-256 of `patchdl_0.3.17.elf`: `d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106`\n\n<sub>PatchDL downloads official, unmodified updates for games already installed on your console. Not affiliated with Sony Interactive Entertainment.</sub>\n"
     },
     {
       "id": "ps5-usb-formatierer-usb_format",
