@@ -612,7 +612,7 @@
       "author": "EchoStretch",
       "category": "Kernel & Exploitation",
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
-      "release_notes": "**Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @Pharaoh2k, @ArkSama, @AsakuraFuuko, @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n**Changes since v1.04:**\r\n\r\n- Significantly reduced background CPU overhead during normal system use and game launches by pre-filtering ShellCore NPDRM ioctl hooks and caching the active firmware profile per CPU, verified on FW 4.03 and 13.60 (Thanks to @Pharaoh2k).\r\n- Fixed a rare CPU hang that could occur when a thread entered UELF with a pending floating-point exception (Thanks to @Pharaoh2k).\r\n- Improved Rest Mode stability by handling standby resume states cleanly and rolling back suspend hooks if sleep preparation fails (Thanks to @Pharaoh2k).\r\n- Hardened PS5 FPKG patching, plaintext mounting, fake-key handling, and FSELF verification for more reliable game loading (Thanks to @Pharaoh2k).\r\n- Improved ShellUI patching safety and reduced idle background polling when ShellUI is already patched (Thanks to @Pharaoh2k).\r\n- Fixed internal syscall lookup, debug-register cleanup, diagnostic snapshot bounds checks, and incremental build dependencies (Thanks to @Pharaoh2k).\r\n\r\nRecommended startup sequence for maximum loading speed: kstuff-ng -> *shadowmountplus -> nanodns -> ftpsrv\r\n*Use shadowmountplus only if needed.\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)\r\n"
+      "release_notes": "**Supports Firmware 1.00-13.60**\r\n\r\nA huge thanks to @sleirsgoevy for the help and creating this project, and to @drakmor, @Pharaoh2k, @ArkSama, @AsakuraFuuko, @zecoxao, @flatz, @idlesauce, @buzzer-re and @Al-Azif and everyone else who contributed. Your work and support are greatly appreciated!\r\n\r\n**Changes since v1.04:**\r\n\r\n- Significantly reduced background CPU overhead during normal system use and game launches by pre-filtering ShellCore NPDRM ioctl hooks and caching the active firmware profile per CPU, verified on FW 4.03 and 13.60 (Thanks to @Pharaoh2k).\r\n- Fixed a rare CPU hang that could occur when a thread entered UELF with a pending floating-point exception (Thanks to @Pharaoh2k).\r\n- Improved Rest Mode stability by handling standby resume states cleanly and rolling back suspend hooks if sleep preparation fails (Thanks to @Pharaoh2k).\r\n- Hardened PS5 FPKG patching, plaintext mounting, fake-key handling, and FSELF verification for more reliable game loading (Thanks to @Pharaoh2k).\r\n- Improved ShellUI patching safety and reduced idle background polling when ShellUI is already patched (Thanks to @Pharaoh2k).\r\n- Fixed internal syscall lookup, debug-register cleanup, diagnostic snapshot bounds checks, and incremental build dependencies (Thanks to @Pharaoh2k).\r\n\r\nRecommended startup sequence for maximum loading speed: kstuff-ng -> *shadowmountplus -> nanodns -> ftpsrv\r\n*Use shadowmountplus only if needed (unnecessary for FPKGs, for example).\r\n\r\n📂 Original Source:\r\n[github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb](https://github.com/sleirsgoevy/ps4jb-payloads/tree/bd-jb)\r\n"
     },
     {
       "id": "nexhen-nexhen-ps5",
@@ -690,34 +690,34 @@
       "release_notes": "- IPv6 support\r\n- Quiet mode\r\n- Yandex.DNS fix (remove old nanodns.ini)\r\n\r\nFW PS5 1.00-13.60, PS4 1.00-14.02 "
     },
     {
-      "id": "ps5-web-file-manager-web-file-mgr-v1.16",
+      "id": "ps5-web-file-manager-web-file-mgr-v1.17",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.16.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/web-file-mgr-v1.16.elf",
+      "filename": "web-file-mgr-v1.17.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/web-file-mgr-v1.17.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
-      "description": "Speed up for writing to the internal disk on low FW. by owendswang",
-      "last_update": "2026-12-09",
-      "version": "v1.16",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "description": "Resumable transfers. Folder size calculation. USB speed optimization. by owendswang",
+      "last_update": "2026-12-16",
+      "version": "v1.17",
       "author": "owendswang",
       "category": "Networking & Servers",
-      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
-      "release_notes": "**Change logs:**\r\n- Break the curse of low speed write to the internal disk `/data/` on low firmware version. Around 150MB/s as I tested on FW 4.03.\r\n- Some UI fixes and backend optimization.\r\n\r\n`wfm-7zip-helper.elf` is still [`v26.06-0`](https://github.com/owendswang/wfm-7zip-helper/releases/tag/v26.06-0)."
+      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+      "release_notes": "**Change logs:**\r\n- Support resumable uploads, copies, cross-drive moves and browser-supported downloads. \r\n  (**Important**: Resuming transfers uses spot checks that may miss file corruption. Resuming a move may delete the only good copy. If unsure, choose Start over.)\r\n- Click the dash in the Size column to calculate folder sizes, with live file counts and sorting support. Inspired from @Dang3rZone for PR #45.\r\n- Improve NTFS and exFAT USB transfer performance.\r\n- Mitigate sustained exFAT USB write slowdowns. Thanks to @Booskazed for PR #52.\r\n- Hide Windows system directories on USB drives.\r\n- Increase the SMB timeout to 30 seconds to accommodate sleeping hard drives.\r\n- Reduce HTTP memory usage and automatically close idle connections.\r\n- Update libsmb2, curl and NTFS-3G.\r\n\r\n`wfm-7zip-helper.elf` is still [`v26.06-0`](https://github.com/owendswang/wfm-7zip-helper/releases/tag/v26.06-0)."
     },
     {
       "id": "ps5-web-file-manager-wfm-7zip-helper",
       "name": "ps5-web-file-manager",
-      "filename": "wfm-7zip-helper_v1.16.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/wfm-7zip-helper_v1.16.elf",
+      "filename": "wfm-7zip-helper_v1.17.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/wfm-7zip-helper_v1.17.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/wfm-7zip-helper.elf",
-      "description": "Speed up for writing to the internal disk on low FW. by owendswang",
-      "last_update": "2026-12-09",
-      "version": "v1.16",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/wfm-7zip-helper.elf",
+      "description": "Resumable transfers. Folder size calculation. USB speed optimization. by owendswang",
+      "last_update": "2026-12-16",
+      "version": "v1.17",
       "author": "owendswang",
       "category": "Networking & Servers",
       "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
-      "release_notes": "**Change logs:**\r\n- Break the curse of low speed write to the internal disk `/data/` on low firmware version. Around 150MB/s as I tested on FW 4.03.\r\n- Some UI fixes and backend optimization.\r\n\r\n`wfm-7zip-helper.elf` is still [`v26.06-0`](https://github.com/owendswang/wfm-7zip-helper/releases/tag/v26.06-0)."
+      "release_notes": "**Change logs:**\r\n- Support resumable uploads, copies, cross-drive moves and browser-supported downloads. \r\n  (**Important**: Resuming transfers uses spot checks that may miss file corruption. Resuming a move may delete the only good copy. If unsure, choose Start over.)\r\n- Click the dash in the Size column to calculate folder sizes, with live file counts and sorting support. Inspired from @Dang3rZone for PR #45.\r\n- Improve NTFS and exFAT USB transfer performance.\r\n- Mitigate sustained exFAT USB write slowdowns. Thanks to @Booskazed for PR #52.\r\n- Hide Windows system directories on USB drives.\r\n- Increase the SMB timeout to 30 seconds to accommodate sleeping hard drives.\r\n- Reduce HTTP memory usage and automatically close idle connections.\r\n- Update libsmb2, curl and NTFS-3G.\r\n\r\n`wfm-7zip-helper.elf` is still [`v26.06-0`](https://github.com/owendswang/wfm-7zip-helper/releases/tag/v26.06-0)."
     },
     {
       "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v0.9.0",
