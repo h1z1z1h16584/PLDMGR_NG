@@ -133,7 +133,7 @@
       "author": "hadobedo",
       "category": "Homebrew",
       "checksum": "fa2929ebde0c0bdd1842981ed7bc1a37548bb3b05aaac518364584b22f1b5b65",
-      "release_notes": "\n- Fixed two things staying highlighted when switching home screen pages. Pressing Cross on an app could also pause your music, skip a song or open Reminders\n- Fixed the [FruityMusic](https://github.com/hadobedo/FruityMusic) widget showing another app’s picture when you moved between icons\n- Fixed home screen icons getting mixed up after updating an app and the wrong icons showing up when you reopened FruitBasket\n- You can now mix C and React Native pages in one app. [Hello World](https://github.com/hadobedo/FruitBasket/tree/v0.3.1/apps/hello) shows how\n\n"
+      "release_notes": "\n- Fixed two things staying highlighted when switching home screen pages. Pressing Cross on an app could also pause your music, skip a song or open Reminders\n- Fixed the [FruityMusic](https://github.com/hadobedo/FruityMusic) widget showing another app’s picture when you moved between icons\n- Fixed home screen icons getting mixed up after updating an app and the wrong icons showing up when you reopened FruitBasket\n- You can now mix C and React Native pages in one app: your C code shares its state with the JS side and gets messages back. [Hello World](https://github.com/hadobedo/FruitBasket/tree/v0.3.1/apps/hello) 0.2.0 shows how, with a Native tab and a React Native tab sharing one tap count\n- New [React Native reference](https://github.com/hadobedo/FruitBasket/blob/v0.3.1/sdk/react-native/reference.md) for text input, lists, images, networking and the controller\n\n"
     },
     {
       "id": "fruitbasket-install-hello",
@@ -148,7 +148,7 @@
       "author": "hadobedo",
       "category": "Homebrew",
       "checksum": "a3231352c043f88dc54d2a7563ec633c9e5f68a069b3bd0d70fd0728fc114f1d",
-      "release_notes": "\n- Fixed two things staying highlighted when switching home screen pages. Pressing Cross on an app could also pause your music, skip a song or open Reminders\n- Fixed the [FruityMusic](https://github.com/hadobedo/FruityMusic) widget showing another app’s picture when you moved between icons\n- Fixed home screen icons getting mixed up after updating an app and the wrong icons showing up when you reopened FruitBasket\n- You can now mix C and React Native pages in one app. [Hello World](https://github.com/hadobedo/FruitBasket/tree/v0.3.1/apps/hello) shows how\n\n"
+      "release_notes": "\n- Fixed two things staying highlighted when switching home screen pages. Pressing Cross on an app could also pause your music, skip a song or open Reminders\n- Fixed the [FruityMusic](https://github.com/hadobedo/FruityMusic) widget showing another app’s picture when you moved between icons\n- Fixed home screen icons getting mixed up after updating an app and the wrong icons showing up when you reopened FruitBasket\n- You can now mix C and React Native pages in one app: your C code shares its state with the JS side and gets messages back. [Hello World](https://github.com/hadobedo/FruitBasket/tree/v0.3.1/apps/hello) 0.2.0 shows how, with a Native tab and a React Native tab sharing one tap count\n- New [React Native reference](https://github.com/hadobedo/FruitBasket/blob/v0.3.1/sdk/react-native/reference.md) for text input, lists, images, networking and the controller\n\n"
     },
     {
       "id": "fruitbasket-install-mvfg",
@@ -163,7 +163,7 @@
       "author": "hadobedo",
       "category": "Homebrew",
       "checksum": "24065d115668d37bfb90e1153c5c5ebada0dc7429047f832e7f8cc84ab5d0abe",
-      "release_notes": "\n- Fixed two things staying highlighted when switching home screen pages. Pressing Cross on an app could also pause your music, skip a song or open Reminders\n- Fixed the [FruityMusic](https://github.com/hadobedo/FruityMusic) widget showing another app’s picture when you moved between icons\n- Fixed home screen icons getting mixed up after updating an app and the wrong icons showing up when you reopened FruitBasket\n- You can now mix C and React Native pages in one app. [Hello World](https://github.com/hadobedo/FruitBasket/tree/v0.3.1/apps/hello) shows how\n\n"
+      "release_notes": "\n- Fixed two things staying highlighted when switching home screen pages. Pressing Cross on an app could also pause your music, skip a song or open Reminders\n- Fixed the [FruityMusic](https://github.com/hadobedo/FruityMusic) widget showing another app’s picture when you moved between icons\n- Fixed home screen icons getting mixed up after updating an app and the wrong icons showing up when you reopened FruitBasket\n- You can now mix C and React Native pages in one app: your C code shares its state with the JS side and gets messages back. [Hello World](https://github.com/hadobedo/FruitBasket/tree/v0.3.1/apps/hello) 0.2.0 shows how, with a Native tab and a React Native tab sharing one tap count\n- New [React Native reference](https://github.com/hadobedo/FruitBasket/blob/v0.3.1/sdk/react-native/reference.md) for text input, lists, images, networking and the controller\n\n"
     },
     {
       "id": "hearbridge-ps5-hearbridge-1.5.0",
