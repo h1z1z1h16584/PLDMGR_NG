@@ -1081,17 +1081,17 @@
     {
       "id": "ps5-wh-widgets-wh_bridge-prerelease",
       "name": "ps5-wh-widgets [Pre-release]",
-      "filename": "wh_bridge_26.12.15beta [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/wh_bridge_26.12.15beta%20%5BPre-release%5D.elf",
+      "filename": "wh_bridge_26.12.18beta [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/wh_bridge_26.12.18beta%20%5BPre-release%5D.elf",
       "source": "https://github.com/geodox/ps5-wh-widgets/releases",
-      "source_direct": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.15beta/wh_bridge.elf",
-      "description": "26.12.15 beta [Pre-release] by geodox",
-      "last_update": "2026-12-15",
-      "version": "26.12.15beta",
+      "source_direct": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.18beta/wh_bridge.elf",
+      "description": "26.12.18 beta [Pre-release] by geodox",
+      "last_update": "2026-12-18",
+      "version": "26.12.18beta",
       "author": "geodox",
       "category": "Pre-release",
-      "checksum": "41c320bfd893c930616ca489274e3c17fcb0a5ec6af3681aab84200d2aec1b62",
-      "release_notes": "## 26.12.15 beta\n\n### New\n- **Shows as \"WHBridge\" in process lists.** Payload Manager and Payload Monitor used to list it as `payload.elf`.\n\n### Widgets\nUpdate these from the Widget Store.\n- **Payload Monitor**\n  - **Hide payloads:** press X on the focused tile and choose which payloads to show. Your choice is saved per user. A hidden payload that stops running comes back at the top with a red dot, so you notice when something you rely on has died.\n  - **Games show their title** instead of `eboot.bin`.\n  - New **Show games** option (Options menu) to leave games out of the list.\n- **Console Stats:** the 2-slot tile no longer shows free storage twice (it was in the top row and in the drive bars).\n- **Payload Launcher:** adds Breeze (`:2878`).\n\n### Install\n**Payload Manager (custom source)**\n1. Open Payload Manager, then **Settings** (gear icon) > **Manage Sources**.\n2. Choose **Add Source**, paste this URL and press **Add**:\n   `https://raw.githubusercontent.com/geodox/geodox-payloads/main/repo.json`\n3. Find **Welcome Hub Bridge** (source \"geodox\") and install or update it.\n\n**Manual:** send `wh_bridge.elf` from this release with your payload loader (elfldr or similar).\n\nRequires [WelcomeHubActivator](https://github.com/ghost1372/WelcomeHubActivator) first.\n"
+      "checksum": "81e56c8aaa2bc1e4e0c37349cd8a445063e3ec89f3c6d3fc6eab49f6728d3b9c",
+      "release_notes": "## 26.12.18 beta\n\n### Fixes\n- **Widget pages fit the screen.** Pages such as Payload Monitor's \"Payloads to show\" sat too low, so the last row (Done) was cut off. They now line up with the console's own Settings screen.\n- **Pages keep focus.** Pressing Up on a page's first row no longer jumps to the game row behind it.\n- **Edit Widgets list scrolls again.** With custom widgets installed, the stock list's first and last widgets were cut off and the \"Stock Widgets\" title overlapped the first row.\n\n### New: hints under the tile\n- The hint under a focused widget now reads **Options**, and widgets can label their own buttons.\n- Widgets with a Square action show the Square hint.\n\n### Widgets\nUpdate these from the Widget Store.\n- **Console Stats:** Square opens **Storage** settings, like the console's Storage widget. The top row now spreads across the whole tile.\n- **Network Info:** Square opens **Network** settings.\n- **Payload Monitor**\n  - Dot colors come from the process itself: green for payloads, blue for games, grey for system processes and red for a hidden payload that is not running. WHBridge no longer shows as a game.\n  - New **Show system processes** option.\n  - PIDs are hidden by default (turn **Show PID** on in Options).\n  - The X hint reads **Hide payloads**.\n- **Weather** and **Home Assistant:** labelled hints for their buttons.\n\n### Install\n**Payload Manager (custom source)**\n1. Open Payload Manager, then **Settings** (gear icon) > **Manage Sources**.\n2. Choose **Add Source**, paste this URL and press **Add**:\n   `https://raw.githubusercontent.com/geodox/geodox-payloads/main/repo.json`\n3. Find **Welcome Hub Bridge** (source \"geodox\") and install or update it.\n\n**Manual:** send `wh_bridge.elf` from this release with your payload loader (elfldr or similar).\n\nRequires [WelcomeHubActivator](https://github.com/ghost1372/WelcomeHubActivator) first.\n"
     },
     {
       "id": "spotless-spotless-restore-prerelease",
