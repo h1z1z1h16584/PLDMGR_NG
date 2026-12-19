@@ -43,7 +43,7 @@ github:ghost1372/WelcomeHubActivator
 github:soniciso1/ps5-linux-loader
 github:srbraboo/ps5-webkit-autoloader
 github:X-F1REBALL-X/wk-autoloader
-github:abhi245y/spotless
+github:Maksio2019/spotless
 github:strongt1me/ps5-usb-formatierer
 github:disco-trooper/hush
 github:kvaps/ProsperoWeb
