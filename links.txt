@@ -59,7 +59,7 @@ github:zerodayofficial/NoUpdate
 github:EchoStretch/kstuff-ng
 github:ItsJokerZz/nexHEN
 github:hadobedo/FruitBasket
-github:
+github:Ghozt910/Phantom-Blade-Zero
 github:
 github:
 github:
