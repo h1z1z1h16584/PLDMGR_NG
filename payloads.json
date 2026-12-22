@@ -64,16 +64,16 @@
     {
       "id": "garlic-savemgr-garlic-savemgr",
       "name": "garlic-savemgr",
-      "filename": "garlic-savemgr_v2.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Dumping%20%26%20Backups/garlic-savemgr_v2.0.elf",
+      "filename": "garlic-savemgr_v2.0.2.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Dumping%20%26%20Backups/garlic-savemgr_v2.0.2.elf",
       "source": "https://git.etawen.dev/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0/garlic-savemgr.elf",
-      "description": "v2.0 by earthonion",
-      "last_update": "2026-11-20",
-      "version": "v2.0",
+      "source_direct": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
+      "description": "v2.0.2 by earthonion",
+      "last_update": "2026-11-27",
+      "version": "v2.0.2",
       "author": "earthonion",
       "category": "Dumping & Backups",
-      "checksum": "805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6"
+      "checksum": "5d7cc7ecc660554e283732c8f40cfd55a03757470f629dd694fe08261b45c80c"
     },
     {
       "id": "ps5-app-dumper-ps5-app-dumper_v2.10",
@@ -992,16 +992,16 @@
     {
       "id": "garlic-savemgr-garlic-savemgr-prerelease",
       "name": "garlic-savemgr [Pre-release]",
-      "filename": "garlic-savemgr_v1.15-beta23 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/garlic-savemgr_v1.15-beta23%20%5BPre-release%5D.elf",
+      "filename": "garlic-savemgr_v1.15-beta25 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/garlic-savemgr_v1.15-beta25%20%5BPre-release%5D.elf",
       "source": "https://git.etawen.dev/earthonion/garlic-savemgr/releases",
-      "source_direct": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v1.15-beta23/garlic-savemgr.elf",
-      "description": "v1.15-beta23 [Pre-release] by earthonion",
-      "last_update": "2026-11-11",
-      "version": "v1.15-beta23",
+      "source_direct": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v1.15-beta25/garlic-savemgr.elf",
+      "description": "v1.15-beta25 [Pre-release] by earthonion",
+      "last_update": "2026-11-27",
+      "version": "v1.15-beta25",
       "author": "earthonion",
       "category": "Pre-release",
-      "checksum": "bef727f10a276e4797a16875eb31cb48da7e3e5bb06a0c1dcab46963ddc139f1"
+      "checksum": "3b2982504d6a971662c4971785c872d80e372cdb69a575e85faf5b4c82985e66"
     },
     {
       "id": "onionhen-onionhen-prerelease",
