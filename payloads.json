@@ -702,7 +702,7 @@
       "author": "drakmor",
       "category": "Networking & Servers",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
-      "release_notes": "- IPv6 support\r\n- Quiet mode\r\n- Yandex.DNS fix (remove old nanodns.ini)\r\n\r\nFW PS5 1.00-13.60, PS4 1.00-14.02 "
+      "release_notes": "- IPv6 support\r\n- Quiet mode\r\n- Yandex.DNS fix (remove old nanodns.ini)\r\n\r\nFW PS5 1.00-14.23, PS4 1.00-14.02 "
     },
     {
       "id": "ps5-web-file-manager-web-file-mgr-v1.17",
@@ -930,21 +930,6 @@
       "release_notes": "**⚠️ NOTE: This is a pre-release of Prospero Manager!**\r\n\r\nThis build may contain bugs, incomplete features, or unexpected behavior.\r\n\r\nIf you encounter any issues, please report them through [GitHub](https://github.com/notmaj0r/ProsperoMgr/issues) or in our [Discord](https://discord.gg/E4g6fEqp46) server!\r\n\r\nThe project will become **fully open source** once it is ready for its official release.\r\n\r\n### Special Thanks\r\n\r\n💖 **Supporters** — *those who supported the project through* [Ko-Fi](https://ko-fi.com/maj0r), [Buy Me a Coffee](https://buymeacoffee.com/maj0r), or [PIX](https://livepix.gg/notmaj0r).\r\n\r\n• Vinas • Someone • Bruno Sanglard • AirKingBR • Marcus\r\n\r\n💚 **Testers** — *those who helped test early builds of Prospero Manager before release.*"
     },
     {
-      "id": "shadowmountplus-shadowmountplus-prerelease",
-      "name": "ShadowMountPlus [Pre-release]",
-      "filename": "shadowmountplus_1.7beta8 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/shadowmountplus_1.7beta8%20%5BPre-release%5D.elf",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta8/shadowmountplus.elf",
-      "description": "ShadowMountPlus 1.7beta8 [Pre-release] by drakmor",
-      "last_update": "2026-10-26",
-      "version": "1.7beta8",
-      "author": "drakmor",
-      "category": "Pre-release",
-      "checksum": "7163472217a2390f5bcbe3b61a96963976f7b7bd84d960b8d926f35b9cbecf28",
-      "release_notes": "- Redesigned the web interface for TV screens and gamepad navigation.\r\n- Added PKG installation from console/external storage and streaming installation from a PC browser (thanks to https://github.com/itsPLK/ps5-pkg-manager/ for the ideas).\r\n- Added installed patch/DLC information and individual removal.\r\n- Added backport installation, replacement and deletion.\r\n- Added support for param.sfo, eboot2.bin and homebrew IDs beyond FAKE/LAPY.\r\n- Added the ability to install PS4 games from images and folders.\r\n- Enabled LAN access to the API by default.\r\n\r\n**Full Changelog**: https://github.com/drakmor/ShadowMountPlus/compare/1.7beta7...1.7beta8"
-    },
-    {
       "id": "etahen-etahen-prerelease",
       "name": "etaHEN [Pre-release]",
       "filename": "etaHEN_2.0b-pre [Pre-release].bin",
@@ -960,34 +945,19 @@
       "release_notes": "**Note:** This pre-release version will NOT be updated, any fixes or updates made after this build will be saved & added to the final release\r\n"
     },
     {
-      "id": "ftpsrv-ftpsrv-ps5-autopause-prerelease",
-      "name": "ftpsrv [Pre-release]",
-      "filename": "ftpsrv-ps5-autopause_1.6-ng-test2 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/ftpsrv-ps5-autopause_1.6-ng-test2%20%5BPre-release%5D.elf",
-      "source": "https://github.com/drakmor/ftpsrv/releases",
-      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.6-ng-test2/ftpsrv-ps5-autopause.elf",
-      "description": "ftpsrv 1.16-ng-test2 [Pre-release] by drakmor",
-      "last_update": "2026-06-03",
-      "version": "1.6-ng-test2",
-      "author": "drakmor",
-      "category": "Pre-release",
-      "checksum": "da65f0c5b5dffd2b803e2521d73e96d35db4ff9711e661f49be5795f72da2cd3",
-      "release_notes": "- PS4 GoldenHEN compatability\r\n- /procfs PS5\r\n- LOWER/UPPER commands\r\n\r\n**Full Changelog**: https://github.com/drakmor/ftpsrv/compare/1.16-ng-test1...1.6-ng-test2"
-    },
-    {
       "id": "ftpsrv-ftpsrv-ps5-prerelease",
       "name": "ftpsrv [Pre-release]",
-      "filename": "ftpsrv-ps5_1.6-ng-test2 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/ftpsrv-ps5_1.6-ng-test2%20%5BPre-release%5D.elf",
+      "filename": "ftpsrv-ps5_1.16.1-ng [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/ftpsrv-ps5_1.16.1-ng%20%5BPre-release%5D.elf",
       "source": "https://github.com/drakmor/ftpsrv/releases",
-      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.6-ng-test2/ftpsrv-ps5.elf",
-      "description": "ftpsrv 1.16-ng-test2 [Pre-release] by drakmor",
-      "last_update": "2026-06-03",
-      "version": "1.6-ng-test2",
+      "source_direct": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
+      "description": "ftpsrv 1.16.1-ng  [Pre-release] by drakmor",
+      "last_update": "2026-12-22",
+      "version": "1.16.1-ng",
       "author": "drakmor",
       "category": "Pre-release",
-      "checksum": "6364e0529416f400be123c52acdcda68efd5179d971c060286022131fd047b8e",
-      "release_notes": "- PS4 GoldenHEN compatability\r\n- /procfs PS5\r\n- LOWER/UPPER commands\r\n\r\n**Full Changelog**: https://github.com/drakmor/ftpsrv/compare/1.16-ng-test1...1.6-ng-test2"
+      "checksum": "b5ce92eeb1f58964fcaae0e032e22c59040c6e12841effacd69d74590793df88",
+      "release_notes": "Support PS5 FW 14.00-14.23"
     },
     {
       "id": "garlic-savemgr-garlic-savemgr-prerelease",
