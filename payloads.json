@@ -1066,17 +1066,17 @@
     {
       "id": "ps5-wh-widgets-wh_bridge-prerelease",
       "name": "ps5-wh-widgets [Pre-release]",
-      "filename": "wh_bridge_26.12.18b-beta [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/wh_bridge_26.12.18b-beta%20%5BPre-release%5D.elf",
+      "filename": "wh_bridge_26.12.22a-beta [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/wh_bridge_26.12.22a-beta%20%5BPre-release%5D.elf",
       "source": "https://github.com/geodox/ps5-wh-widgets/releases",
-      "source_direct": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.18b-beta/wh_bridge.elf",
-      "description": "26.12.18b beta [Pre-release] by geodox",
-      "last_update": "2026-12-18",
-      "version": "26.12.18b-beta",
+      "source_direct": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.12.22a-beta/wh_bridge.elf",
+      "description": "26.12.22a beta [Pre-release] by geodox",
+      "last_update": "2026-12-22",
+      "version": "26.12.22a-beta",
       "author": "geodox",
       "category": "Pre-release",
-      "checksum": "470c5050eb2b0fe54add7b89aca410f2dd20bffcb588bdfe2617ea4479e059af",
-      "release_notes": "## 26.12.18b beta\n\nThe second beta of the day; it includes everything in 26.12.18 beta. Betas now carry a day letter (a, b, ...), and the launch notification tells you when a newer one is out.\n\n### New\n- **No activator needed.** If the Welcome Hub is hidden, the payload turns it on for every user and restarts Home once. A copy of the app database is saved to `/data/wh-widgets/app.db.before-whbridge` first.\n- **Update notice.** The launch notification says when a newer release is available.\n- **Widget Store button** in the Welcome Hub's button row, next to Settings. The store page has a new design.\n- **Plays well with other ShellUI payloads** (e.g. Discord NG): restarts asked for at the same time become one, payloads take turns hooking ShellUI, and one payload's restart no longer pauses another.\n\n### Changes\n- **Control Center widgets are off by default.** Turn them on in Welcome Hub Settings > Control Center.\n- Custom background videos stream on their own threads, so a playing video never slows the hub.\n\n### Fixes\n- **ShellUI crash** when a game title or glyph image was replaced while still loading (CE-108262-9).\n- **Edit Widgets list:** the last widget no longer runs off the bottom of the screen.\n- **Widget pages fit the screen.** Pages such as Payload Monitor's \"Payloads to show\" sat too low, so the last row (Done) was cut off. They now line up with the console's own Settings screen.\n- **Pages keep focus.** Pressing Up on a page's first row no longer jumps to the game row behind it.\n\n### Hints under the tile\n- The hint under a focused widget now reads **Options**, and widgets can label their own buttons.\n- Widgets with a Square action show the Square hint.\n\n### Widgets\nUpdate these from the Widget Store.\n- **Network Info** (26.12.18b beta): new **Updates** cell shows whether your DNS blocks Sony's firmware update servers (names are only looked up, never contacted). The connection time moved next to the connection type. Square opens **Network** settings.\n- **Console Stats:** Square opens **Storage** settings..."
+      "checksum": "875c2be5bb26c63cf9dc4852d56f0c91cf62bf964b8c66c9a24fad78af873542",
+      "release_notes": "## 26.12.22a beta\n\n### Fixes\n- **More Welcome Hub builds work out of the box.** The payload now uses every hub patch it ships on every firmware, not only the patches made for your firmware. A hub patch only depends on the hub build, so this covers consoles that run a hub build first seen on another firmware, such as FW 11.20 consoles on the built-in 11.0.2 hub (#10).\n- **Patching a new hub on the console is more reliable.** If the copy of the hub read from ShellUI is incomplete, it is read again. If that fails too, `wh.log` records why, so it can be fixed.\n\n### Widgets\nUpdate from the Widget Store.\n- **Payload Launcher** (26.12.22a beta): Square opens **Payload Manager**.\n\n### Install\n**Payload Manager (custom source)**\n1. Open Payload Manager, then **Settings** (gear icon) > **Manage Sources**.\n2. Choose **Add Source**, paste this URL and press **Add**:\n   `https://raw.githubusercontent.com/geodox/geodox-payloads/main/repo.json`\n3. Find **Welcome Hub Bridge** (source \"geodox\") and install or update it.\n\n**Manual:** send `wh_bridge.elf` from this release with your payload loader (elfldr or similar).\n"
     },
     {
       "id": "spotless-spotless-restore-prerelease",
