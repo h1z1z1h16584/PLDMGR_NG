@@ -483,17 +483,17 @@
     {
       "id": "ps5-usb-formatierer-usb_format",
       "name": "ps5-usb-formatierer",
-      "filename": "usb_format_v2.6.85.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/usb_format_v2.6.85.elf",
+      "filename": "usb_format_v2.6.86.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/usb_format_v2.6.86.elf",
       "source": "https://github.com/strongt1me/ps5-usb-formatierer/releases",
-      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.85/usb_format.elf",
-      "description": "USB Formatter 2.6.85 by strongt1me",
+      "source_direct": "https://github.com/strongt1me/ps5-usb-formatierer/releases/download/v2.6.86/usb_format.elf",
+      "description": "USB Formatter 2.6.86 by strongt1me",
       "last_update": "2026-12-23",
-      "version": "v2.6.85",
+      "version": "v2.6.86",
       "author": "strongt1me",
       "category": "Homebrew",
-      "checksum": "3cc1acc4c3aabe864630ee4d7f599efae1d6f9e8246d4774807a2d0f29368fec",
-      "release_notes": "## Changed\n\n- Built with PS5 Payload SDK 0.52: the formatter now also runs on firmware 14.23 and 14.40 (SDK support: 1.00 to 14.40). The bundled tools for NTFS and ext4 (mkntfs, mke2fs) were rebuilt with it, so formatting with these file systems works there too.\n\n## Updating\n\nThe easiest way is \"Send ELF\" in the PS5 USB Formatter. For the app tile, copy the folder `PPSA86920` from the ZIP to `/data/homebrew/` and choose \"Re-register tile\" in the web interface.\n\n| File | Purpose |\n|---|---|\n| `PS5-USB-Formatierer.exe` | Windows: on the PS5 (over the network) and on the PC, with built-in ELF |\n| `USB-Formatierer.exe` | Windows without PS5 features: all file systems, partitions, image backup |\n| `…-x86_64.AppImage`, `…-aarch64.AppImage` | the same programs for Linux (Intel/AMD or ARM64), `.zsync` for \"Update now\" |\n| `…-linux-x86_64.tar.gz`, `…-linux-aarch64.tar.gz` | Linux as an archive: extract and start |\n| `usb_format.elf` | formatter as a payload for the ELF loader (port 9021) |\n| `PPSA86920.zip` | app tile |\n| `USB-Formatierer-Guide-en.pdf` (`-de`, `-it`, `-es`, `-fr`) | the guide with troubleshooting (FAQ) as a PDF in English, German, Italian, Spanish and French |\n| `SHA256SUMS` | checksums of all files |\n\n\n<details><summary>Deutsch</summary>\n\n#### Geändert\n\n- Gebaut mit dem PS5-Payload-SDK 0.52: Der Formatierer läuft jetzt auch auf Firmware 14.23 und 14.40 (vom SDK unterstützt: 1.00 bis 14.40). Die mitgelieferten Werkzeuge für NTFS und ext4 (mkntfs, mke2fs) sind damit neu gebaut, sodass auch das Formatieren mit diesen Dateisystemen dort klappt.\n\n#### Aktualisieren\n\nAm einfachsten im PS5-USB-Formatierer auf „ELF senden“ klicken. Für die App-Kachel den Ordner `PPSA86920` aus dem ZIP nach `/data/homebrew/` kopieren und in der Weboberfläche „Kachel neu anmelden“ wählen. `.exe` für Windows, `.AppImage`/`.tar.gz` für Linux, `usb_format.elf` für den ELF-Loader (Port 9021), `USB-Formatierer-Guide-de.pdf` die Anleitung mit Hilfe bei Problemen als PDF (auch `-en`, `-it`, `-es`, `-fr`), `S..."
+      "checksum": "627d40cbf0eff773978e191b3dcaedd1f61da1fde9a96047487131f12237fc7a",
+      "release_notes": "## Changed\n\n- Web page and PS5 app: after 2 minutes without any input, the page asks the formatter for its status only every 15 seconds instead of every 3. The next input asks again right away.\n\n## Fixed\n\n- Web page and PS5 app: after formatting, the page kept showing the drive as not mounted, and “Copy games …” and “Move games …” were missing. The PS5 mounts a drive again only a few seconds later; the page now notices by itself when a drive is mounted, plugged in or removed, and reloads drives and games. Both buttons are now always shown: without another mounted drive they are greyed out, with a note saying what is missing.\n- PS5: the start code of the PS5 Payload SDK read memory that had already been freed whenever the formatter or its tools for NTFS and ext4 ended. They are now built with the fix from the original SDK (also two buffer fixes there that the formatter does not use); the SDK 0.52 pre-release did not have them yet.\n\n## Updating\n\nThe easiest way is \"Send ELF\" in the PS5 USB Formatter. For the app tile, copy the folder `PPSA86920` from the ZIP to `/data/homebrew/` and choose \"Re-register tile\" in the web interface.\n\n| File | Purpose |\n|---|---|\n| `PS5-USB-Formatierer.exe` | Windows: on the PS5 (over the network) and on the PC, with built-in ELF |\n| `USB-Formatierer.exe` | Windows without PS5 features: all file systems, partitions, image backup |\n| `…-x86_64.AppImage`, `…-aarch64.AppImage` | the same programs for Linux (Intel/AMD or ARM64), `.zsync` for \"Update now\" |\n| `…-linux-x86_64.tar.gz`, `…-linux-aarch64.tar.gz` | Linux as an archive: extract and start |\n| `usb_format.elf` | formatter as a payload for the ELF loader (port 9021) |\n| `PPSA86920.zip` | app tile |\n| `USB-Formatierer-Guide-en.pdf` (`-de`, `-it`, `-es`, `-fr`) | the guide with troubleshooting (FAQ) as a PDF in English, German, Italian, Spanish and French |\n| `SHA256SUMS` | checksums of all files |\n\n\n<details><summary>Deutsch</summary>\n\n#### Geändert\n\n- Webseite und PS5-App: Nach 2 Minuten ohne Eingabe fragt d..."
     },
     {
       "id": "ps5-y2jb-autoloader-usb-y2jb-installer",
@@ -943,21 +943,6 @@
       "category": "Pre-release",
       "checksum": "6cde8d8e97478ff43f69d2c6b22ac6512311d83b1d9ceb09d56796b9200c1b3c",
       "release_notes": "**⚠️ NOTE: This is a pre-release of Prospero Manager!**\r\n\r\nThis build may contain bugs, incomplete features, or unexpected behavior.\r\n\r\nIf you encounter any issues, please report them through [GitHub](https://github.com/notmaj0r/ProsperoMgr/issues) or in our [Discord](https://discord.gg/E4g6fEqp46) server!\r\n\r\nThe project will become **fully open source** once it is ready for its official release.\r\n\r\n### Special Thanks\r\n\r\n💖 **Supporters** — *those who supported the project through* [Ko-Fi](https://ko-fi.com/maj0r), [Buy Me a Coffee](https://buymeacoffee.com/maj0r), or [PIX](https://livepix.gg/notmaj0r).\r\n\r\n• Vinas • Someone • Bruno Sanglard • AirKingBR • Marcus\r\n\r\n💚 **Testers** — *those who helped test early builds of Prospero Manager before release.*"
-    },
-    {
-      "id": "shadowmountplus-shadowmountplus-prerelease",
-      "name": "ShadowMountPlus [Pre-release]",
-      "filename": "shadowmountplus_1.7beta14 [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/shadowmountplus_1.7beta14%20%5BPre-release%5D.elf",
-      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta14/shadowmountplus.elf",
-      "description": "ShadowMountPlus 1.7beta14 [Pre-release] by drakmor",
-      "last_update": "2026-12-23",
-      "version": "1.7beta14",
-      "author": "drakmor",
-      "category": "Pre-release",
-      "checksum": "e357706122adfc71a1d52cd320393831b2498fa4d6c5693538fde20cd64ea1de",
-      "release_notes": "- Added alphabetical library sorting\r\n- Added Install All PKGs for local, USB and SMB folders with automatic installation order (base → update → DLC).\r\n- Added direct installation of local patches and DLC.\r\n- Fixed background scanning conflicts with application launches and game switching.\r\n- Fixed backport retries and FakeLib merging.\r\n- Improved game transfers with free space checks and automatic manual.lst updates.\r\n- Reduced stack usage and improved stability with large libraries.\r\n- Improved ShellCore startup reliability and error diagnostics.\r\n- Fixed filename case correction, configuration error notifications, Calculate Size persistence and PS5 controller navigation.\r\n\r\n**Full Changelog**: https://github.com/drakmor/ShadowMountPlus/compare/1.17beta13b...1.7beta14"
     },
     {
       "id": "etahen-etahen-prerelease",
