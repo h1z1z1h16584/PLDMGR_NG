@@ -466,6 +466,21 @@
       "release_notes": "- PS4 updates that need a newer firmware than your console has are now held back, like PS5 updates already were. After updating, some PS4 games (No Man's Sky 07.16, Fallout 4 1.46) failed to start with CE-100096-6 on firmware 13.60, because Sony lists them as needing 14.00 or newer. PatchDL now shows this on the game card and offers the newest older patch from Orbis Patches instead, for example No Man's Sky 07.04 on 13.60. The same lock shows in \"Other versions\" (#40).\n- PS4 updates now show the system software they need on the card.\n- The texts name the site you get the older patch from, Orbis Patches for PS4 and Prospero Patches for PS5.\n\nI checked the version lists against Orbis Patches for 16 PS4 titles and ran the parser on a Mac. I haven't run this build on a console yet, so whether a PS5 really compares those numbers with its firmware is still an assumption that fits the reports in #40.\n\nSend `patchdl_0.3.18.elf` to your PS5 with your ELF loader and open the address from the notification.\n\nSHA-256 of `patchdl_0.3.18.elf`: `e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560`\n\n<sub>PatchDL downloads official, unmodified updates for games already installed on your console. Not affiliated with Sony Interactive Entertainment.</sub>\n"
     },
     {
+      "id": "ps5-spotify-card-spotify-card",
+      "name": "ps5-spotify-card",
+      "filename": "spotify-card_v0.1.2.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/spotify-card_v0.1.2.elf",
+      "source": "https://github.com/Maksio2019/ps5-spotify-card/releases",
+      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.1.2/spotify-card.elf",
+      "description": "v0.1.2 by Maksio2019",
+      "last_update": "2026-12-23",
+      "version": "v0.1.2",
+      "author": "Maksio2019",
+      "category": "Homebrew",
+      "checksum": "4ecab7cfac4db24f85882c1b5347a9bdb28fb2daeeb68e07385ff8cc774ca97d",
+      "release_notes": "> [!IMPORTANT]\n> # 📱 You must sign in with your phone first\n> **Until you do this, the card only says \"Can't load\".** Already signed in with an earlier version? Then skip this.\n>\n> 1. Load `spotify-card.elf` on the PS5.\n> 2. Open **Spotify on your phone**, on the same network as the PS5, and play a song.\n> 3. Tap the devices button and **pick your PS5**.\n> 4. On the PS5, open Control Center > Music again and wait a few seconds.\n>\n> You only do this once. After a reboot, load the ELF again and the card signs in by itself.\n\nBrings your Spotify playlists and playback back to the PS5 music card without PSN. This version is about speed.\n\n**Faster since v0.1.1**\n\n- After a reboot your playlists show at once. The card keeps the last ones and loads new ones in the background. Before, this took about 10 seconds. What you see first can be up to 3 days old; the next opening shows the new ones.\n- Signing in is quicker too: about 2.6 seconds, in the background. Playing a song before that is done can take a moment.\n- The menu reload after loading the ELF took 7 seconds instead of 9. Load this ELF after your other payloads, or the menus may reload twice.\n- Opening the card again later shows your playlists at once and updates them in the background. A change you just made on your phone can therefore show up one opening later.\n- Long playlists load the next songs ahead, and a list you just opened is not loaded again for a minute.\n\n**Tested on one console:** firmware 13.60 with Spotify 01.020.000. Other versions have not been tried.\n\n- You only need the Spotify app installed. np-fake-signin and Spotless are not needed.\n- The PS5 must be online. If the card says \"Can't load\", check your DNS payload first.\n\n**Read before loading**\n\n- It can freeze the menus. An early build caused a black screen that needed a reboot, and the cause was never proven. Do not load it with unsaved progress in a game.\n- Sometimes the menus restart a second time while it loads. It still works afterwards. v0.1.1 does this too.\n- It stores a Spotify lo..."
+    },
+    {
       "id": "ps5-usb-formatierer-usb_format",
       "name": "ps5-usb-formatierer",
       "filename": "usb_format_v2.6.85.elf",
@@ -1004,6 +1019,21 @@
       "release_notes": "## Changelog\r\n\r\n### Direct Install\r\n- PKG files can now be installed from another device, such as a PC, directly to the console without a temporary disk copy\r\n\r\n### Networking\r\n- Moved package streaming and Direct Install services to ports `18841` and `18842` to avoid potential conflicts with other homebrew applications. The web interface remains on port `8844`.\r\n\r\n### SMB Streaming\r\n- Improved SMB package streaming performance, reaching approximately 110 MB/s during installs in ideal conditions\r\n- Added streaming diagnostics to help identify network and server bottlenecks\r\n\r\n### Extended USB Storage\r\n- Available-space checks now include extended USB storage (`/mnt/ext0`)\r\n\r\n### Package Badges\r\n- PS4 and PS5 package badges are now shown in package lists\r\n\r\n### Package Detection and Scanning\r\n- Fixed detection of PS5 DLC packages\r\n- Fixed drive scans hiding other packages when an unknown package was present, such as during a copy operation\r\n\r\n---\r\n\r\nFull Changelog: https://github.com/itsPLK/ps5-pkg-manager/compare/v1.1.0...v1.2.1"
     },
     {
+      "id": "ps5-spotify-card-spotify-card-prerelease",
+      "name": "ps5-spotify-card [Pre-release]",
+      "filename": "spotify-card_v0.1.1-beta [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/spotify-card_v0.1.1-beta%20%5BPre-release%5D.elf",
+      "source": "https://github.com/Maksio2019/ps5-spotify-card/releases",
+      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.1.1-beta/spotify-card.elf",
+      "description": "v0.1.1 [Pre-release] by Maksio2019",
+      "last_update": "2026-12-19",
+      "version": "v0.1.1-beta",
+      "author": "Maksio2019",
+      "category": "Pre-release",
+      "checksum": "a0e1e577ec215e400541a874ccceb3fe485ee12ea386037f182a9327f82590fd",
+      "release_notes": "> [!IMPORTANT]\n> # 📱 You must sign in with your phone first\n> **Until you do this, the card only says \"Can't load\".**\n>\n> 1. Load `spotify-card.elf` on the PS5.\n> 2. Open **Spotify on your phone**, on the same network as the PS5, and play a song.\n> 3. Tap the devices button and **pick your PS5**.\n> 4. On the PS5, open Control Center > Music again and wait about 10 seconds.\n>\n> You only do this once. After a reboot, load the ELF again and the card signs in by itself.\n\nBrings your Spotify playlists and playback back to the PS5 music card without PSN.\n\n**Fixed since v0.1.0**\n\n- The card opens without np-fake-signin and without a USB drive. v0.1.0 showed \"You're not signed in\" when you had neither.\n- Albums show their real number of songs instead of \"0 songs\".\n\n**Tested on one console:** firmware 13.60 with Spotify 01.020.000. Other versions have not been tried.\n\n- You only need the Spotify app installed.\n- The card signs in by itself after a reboot, once you load the ELF again.\n- np-fake-signin and Spotless are not needed.\n- The first time you open the card after loading the payload, it takes about 10 seconds to show your playlists. This is normal.\n\n**Read before loading**\n\n- It can freeze the menus. An earlier build caused a black screen that needed a reboot, and the cause was never proven. Do not load it with unsaved progress in a game.\n- It stores a Spotify login in `/data/spotify-card/login.json` on the PS5. Anyone on your network can copy it while an FTP server without a password is running.\n\nInstall steps are in the [README](https://github.com/Maksio2019/ps5-spotify-card#install).\n"
+    },
+    {
       "id": "ps5-web-file-manager-web-file-mgr-v1.13-rc2-prerelease",
       "name": "ps5-web-file-manager [Pre-release]",
       "filename": "web-file-mgr-v1.13-rc2 [Pre-release].elf",
@@ -1049,19 +1079,19 @@
       "release_notes": "> [!WARNING]\r\n> This is a **pre-release / test build** from branch `main`. It is intended for early testing and may contain bugs, experimental features, or unfinished changes.\r\n\r\n[Discussion topic for this release](https://github.com/itsPLK/ps5-webkit-autoloader/discussions/31#discussioncomment-20289524)\r\n\r\n## Downloads\r\n\r\n| Platform | File |\r\n|---|---|\r\n| **PS5** (installer payload) | [webkit-autoloader-installer_v0.9.1-pre-8736bec.elf](https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-installer_v0.9.1-pre-8736bec.elf) |\r\n| **Linux / macOS / WSL** (installer-host) | [webkit-autoloader-host_v0.9.1-pre-8736bec.py](https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-host_v0.9.1-pre-8736bec.py) |\r\n| **Windows** (installer-host) | [webkit-autoloader-host_v0.9.1-pre-8736bec.exe](https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1-pre-8736bec/webkit-autoloader-host_v0.9.1-pre-8736bec.exe) |\r\n\r\n---\r\n\r\n**Full Changelog** (since [v0.9.0](https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.9.0)): https://github.com/itsPLK/ps5-webkit-autoloader/compare/v0.9.0...v0.9.1-pre-8736bec\r\n"
     },
     {
-      "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v0.8.3-kp-fix-prerelease",
+      "id": "ps5-webkit-autoloader-webkit-autoloader-installer_v0.9.1-kp-fix-prerelease",
       "name": "ps5-webkit-autoloader [Pre-release]",
-      "filename": "webkit-autoloader-installer_v0.8.3-kp-fix [Pre-release].elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/webkit-autoloader-installer_v0.8.3-kp-fix%20%5BPre-release%5D.elf",
+      "filename": "webkit-autoloader-installer_v0.9.1-kp-fix [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/webkit-autoloader-installer_v0.9.1-kp-fix%20%5BPre-release%5D.elf",
       "source": "https://github.com/srbraboo/ps5-webkit-autoloader/releases",
-      "source_direct": "https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-installer_v0.8.3-kp-fix.elf",
-      "description": "v0.8.3-kp-fix (pre-release) [Pre-release] by srbraboo",
-      "last_update": "2026-11-22",
-      "version": "v0.8.3-kp-fix",
+      "source_direct": "https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.9.1-kp-fix/webkit-autoloader-installer_v0.9.1-kp-fix.elf",
+      "description": "v0.9.1-kp-fix (pre-release) [Pre-release] by srbraboo",
+      "last_update": "2026-12-23",
+      "version": "v0.9.1-kp-fix",
       "author": "srbraboo",
       "category": "Pre-release",
-      "checksum": "a9200b4a0c8c094bcbc05514cc7a4ffd397ca531fb2b70d3985f366df64260d5",
-      "release_notes": "> [!WARNING]\n> This is a **pre-release / test build** from branch `main`. It is intended for early testing and may contain bugs, experimental features, or unfinished changes.\n\n## Downloads\n\n| Platform | File |\n|---|---|\n| **PS5** (installer payload) | [webkit-autoloader-installer_v0.8.3-kp-fix.elf](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-installer_v0.8.3-kp-fix.elf) |\n| **Linux / macOS / WSL** (installer-host) | [webkit-autoloader-host_v0.8.3-kp-fix.py](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-host_v0.8.3-kp-fix.py) |\n| **Windows** (installer-host) | [webkit-autoloader-host_v0.8.3-kp-fix.exe](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.8.3-kp-fix/webkit-autoloader-host_v0.8.3-kp-fix.exe) |\n\n---\n\n**Full Changelog** (since [v0.6.1-kp-fix](https://github.com/srbraboo/ps5-webkit-autoloader/releases/tag/v0.6.1-kp-fix)): https://github.com/srbraboo/ps5-webkit-autoloader/compare/v0.6.1-kp-fix...v0.8.3-kp-fix\n"
+      "checksum": "503a01dbca0b62385090fe35cd7153e2c1268cdd37ea1e0f05d0f7ebfbb69f8b",
+      "release_notes": "> [!WARNING]\n> This is a **pre-release / test build** from branch `main`. It is intended for early testing and may contain bugs, experimental features, or unfinished changes.\n\n## Downloads\n\n| Platform | File |\n|---|---|\n| **PS5** (installer payload) | [webkit-autoloader-installer_v0.9.1-kp-fix.elf](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.9.1-kp-fix/webkit-autoloader-installer_v0.9.1-kp-fix.elf) |\n| **Linux / macOS / WSL** (installer-host) | [webkit-autoloader-host_v0.9.1-kp-fix.py](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.9.1-kp-fix/webkit-autoloader-host_v0.9.1-kp-fix.py) |\n| **Windows** (installer-host) | [webkit-autoloader-host_v0.9.1-kp-fix.exe](https://github.com/srbraboo/ps5-webkit-autoloader/releases/download/v0.9.1-kp-fix/webkit-autoloader-host_v0.9.1-kp-fix.exe) |\n\n---\n\n**Full Changelog** (since [v0.8.3-kp-fix](https://github.com/srbraboo/ps5-webkit-autoloader/releases/tag/v0.8.3-kp-fix)): https://github.com/srbraboo/ps5-webkit-autoloader/compare/v0.8.3-kp-fix...v0.9.1-kp-fix\n"
     },
     {
       "id": "ps5-wh-widgets-wh_bridge-prerelease",
