@@ -945,6 +945,21 @@
       "release_notes": "**⚠️ NOTE: This is a pre-release of Prospero Manager!**\r\n\r\nThis build may contain bugs, incomplete features, or unexpected behavior.\r\n\r\nIf you encounter any issues, please report them through [GitHub](https://github.com/notmaj0r/ProsperoMgr/issues) or in our [Discord](https://discord.gg/E4g6fEqp46) server!\r\n\r\nThe project will become **fully open source** once it is ready for its official release.\r\n\r\n### Special Thanks\r\n\r\n💖 **Supporters** — *those who supported the project through* [Ko-Fi](https://ko-fi.com/maj0r), [Buy Me a Coffee](https://buymeacoffee.com/maj0r), or [PIX](https://livepix.gg/notmaj0r).\r\n\r\n• Vinas • Someone • Bruno Sanglard • AirKingBR • Marcus\r\n\r\n💚 **Testers** — *those who helped test early builds of Prospero Manager before release.*"
     },
     {
+      "id": "shadowmountplus-shadowmountplus-prerelease",
+      "name": "ShadowMountPlus [Pre-release]",
+      "filename": "shadowmountplus_1.7beta14 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/shadowmountplus_1.7beta14%20%5BPre-release%5D.elf",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta14/shadowmountplus.elf",
+      "description": "ShadowMountPlus 1.7beta14 [Pre-release] by drakmor",
+      "last_update": "2026-12-23",
+      "version": "1.7beta14",
+      "author": "drakmor",
+      "category": "Pre-release",
+      "checksum": "e357706122adfc71a1d52cd320393831b2498fa4d6c5693538fde20cd64ea1de",
+      "release_notes": "- Added alphabetical library sorting\r\n- Added Install All PKGs for local, USB and SMB folders with automatic installation order (base → update → DLC).\r\n- Added direct installation of local patches and DLC.\r\n- Fixed background scanning conflicts with application launches and game switching.\r\n- Fixed backport retries and FakeLib merging.\r\n- Improved game transfers with free space checks and automatic manual.lst updates.\r\n- Reduced stack usage and improved stability with large libraries.\r\n- Improved ShellCore startup reliability and error diagnostics.\r\n- Fixed filename case correction, configuration error notifications, Calculate Size persistence and PS5 controller navigation.\r\n\r\n**Full Changelog**: https://github.com/drakmor/ShadowMountPlus/compare/1.17beta13b...1.7beta14"
+    },
+    {
       "id": "etahen-etahen-prerelease",
       "name": "etaHEN [Pre-release]",
       "filename": "etaHEN_2.0b-pre [Pre-release].bin",
