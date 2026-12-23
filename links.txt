@@ -60,7 +60,7 @@ github:EchoStretch/kstuff-ng
 github:ItsJokerZz/nexHEN
 github:hadobedo/FruitBasket
 github:Ghozt910/Phantom-Blade-Zero
-github:
+github:Maksio2019/ps5-spotify-card
 github:
 github:
 github:
