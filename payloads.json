@@ -406,6 +406,21 @@
       "release_notes": "- Parallel downloads now use persistent connections and write ranges directly\n  into the temporary file, avoiding a final segment-copy pass. New configurations\n  default to 16 connections, with a single-stream fallback for incompatible hosts.\n- RAR/RAR5 and 7z archive cache downloads use the same parallel engine. Paused\n  downloads resume from checked checkpoints, and paused extraction restarts from\n  the completed cache without downloading again.\n- Completed RAR caches survive password prompts and wrong passwords. UTF-8\n  passwords and retries for legacy encrypted RAR files are handled correctly.\n- Extraction progress now counts bytes across files. Cancellation and\n  finalization are coordinated to avoid committing cancelled work.\n- Archive replacement failures restore the previous destination, stored RAR\n  entries receive CRC checks, and failed format probes clean up their temporary\n  files.\n"
     },
     {
+      "id": "ps5-ddd-bypass-ps5-ddd-bypass",
+      "name": "ps5-ddd-bypass",
+      "filename": "ps5-ddd-bypass_v1.0.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-ddd-bypass_v1.0.0.elf",
+      "source": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases",
+      "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.0.0/ps5-ddd-bypass.elf",
+      "description": "v1.0.0 by Gl0ttis",
+      "last_update": "2026-12-24",
+      "version": "v1.0.0",
+      "author": "Gl0ttis",
+      "category": "Homebrew",
+      "checksum": "9c2fc3cc44196ceef227fe763ede1eeffaf7d94a87c34a6789134e093042387f",
+      "release_notes": "- Initial commit\n\n---\nBuild the ELF locally with the [PS5 Payload SDK](https://github.com/john-tornblom/ps5-payload-sdk):\n```\nmake PS5_PAYLOAD_SDK=/path/to/sdk VERSION=v1.0.0\n```\n"
+    },
+    {
       "id": "ps5-fpsunlocker-gta6-vicetuner_v2.4.2",
       "name": "ps5-fpsunlocker-gta6",
       "filename": "ViceTuner_v2.4.2.elf",
