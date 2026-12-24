@@ -406,19 +406,19 @@
       "release_notes": "- Parallel downloads now use persistent connections and write ranges directly\n  into the temporary file, avoiding a final segment-copy pass. New configurations\n  default to 16 connections, with a single-stream fallback for incompatible hosts.\n- RAR/RAR5 and 7z archive cache downloads use the same parallel engine. Paused\n  downloads resume from checked checkpoints, and paused extraction restarts from\n  the completed cache without downloading again.\n- Completed RAR caches survive password prompts and wrong passwords. UTF-8\n  passwords and retries for legacy encrypted RAR files are handled correctly.\n- Extraction progress now counts bytes across files. Cancellation and\n  finalization are coordinated to avoid committing cancelled work.\n- Archive replacement failures restore the previous destination, stored RAR\n  entries receive CRC checks, and failed format probes clean up their temporary\n  files.\n"
     },
     {
-      "id": "ps5-fpsunlocker-gta6-vicetuner_v2.4.1",
+      "id": "ps5-fpsunlocker-gta6-vicetuner_v2.4.2",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.4.1.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ViceTuner_v2.4.1.elf",
+      "filename": "ViceTuner_v2.4.2.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ViceTuner_v2.4.2.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
-      "description": "ViceTuner v2.4.1 by HSgod",
-      "last_update": "2026-12-22",
-      "version": "v2.4.1",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+      "description": "ViceTuner v2.4.2 by HSgod",
+      "last_update": "2026-12-23",
+      "version": "v2.4.2",
       "author": "HSgod",
       "category": "Homebrew",
-      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
-      "release_notes": "### What's new in v2.4.1:\r\n- Full GTA VI 01.003.001 Support (alongside 01.000 - 01.002):\r\n  - Automatic game version detection across PPSA01547, PPSA29660, and PPSA38500 — just launch the game and ViceTuner picks the right profile automatically.\r\n  - Full support on 01.003.001 for FPS unlock (accurate 1.0x speed), Internal Render Scale (TAA2U & PSSR), built-in 120 Hz output, VRR LFC, Pause/Map 120 FPS, Frame Generation, Pro/Base High-Res memory expansion, Performance tweaks (Shadows, Reflections, Volumetrics, LOD, BVH, Motion Blur), ReShade Visuals & sliders, Camera FOV & Ultrawide Aspect, and all Anti-Downgrade switches (Sky Fix, LOD Lock, Action-Mode Quality Lock).\r\n  - Fixed the 01.003.001 startup crash (CE-108255-1) caused by read-only scratch memory.\r\n- New MOTION 2x Frame Generation Mode:\r\n  - Added MOTION 2x (fg_mode=3), an adaptive 2x FrameGen mode with multi-sample depth checks for cleaner character edges and less ghosting around moving objects.\r\n  - Added an optional Enhanced HUD toggle (fg_enhanced_hud) for extra protection on translucent HUD overlays and minimap in MOTION 2x, plus local Focus tint protection.\r\n- SDR & Display Format Fixes (#104, #105):\r\n  - Frame Generation now detects the exact SDR or HDR format registered by the game instead of guessing, fixing SDR color issues and safely blocking unsupported buffer formats.\r\n  - Hides the FrameGen multiplier badge whenever generated buffers are not active.\r\n- Simplified Dynamic Weather — All 181 Cycles (#106, #108, #112):\r\n  - Replaced the old seasonal weather modes with a single ON/OFF Dynamic Weather toggle that unlocks all 181 weather cycles.\r\n  - Uses zero code cave, so it works cleanly alongside Leonida Enhanced Edition and other mods on both 01.000 - 01.002 and 01.003.001.\r\n- Removed Close Game Fix:\r\n  - Removed the obsolete close_fix option since update 01.003 fixed the close-game crash natively (older config files still load safely).\r\n- Web UI & Stability Fixes:\r\n  - Fixed Visuals post-FX toggles (Disable Vignette, Film Grain, Chrom..."
+      "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
+      "release_notes": "What's new in v2.4.2:\n- Added PS5 firmware support up to 14.42 (14.00, 14.10, 14.20, 14.22, 14.23, 14.40, and 14.42), fixing the immediate startup crash on FW 14.xx (#114).\n\nFound a bug or have feedback?\nReport issues on GitHub Issues: https://github.com/HSgod/ViceTuner/issues\nJoin the community on Discord: https://discord.gg/Gv3dtgbc8"
     },
     {
       "id": "ps5-linux-loader-ps5-linux-loader",
