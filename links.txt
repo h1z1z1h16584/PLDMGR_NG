@@ -62,7 +62,7 @@ github:hadobedo/FruitBasket
 github:Ghozt910/Phantom-Blade-Zero
 github:Maksio2019/ps5-spotify-card
 github:Gl0ttis/ps5-ddd-bypass
-github:
+github:Swordpdf/ps5-fgng
 github:
 github:
 github:
