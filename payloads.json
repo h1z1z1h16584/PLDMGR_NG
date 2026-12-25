@@ -662,17 +662,17 @@
     {
       "id": "nexhen-nexhen-ps5",
       "name": "nexHEN",
-      "filename": "nexHEN-PS5_v1.10.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.10.elf",
+      "filename": "nexHEN-PS5_v1.50.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.50.elf",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
-      "description": "v1.10 RELEASE by ItsJokerZz",
-      "last_update": "2026-12-13",
-      "version": "v1.10",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
+      "description": "v1.50 RELEASE by ItsJokerZz",
+      "last_update": "2026-12-25",
+      "version": "v1.50",
       "author": "ItsJokerZz",
       "category": "Kernel & Exploitation",
-      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
-      "release_notes": "This release fixes the PS5 system UI crash on 5.10, 9.00 and 9.20, brings folders and the Control Center entry to firmware 6.xx through 8.xx, and gets nexHEN loading on 3.xx. Payloads and plugins from other HENs are now found in their own folders, SELF payloads and plugins load on both consoles, and PS4 adds PS4-Kernel-SDK and legacy ELF payloads. It also fixes package installs from uploads and links, FTP uploads of plugins, the game overlay, the PS4 FPS counter, and PS5 notifications, and adds debug switches to the toolbox.\r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/main/CHANGELOG.md) for the full list of changes."
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "release_notes": "## 🎄 Merry Christmas! 🎄\r\n\r\nThis release adds game patches next to cheats, with patch downloads and support for existing GoldHEN, ps-patch-system and PS-Game-Patch files. You can now rename games, track play time, choose which plugins load with each game, load plugins into system processes, and let nexHEN update itself. Downloads and package installs show their progress, packages can be installed from a disc, and every payload, plugin, package, cheat and patch folder is searched the same way.\r\n\r\nOn PS5, it adds full support for firmware 14.00 to 14.42, 120Hz and extra memory for PS4 games, a switch to hide the PSN tiles, and many folder and home screen fixes. It also fixes a freeze when switching games. On PS4, plugins and homebrew that need GoldHEN's syscalls now work, and it fixes a kernel panic with the FPS counter on, a USB Music Player crash and the home screen reloading in the background.\r\n\r\n**On a nightly build?** Nightly updates are down at the moment because nightly.link isn't responding. Choose **RELEASE** in **Update nexHEN** to get this version.\r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/release/CHANGELOG.md) for the full list of changes."
     },
     {
       "id": "ps5debug-ng-ps5debug-ng_v1.3.3",
