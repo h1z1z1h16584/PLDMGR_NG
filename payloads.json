@@ -316,19 +316,19 @@
       "release_notes": "# Phantom Blade Zero v1.1.0 — Compatibility Update\n\n### by: Ghozt910\n\nThis bug-fix update replaces the first release's startup, renderer and controller handling. It keeps the combined menu in one ELF.\n\n![Phantom Blade Zero menu](https://raw.githubusercontent.com/Ghozt910/Phantom-Blade-Zero/main/main-menu.png)\n\n*The screenshot and existing showcase are from v1.0.0; they are not new footage of this update.*\n\n## Fixes and improvements\n\n- Revised renderer startup and file I/O; the injected renderer contains no raw syscall instructions.\n- Stronger startup checks, bootstrap state restoration and handling of incompatible or stale menu instances.\n- Touchpad **surface double-tap** opening/closing, with verified switching between game and menu controls in the tested sessions. Physically pressing the touchpad remains a separate game input.\n- Menu navigation can respond while game features are still preparing. Unavailable features stay disabled until their checks finish.\n- Reduced repeated metadata reads and added a verified startup read path with fallback to the existing debug service.\n- Startup menu replies are processed without blocking discovery; stale or mismatched replies cannot keep game controls blocked.\n- Fixed the remote unload helper's partial-file publication problem. **Settings → Unload menu** remains the normal way to replace a running menu.\n- **Graphics is hidden completely**, as it is not being offered as a supported option in this update.\n\n## Tested compatibility and validation\n\n**Game build: PPSA34579 / 01.304.642.** These results do not establish support for every firmware or game update.\n\n| Firmware / console | Validation performed |\n| --- | --- |\n| **7.01 / PS5 FAT** | Current startup code observed live; game features prepared, surface taps received and user reported the menu working. Menu ready in **3.0s**, features in **13.7s**. |\n| **10.01 / PS5** | Earlier compatibility candidates in this fix cycle passed menu/game controls, double-tap close/reopen, action readback and unload/reload. Preparat..."
     },
     {
-      "id": "welcomehubactivator-welcomehubactivator-v1.3.0",
+      "id": "welcomehubactivator-welcomehubactivator-v1.4.0",
       "name": "WelcomeHubActivator",
-      "filename": "WelcomeHubActivator-v1.3.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/WelcomeHubActivator-v1.3.0.elf",
+      "filename": "WelcomeHubActivator-v1.4.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/WelcomeHubActivator-v1.4.0.elf",
       "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
-      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
-      "description": "v1.3.0 by ghost1372",
-      "last_update": "2026-12-23",
-      "version": "v1.3.0",
+      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf",
+      "description": "v1.4.0 by ghost1372",
+      "last_update": "2026-12-26",
+      "version": "v1.4.0",
       "author": "ghost1372",
       "category": "Homebrew",
-      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
-      "release_notes": "Keep Welcome Hub visible and restart Home UI\r\nAdd Support FW 14.00, 14.10, 14.20, 14.22 and 14.23\r\n"
+      "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
+      "release_notes": "Add Support FW 14.40 and 14.42"
     },
     {
       "id": "apr-emu-updater-apr_emu_updater_v2.0.6",
