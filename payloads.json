@@ -406,19 +406,19 @@
       "release_notes": "- Parallel downloads now use persistent connections and write ranges directly\n  into the temporary file, avoiding a final segment-copy pass. New configurations\n  default to 16 connections, with a single-stream fallback for incompatible hosts.\n- RAR/RAR5 and 7z archive cache downloads use the same parallel engine. Paused\n  downloads resume from checked checkpoints, and paused extraction restarts from\n  the completed cache without downloading again.\n- Completed RAR caches survive password prompts and wrong passwords. UTF-8\n  passwords and retries for legacy encrypted RAR files are handled correctly.\n- Extraction progress now counts bytes across files. Cancellation and\n  finalization are coordinated to avoid committing cancelled work.\n- Archive replacement failures restore the previous destination, stored RAR\n  entries receive CRC checks, and failed format probes clean up their temporary\n  files.\n"
     },
     {
-      "id": "ps5-ddd-bypass-ps5-ddd-bypass",
+      "id": "ps5-ddd-bypass-ps5-ddd-bypass-1.1.0",
       "name": "ps5-ddd-bypass",
-      "filename": "ps5-ddd-bypass_v1.0.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-ddd-bypass_v1.0.0.elf",
+      "filename": "ps5-ddd-bypass-1.1.0_v1.1.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-ddd-bypass-1.1.0_v1.1.0.elf",
       "source": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases",
-      "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.0.0/ps5-ddd-bypass.elf",
-      "description": "v1.0.0 by Gl0ttis",
-      "last_update": "2026-12-24",
-      "version": "v1.0.0",
+      "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.1.0/ps5-ddd-bypass-1.1.0.elf",
+      "description": "v1.1.0 by Gl0ttis",
+      "last_update": "2026-12-27",
+      "version": "v1.1.0",
       "author": "Gl0ttis",
       "category": "Homebrew",
-      "checksum": "9c2fc3cc44196ceef227fe763ede1eeffaf7d94a87c34a6789134e093042387f",
-      "release_notes": "- Initial commit\n\n---\nBuild the ELF locally with the [PS5 Payload SDK](https://github.com/john-tornblom/ps5-payload-sdk):\n```\nmake PS5_PAYLOAD_SDK=/path/to/sdk VERSION=v1.0.0\n```\n"
+      "checksum": "f6a46fb0c3d4d9918728ce006a9a2aba7597c5a5e3225d3e162e96c647ac514f",
+      "release_notes": "# [1.1.0](https://github.com/Gl0ttis/ps5-ddd-bypass/compare/v1.0.0...v1.1.0) (2026-12-27)\n\n\n### Features\n\n* add drive power check, mount trigger, and clean dialog dismiss ([3516288](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/35162883818f6a634fadf2110f4d367c27b524a1))\n* auto-dismiss DDD pairing dialog without controller input ([a8a68de](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/a8a68de504daf0326b7eb3e86645479b139e24cf)), closes [#1](https://github.com/Gl0ttis/ps5-ddd-bypass/issues/1)\n* use SystemModalDialog RequestToClose for cleaner dialog dismiss ([33c6b40](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/33c6b400b38af2f7cda376f9cfe645983ec833c0))\n"
     },
     {
       "id": "ps5-fgng-ps5-fg-ng-1.0.0-lsfg4",
@@ -513,17 +513,17 @@
     {
       "id": "ps5-spotify-card-spotify-card",
       "name": "ps5-spotify-card",
-      "filename": "spotify-card_v0.4.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/spotify-card_v0.4.0.elf",
+      "filename": "spotify-card_v0.5.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/spotify-card_v0.5.0.elf",
       "source": "https://github.com/Maksio2019/ps5-spotify-card/releases",
-      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.4.0/spotify-card.elf",
-      "description": "v0.4.0 by Maksio2019",
-      "last_update": "2026-12-26",
-      "version": "v0.4.0",
+      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.5.0/spotify-card.elf",
+      "description": "v0.5.0 by Maksio2019",
+      "last_update": "2026-12-27",
+      "version": "v0.5.0",
       "author": "Maksio2019",
       "category": "Homebrew",
-      "checksum": "8f55bf3e5eda71441d3e4f150fad01ead0f256076b6a7d9a05b4f751af5814be",
-      "release_notes": "> [!IMPORTANT]\n> # 📱 You must sign in with your phone first\n> **Until you do this, the card only says \"Can't load\".** Already signed in with an earlier version? Then skip this.\n>\n> 1. Load `spotify-card.elf` on the PS5.\n> 2. On the PS5, open Control Center > Music once and wait about 10 seconds. \"Can't load\" is normal here.\n> 3. Open **Spotify on your phone**, on the same network as the PS5, and play a song.\n> 4. Tap the devices button and **pick your PS5**.\n> 5. On the PS5, open Control Center > Music again and wait a few seconds.\n>\n> You only do this once. After a reboot, load the ELF again and the card signs in by itself.\n\nBrings your Spotify playlists and playback back to the PS5 music card without PSN.\n\n**New in v0.4.0**\n\n- **Smart shuffle:** open the `...` menu in the player and pick \"Smart shuffle\" under Shuffle. Spotify then mixes songs that fit into your playlist. They have a green mark in the player and in \"Next up\", and the shuffle icon turns green. Spotify remembers the setting for each playlist. Albums and artists do not have it.\n- **Add or hide a mixed-in song:** while one plays in a playlist of your own, there are two new buttons left of the volume. **+** adds it to the playlist, and pressing it again takes it out. **X** hides it from smart shuffle and skips to the next song.\n- **Shuffle album:** the first row of every album with more than one song. Pressing a song in an album now plays the album in order from there.\n- **Ready before you open it:** once you have signed in, the card loads right after the ELF, not when you open Music. After a reboot this took about 7 seconds. Spotify's player starts with it, so your PS5 shows up in the device list on your phone.\n- \"Your Playlists\" is loaded a second way when Spotify's first answer has no playlists in it. This is for the missing row in #1 and has not been confirmed there yet.\n\n**Good to know**\n\n- Right after + or X, skipping with L1 or R1 can take about a second, because Spotify mixes the next songs again and the card puts them back in order.\n-..."
+      "checksum": "d941d1b5a50a7594958a1d3a70c17276a8eac2951b58d54d6f2cd1a4b8b5ca7e",
+      "release_notes": "> [!IMPORTANT]\n> # 📱 You must sign in with your phone first\n> **Until you do this, the card only says \"Can't load\".** Already signed in with an earlier version? Then skip this.\n>\n> 1. Load `spotify-card.elf` on the PS5.\n> 2. On the PS5, open Control Center > Music once and wait about 10 seconds. \"Can't load\" is normal here.\n> 3. Open **Spotify on your phone**, on the same network as the PS5, and play a song.\n> 4. Tap the devices button and **pick your PS5**.\n> 5. On the PS5, open Control Center > Music again and wait a few seconds.\n>\n> You only do this once. After a reboot, load the ELF again and the card signs in by itself.\n\nBrings your Spotify playlists and playback back to the PS5 music card without PSN.\n\n**New in v0.5.0**\n\n- **Settings:** the last row on the left, with four switches.\n  - Confirm added songs: a message when a song was added to the queue or a playlist. Off at first.\n  - Keep search results: for 10 minutes after you close Music. Off at first.\n  - PlayStation playlists: shows the two rows below. On at first.\n  - Podcasts: shows podcasts in rows like \"Recently played\". On at first.\n- **More in the Options menu of a song:** \"Play next\" puts it before the songs you queued earlier, and you can add it to your own playlist while that playlist plays. In \"Next up\" there is also \"Clear queue\".\n- **PlayStation playlists:** \"Featured on PlayStation\" and \"Gaming music\" are back.\n- **More to pick from:** all your playlists instead of the first 50, longer rows such as \"Recently played\", and an artist's albums in the search results.\n- **Smart shuffle in the small player** that shows what is playing: turn it on there too, and mixed-in songs are marked.\n- **Podcasts** show how far you have listened, with date and length.\n- **Easier to update:** load the new ELF and it replaces the one that is running, no reboot needed.\n\n**Fixed**\n\n- Search and \"Your Playlists\" were missing when the PS5 still had old rows from Sony saved (#1). Not confirmed on such a console yet.\n- The player stayed at 0:00 when you started..."
     },
     {
       "id": "ps5-usb-formatierer-usb_format",
