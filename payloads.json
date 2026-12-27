@@ -406,19 +406,19 @@
       "release_notes": "- Parallel downloads now use persistent connections and write ranges directly\n  into the temporary file, avoiding a final segment-copy pass. New configurations\n  default to 16 connections, with a single-stream fallback for incompatible hosts.\n- RAR/RAR5 and 7z archive cache downloads use the same parallel engine. Paused\n  downloads resume from checked checkpoints, and paused extraction restarts from\n  the completed cache without downloading again.\n- Completed RAR caches survive password prompts and wrong passwords. UTF-8\n  passwords and retries for legacy encrypted RAR files are handled correctly.\n- Extraction progress now counts bytes across files. Cancellation and\n  finalization are coordinated to avoid committing cancelled work.\n- Archive replacement failures restore the previous destination, stored RAR\n  entries receive CRC checks, and failed format probes clean up their temporary\n  files.\n"
     },
     {
-      "id": "ps5-ddd-bypass-ps5-ddd-bypass-1.1.0",
+      "id": "ps5-ddd-bypass-ps5-ddd-bypass-1.1.1",
       "name": "ps5-ddd-bypass",
-      "filename": "ps5-ddd-bypass-1.1.0_v1.1.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-ddd-bypass-1.1.0_v1.1.0.elf",
+      "filename": "ps5-ddd-bypass-1.1.1_v1.1.1.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-ddd-bypass-1.1.1_v1.1.1.elf",
       "source": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases",
-      "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.1.0/ps5-ddd-bypass-1.1.0.elf",
-      "description": "v1.1.0 by Gl0ttis",
+      "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.1.1/ps5-ddd-bypass-1.1.1.elf",
+      "description": "v1.1.1 by Gl0ttis",
       "last_update": "2026-12-27",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "author": "Gl0ttis",
       "category": "Homebrew",
-      "checksum": "f6a46fb0c3d4d9918728ce006a9a2aba7597c5a5e3225d3e162e96c647ac514f",
-      "release_notes": "# [1.1.0](https://github.com/Gl0ttis/ps5-ddd-bypass/compare/v1.0.0...v1.1.0) (2026-12-27)\n\n\n### Features\n\n* add drive power check, mount trigger, and clean dialog dismiss ([3516288](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/35162883818f6a634fadf2110f4d367c27b524a1))\n* auto-dismiss DDD pairing dialog without controller input ([a8a68de](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/a8a68de504daf0326b7eb3e86645479b139e24cf)), closes [#1](https://github.com/Gl0ttis/ps5-ddd-bypass/issues/1)\n* use SystemModalDialog RequestToClose for cleaner dialog dismiss ([33c6b40](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/33c6b400b38af2f7cda376f9cfe645983ec833c0))\n"
+      "checksum": "038ab6bde1d9b35d32e46cd29a7a1100c6798b4a0fbec0939ef3993e80b9319f",
+      "release_notes": "## [1.1.1](https://github.com/Gl0ttis/ps5-ddd-bypass/compare/v1.1.0...v1.1.1) (2026-12-27)\n\n\n### Bug Fixes\n\n* detect drive shutdown via DddRequestMount return code ([379d761](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/379d761032c5feea719e8a802c4281f4dbfec007))\n"
     },
     {
       "id": "ps5-fgng-ps5-fg-ng-1.0.0-lsfg4",
