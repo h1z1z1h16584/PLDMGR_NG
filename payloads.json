@@ -4,17 +4,17 @@
     {
       "id": "cheatrunner-cheatrunner",
       "name": "CheatRunner",
-      "filename": "CheatRunner_v0.18.1.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Cheats/CheatRunner_v0.18.1.elf",
+      "filename": "CheatRunner_v0.18.2.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Cheats/CheatRunner_v0.18.2.elf",
       "source": "https://github.com/notmaj0r/CheatRunner/releases",
-      "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
-      "description": "v0.18.1 by notmaj0r",
-      "last_update": "2026-11-03",
-      "version": "v0.18.1",
+      "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
+      "description": "v0.18.2 by notmaj0r",
+      "last_update": "2026-12-27",
+      "version": "v0.18.2",
       "author": "notmaj0r",
       "category": "Cheats",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
-      "release_notes": "CheatRunner v0.18.1\r\n\r\nSee the full changelog here: [Changelog](https://github.com/notmaj0r/CheatRunner/blob/main/CHANGELOG.md)\r\n\r\n⚠️ Before updating to a new CheatRunner version, please follow these steps: [Updating CheatRunner](https://github.com/notmaj0r/CheatRunner#-updating-cheatrunner)\r\n\r\n### Special Thanks:\r\n\r\n💖 **Supporters** — *those who supported the project through* [Ko-Fi](https://ko-fi.com/maj0r), [Buy Me a Coffee](https://buymeacoffee.com/maj0r), or [PIX](https://livepix.gg/notmaj0r).\r\n\r\n• Vinas • Someone • Bruno Sanglard • AirKingBR • Marcus • Jeffs • cavalcanti27 • Maffioh • PCYGOR • Lucas Clinio Maraia • primo • lal3x • jawad • anonymous • X-F1REBALL-X • Br0ken4life • Nimrod • I gave a tip! • johnfugate • Loxias • Shambhala222 • Zahir Tarafder • Wender • Heymimd • Android_Loads • LOCATELLI • Tiago G DE LIRA • Giih77777 • mvlira • PauloSantos • Waleed • Doubleq • gas17 • PS5FOREVA\r\n\r\n💚 Testers - those who tested early builds of CheatRunner before release.\r\n\r\n❤️ If this project was useful to you, consider supporting the project development! 🫶\r\n\r\nAll contributions will go toward our goal of acquiring a low-firmware PS5 (1.xx–4.xx) for research & development."
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
+      "release_notes": "# CheatRunner v0.18.2\r\n\r\nA compatibility update: CheatRunner is now built with the latest **PS5 Payload SDK**, adding support up to firmware **14.42**.\r\n\r\nSee the full changelog here: [Changelog](https://github.com/notmaj0r/CheatRunner/blob/main/CHANGELOG.md)\r\n\r\nIf you encounter any issues, please report them through [GitHub](https://github.com/notmaj0r/CheatRunner/issues) or in our [Discord](https://discord.gg/E4g6fEqp46) server!\r\n\r\n---\r\n\r\n## ✨ Highlights\r\n\r\n- **Firmware support up to 14.42** (adds 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42).\r\n- **Rebuilt with the latest SDK**\r\n- **New supporters** added to the Support screen. Thank you!\r\n\r\n> After updating, reload the page so your browser picks up the new interface.\r\n\r\n---\r\n\r\n## 💖 Support the project\r\n\r\n**If CheatRunner was useful to you, please consider supporting its development.**\r\n\r\n| | |\r\n|---|---|\r\n| ☕ **Ko-Fi** | [ko-fi.com/maj0r](https://ko-fi.com/maj0r) |\r\n| 🥤 **Buy Me a Coffee** | [buymeacoffee.com/maj0r](https://buymeacoffee.com/maj0r) |\r\n| 🇧🇷 **PIX** | [livepix.gg/notmaj0r](https://livepix.gg/notmaj0r) |\r\n\r\nCan't donate? Sharing the project and reporting bugs helps just as much. Thank you! 🫶\r\n\r\n---\r\n\r\n### Special Thanks:\r\n\r\n💖 **Supporters** — *those who supported the project through* [Ko-Fi](https://ko-fi.com/maj0r), [Buy Me a Coffee](https://buymeacoffee.com/maj0r), or [PIX](https://livepix.gg/notmaj0r).\r\n\r\n• primo • lal3x • jawad • anonymous • Maffioh • X-F1REBALL-X • Br0ken4life • Nimrod • PCYGOR • Lucas Clinio Maraia • Vinas • Someone • Bruno Sanglard • AirKingBR • Marcus • Jeffs • cavalcanti27 • I gave a tip! • johnfugate • Loxias • Shambhala222 • Zahir Tarafder • Wender • Heymimd • Android_Loads • LOCATELLI • Tiago G DE LIRA • Giih77777 • mvlira • PauloSantos • Waleed • Doubleq • gas17 • PS5FOREVA • thiagodalsoto • Thiago_Dark • Jeffeerson REC • Brian Mecky • tabu • Thiago • jpemendonca • Ffcrocha97 • er1ck • JOTINHA •..."
     },
     {
       "id": "ps5-dualsense-overlay-ps5-dualsense-overlay-v1.0.1",
