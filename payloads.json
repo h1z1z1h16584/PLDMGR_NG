@@ -406,19 +406,19 @@
       "release_notes": "- Parallel downloads now use persistent connections and write ranges directly\n  into the temporary file, avoiding a final segment-copy pass. New configurations\n  default to 16 connections, with a single-stream fallback for incompatible hosts.\n- RAR/RAR5 and 7z archive cache downloads use the same parallel engine. Paused\n  downloads resume from checked checkpoints, and paused extraction restarts from\n  the completed cache without downloading again.\n- Completed RAR caches survive password prompts and wrong passwords. UTF-8\n  passwords and retries for legacy encrypted RAR files are handled correctly.\n- Extraction progress now counts bytes across files. Cancellation and\n  finalization are coordinated to avoid committing cancelled work.\n- Archive replacement failures restore the previous destination, stored RAR\n  entries receive CRC checks, and failed format probes clean up their temporary\n  files.\n"
     },
     {
-      "id": "ps5-ddd-bypass-ps5-ddd-bypass-1.3.0",
+      "id": "ps5-ddd-bypass-ps5-ddd-bypass-1.3.1",
       "name": "ps5-ddd-bypass",
-      "filename": "ps5-ddd-bypass-1.3.0_v1.3.0.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-ddd-bypass-1.3.0_v1.3.0.elf",
+      "filename": "ps5-ddd-bypass-1.3.1_v1.3.1.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-ddd-bypass-1.3.1_v1.3.1.elf",
       "source": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases",
-      "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.3.0/ps5-ddd-bypass-1.3.0.elf",
-      "description": "v1.3.0 by Gl0ttis",
+      "source_direct": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.3.1/ps5-ddd-bypass-1.3.1.elf",
+      "description": "v1.3.1 by Gl0ttis",
       "last_update": "2026-12-27",
-      "version": "v1.3.0",
+      "version": "v1.3.1",
       "author": "Gl0ttis",
       "category": "Homebrew",
-      "checksum": "012d3e5c5fa2eab4af7caff065c639cea0b5e245e71bf36f28d4a1fe84bfb143",
-      "release_notes": "# [1.3.0](https://github.com/Gl0ttis/ps5-ddd-bypass/compare/v1.2.0...v1.3.0) (2026-12-27)\n\n\n### Features\n\n* add firmware 13.42 support ([19d89e5](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/19d89e50957b66083c99ca3a99402f016f39643c))\n"
+      "checksum": "f3a2ff775d9d51dceff32e7c2a18f8f73c1d920f0999ea19f2a190669c8e76bb",
+      "release_notes": "## [1.3.1](https://github.com/Gl0ttis/ps5-ddd-bypass/compare/v1.3.0...v1.3.1) (2026-12-27)\n\n\n### Bug Fixes\n\n* make dialog dismiss offset per-firmware ([2745282](https://github.com/Gl0ttis/ps5-ddd-bypass/commit/27452825e33d05b4e5866092acb7691dc4ea05b8))\n"
     },
     {
       "id": "ps5-fgng-ps5-fg-ng-1.0.0-lsfg4",
