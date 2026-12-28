@@ -468,6 +468,21 @@
     {
       "id": "ps5-linux-loader-ps5-linux-loader",
       "name": "ps5-linux-loader",
+      "filename": "ps5-linux-loader_v2.6.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-linux-loader_v2.6.elf",
+      "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
+      "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.6/ps5-linux-loader.elf",
+      "description": "v2.6 by ps5-linux",
+      "last_update": "2026-12-28",
+      "version": "v2.6",
+      "author": "ps5-linux",
+      "category": "Homebrew",
+      "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
+      "release_notes": "## What's Changed\r\n* 13.60 support by @rmuxwashere in https://github.com/ps5-linux/ps5-linux-loader/pull/46\r\n* 13.20 and 13.00 support by @rmuxwashere in https://github.com/ps5-linux/ps5-linux-loader/pull/49\r\n* Added support for PS5 Pro on 13.60 by @DeathlySin in https://github.com/ps5-linux/ps5-linux-loader/pull/47\r\n* loader: remove redundant print by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/51\r\n* Small fix for pro to boot on 13.20 by @Borchev in https://github.com/ps5-linux/ps5-linux-loader/pull/52\r\n* fix 13.00 WLAN firmware offset by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/54\r\n* Add firmware 11.60 support (regular PS5) by @gzimbric in https://github.com/ps5-linux/ps5-linux-loader/pull/57\r\n* Add firmware 13.40 and 13.42 support by @soniciso1 in https://github.com/ps5-linux/ps5-linux-loader/pull/58\r\n* Fix Pro I/O error and add JB Guide by @rmuxwashere in https://github.com/ps5-linux/ps5-linux-loader/pull/61\r\n* Add support for all 11.xx firmware by @soniciso1 in https://github.com/ps5-linux/ps5-linux-loader/pull/59\r\n* Fix the build after the 11.xx merge by @gzimbric in https://github.com/ps5-linux/ps5-linux-loader/pull/65\r\n* ps5: add 12.xx support by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/69\r\n* readme: update discord link by @VanilliteFroyo in https://github.com/ps5-linux/ps5-linux-loader/pull/67\r\n* Add CONTRIBUTING.md by @rmuxnet in https://github.com/ps5-linux/ps5-linux-loader/pull/73\r\n* Add PS5 Pro support for 11.xx by @gzimbric in https://github.com/ps5-linux/ps5-linux-loader/pull/76\r\n* Dump gpu ucode on PS5 Pro. Only 13.20 for now by @Borchev in https://github.com/ps5-linux/ps5-linux-loader/pull/84\r\n* Added 10.XX support by @soniciso1 in https://github.com/ps5-linux/ps5-linux-loader/pull/72\r\n* Add PS5 Pro 13.60 GPU ucode offset by @Borchev in https://github.com/ps5-linux/ps5-linux-loader/pull/86\r\n* update firmware support list in README.md by @m2k7m in https://github.com/ps5-linux/ps5-linux-loader/pull/71\r\n* docs(readme): fix incorrect..."
+    },
+    {
+      "id": "ps5-linux-loader-ps5-linux-loader",
+      "name": "ps5-linux-loader",
       "filename": "ps5-linux-loader_v2.5.elf",
       "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Homebrew/ps5-linux-loader_v2.5.elf",
       "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
