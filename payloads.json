@@ -750,6 +750,21 @@
       "release_notes": "## 🎄 Merry Christmas! 🎄\r\n\r\nThis release adds game patches next to cheats, with patch downloads and support for existing GoldHEN, ps-patch-system and PS-Game-Patch files. You can now rename games, track play time, choose which plugins load with each game, load plugins into system processes, and let nexHEN update itself. Downloads and package installs show their progress, packages can be installed from a disc, and every payload, plugin, package, cheat and patch folder is searched the same way.\r\n\r\nOn PS5, it adds full support for firmware 14.00 to 14.42, 120Hz and extra memory for PS4 games, a switch to hide the PSN tiles, and many folder and home screen fixes. It also fixes a freeze when switching games. On PS4, plugins and homebrew that need GoldHEN's syscalls now work, and it fixes a kernel panic with the FPS counter on, a USB Music Player crash and the home screen reloading in the background.\r\n\r\n**On a nightly build?** Nightly updates are down at the moment because nightly.link isn't responding. Choose **RELEASE** in **Update nexHEN** to get this version.\r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/release/CHANGELOG.md) for the full list of changes."
     },
     {
+      "id": "onionhen-onionhen",
+      "name": "onionHEN",
+      "filename": "OnionHEN_v1.1.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/OnionHEN_v1.1.0.elf",
+      "source": "https://github.com/aydencharles/onionHEN/releases",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+      "description": "OnionHEN v1.1.0 by aydencharles",
+      "last_update": "2026-12-29",
+      "version": "v1.1.0",
+      "author": "aydencharles",
+      "category": "Kernel & Exploitation",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
+      "release_notes": "# OnionHEN v1.1.0\n\nThe OnionHEN Toolbox now works on more PS5 firmware versions, up to and including **14.42**. You can open it from the home screen or **Settings**.\n\nWe also fixed a bug in beta10 that prevented some game patches from working.\n\n**Upgrading from [beta10](https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta10)?** Your settings, saved cheats, game patches, and 120Hz list carry over. You don’t need to set them up again.\n\n## Will the Toolbox work on my PS5?\n\n| Your firmware | What to expect |\n| --- | --- |\n| **14.00, 14.20, 14.23, 14.40, 14.42** | New in v1.1.0. Look for the Toolbox on the home screen or in **Settings**. |\n| **14.10, 14.22** | Both shortcuts should work, but we haven’t confirmed them yet. |\n| **4.03 – 13.60** | Same as beta10. |\n\nIf you’re on **14.10** or **14.22**, we’d love to hear whether you can open the Toolbox from both places. Please include your firmware version when you [let us know](https://github.com/aydencharles/onionHEN/issues).\n\n## What else changed?\n\n- **Game patches** · [#195](https://github.com/aydencharles/onionHEN/issues/195) — Some patch files cover several versions of a game. In beta10, one line meant for a different version could stop the whole patch from working. OnionHEN now skips those lines. If you ran into this, try the patch again under **Game Tools → Game Patches (XML)**.\n- **120Hz** — On 14.x, OnionHEN does a better job of recognizing the games and apps you picked for 120Hz output.\n- **Payloads** — We fixed a problem that could stop payloads from starting on 14.x.\n\n## Known issues\n\n- **Rest Mode** · [#192](https://github.com/aydencharles/onionHEN/issues/192) — After your PS5 wakes up, the Toolbox may be missing. The home screen may also freeze or show a system error.\n- **GTA VI at 120Hz** · [#193](https://github.com/aydencharles/onionHEN/issues/193) — One player reported getting 1080p instead of 4K with **Force 120Hz output** turned on.\n\nIf something goes wrong, [report it here](https://github.com/aydencharles/oni..."
+    },
+    {
       "id": "ps5debug-ng-ps5debug-ng_v1.3.5",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG_v1.3.5.elf",
