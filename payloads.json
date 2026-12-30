@@ -825,6 +825,21 @@
       "release_notes": "FW PS5 1.00-14.42, PS4 1.00-14.04"
     },
     {
+      "id": "ps5-direct-transfer-ethftp",
+      "name": "ps5-direct-transfer",
+      "filename": "ethftp_v1.1.0.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Networking%20%26%20Servers/ethftp_v1.1.0.elf",
+      "source": "https://github.com/mja00/ps5-direct-transfer/releases",
+      "source_direct": "https://github.com/mja00/ps5-direct-transfer/releases/download/v1.1.0/ethftp.elf",
+      "description": "v1.1.0 by mja00",
+      "last_update": "2026-12-29",
+      "version": "v1.1.0",
+      "author": "mja00",
+      "category": "Networking & Servers",
+      "checksum": "f095e5eef6205843b2dc82add3f769910068ebb5fef43a9486e6c9f6674387c5",
+      "release_notes": "Adds pkg installs straight from the PC. The PS5's own installer reads the file over the cable, so nothing is copied to `/data` first.\n\nLaunch the new `ethftp.elf`, then run this on the PC (Python 3.8 or later):\n\n```sh\npython3 pkg-install.py game.pkg\n```\n\n- Keep the script running until it says `installed`.\n- The PC's firewall has to allow TCP port 8123 from the PS5.\n- FTP clients can also use `SITE PKGINST <url> [title]` and `SITE PKGSTAT <content id>`.\n\nTo update an autoloaded copy, upload it to Payload Manager with `mode=replace`. Setup steps are in the [README](https://github.com/mja00/ps5-direct-transfer#readme).\n\nTested on one console, on firmware 14.00. Other firmware, `pkg-install.py` on Windows, and rest mode are untested. The PS5 only accepts fake-signed pkgs if your jailbreak setup supports them.\n\nSHA-256 of `ethftp.elf`: `f095e5eef6205843b2dc82add3f769910068ebb5fef43a9486e6c9f6674387c5`\n"
+    },
+    {
       "id": "ps5-web-file-manager-web-file-mgr-v1.18",
       "name": "ps5-web-file-manager",
       "filename": "web-file-mgr-v1.18.elf",
