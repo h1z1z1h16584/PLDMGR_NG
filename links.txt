@@ -18,7 +18,6 @@ github:Swordpdf/PS5SX2
 github:drakmor/ftpsrv
 github:drakmor/nanoDNS
 github:drakmor/ShadowMountPlus
-github:EchoStretch/kstuff-lite
 github:EchoStretch/ps5-app-dumper
 github:etaHEN/etaHEN
 github:itsPLK/ps5-payload-manager
@@ -53,7 +52,6 @@ github:h1z1z1h16584/ps5-y2jb-autoloader
 github:h1z1z1h16584/ps5-webkit-autoloader
 github:geodox/ps5-wh-widgets
 github:ghost1372/WelcomeHubActivator
-github:gowithme-club/ps5-playtime-tracker
 github:HSgod/ps5-fpsunlocker-gta6
 github:zerodayofficial/NoUpdate
 github:EchoStretch/kstuff-ng
@@ -64,7 +62,7 @@ github:Maksio2019/ps5-spotify-card
 github:Gl0ttis/ps5-ddd-bypass
 github:Swordpdf/ps5-fgng
 github:mja00/ps5-direct-transfer
-github:
+github:HSgod/WelcomeHub
 github:
 github:
 github:
