@@ -690,19 +690,19 @@
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458"
     },
     {
-      "id": "etahen-etahen-2.5b",
+      "id": "etahen-etahen-3.0b",
       "name": "etaHEN",
-      "filename": "etaHEN-2.5B.bin",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/etaHEN-2.5B.bin",
+      "filename": "etaHEN-3.0B.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/etaHEN-3.0B.elf",
       "source": "https://github.com/etaHEN/etaHEN/releases",
-      "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
-      "description": "etaHEN Update 2.5B by etaHEN",
-      "last_update": "2025-12-25",
-      "version": "2.5B",
+      "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+      "description": "etaHEN Update 3.0 Beta by etaHEN",
+      "last_update": "2026-12-31",
+      "version": "3.0B",
       "author": "etaHEN",
       "category": "Kernel & Exploitation",
-      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
-      "release_notes": "etaHEN 2.5B Change log\r\n\r\n- Added the option to choose cheats repo source when updating via internet (etaHEN or GoldHEN Repos)\r\n- Added Unpause kstuff on game close option \r\n- Added fewer notifications with new notification type with icon\r\n- Added Manual Fan threshold setting to the etaHEN toolbox settings \r\n- Added (Beta) Game/App dumper to the Game options menu featuring PS5 App Dumper 1.08 by @EchoStretch\r\n- WebMAN Games rewrite with fixed M.2 Support including many different WebMAN Games fixes\r\n- Added custom ★ Delete option to delete game/app patches and more\r\n- *Experimental* PS4 FPS Section"
+      "checksum": "d8c353aadf78469b0cd1f7d77423b1c4922d971e3a64fdb8327be6777334b6e1",
+      "release_notes": "**This is a beta. Back up your save data before using it.**\r\n\r\n> ⚠️ **Do not use Rest Mode with this release.** On firmware 14.42 the console can crash and restart when waking up, and similar reports on 14.xx mention storage repairs and data loss. Turn off automatic Rest Mode and use a full shutdown instead.\r\n\r\n## Supported firmware\r\n\r\n- The built-in kstuff is for firmware **14.00 to 14.42** only\r\n- Tested on one console running **14.42**; other versions are untested\r\n- On firmware 13.60 and below, the built-in kstuff is skipped. Stay on 2.5B, or place a compatible kstuff at `/data/etaHEN/kstuff.elf`\r\n\r\n## Additions\r\n\r\n- Added support for firmware 14.42, with the official Kstuff-NG v1.06 (14.xx build) by @EchoStretch and contributors built in\r\n- Added an etaHEN button to the home screen\r\n- Added notifications in 14 languages, following the console's language\r\n- Added BTC, ETH, TRON and SOL donation QR codes to the Support the Project menu\r\n\r\n## Fixes\r\n\r\n- Fixed the console freezing at shutdown (black screen with an endlessly pulsing white light) when the toolbox was loaded with Kstuff-NG 1.06\r\n- Fixed crashes when launching etaHEN and loading the toolbox on 14.42\r\n- The toolbox now removes its changes from the home screen before the console shuts down\r\n- Pausing kstuff now shows a message if the loaded kstuff can't be paused, which is the case for the built-in version\r\n- Updated the kstuff credit and link\r\n\r\n## Removed for now\r\n\r\nThese options don't work in this beta, so they are hidden:\r\n\r\n- Klog server\r\n- Direct Package Installer V1 and V2\r\n- Custom Background Package Installer (on firmware 6.00 and up)\r\n- PS5Debug-NG\r\n- PS5 webMAN Games and its controller shortcut\r\n- Launching plugins and payloads from the Plugins menu. Payload ELFs in `etaHEN/payloads` can still be set to start with etaHEN\r\n- Game Dumper\r\n- Run Linux\r\n- Reload cheats cache\r\n- Downloading the latest kstuff from GitHub\r\n- TestKit menu\r\n\r\n## Known issues\r\n\r\n- **Rest Mode is not safe** (see above). etaHEN also closes when the console ente..."
     },
     {
       "id": "kstuff-ng-kstuff-14xx",
