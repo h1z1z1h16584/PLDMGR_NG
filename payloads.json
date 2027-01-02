@@ -1109,6 +1109,21 @@
       "release_notes": "# OnionHEN v1.0.0-beta10\n\nOnionHEN is a homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN. Beta10 remembers your cheats per game, lets you choose which titles use forced 120Hz output, and improves Rest Mode recovery and diagnostics.\n\n**Upgrading from [v1.0.0-beta9](https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta9)?** Forced 120Hz output now applies only to games and apps you select. **An empty allowlist leaves every title at its native output**, even if you had the switch on in beta9. Choose your titles under **Game Tools → 120Hz & HFR/VRR → 120Hz Allowlist**.\n\n| Release | `v1.0.0-beta10` |\n| --- | --- |\n| Firmware | PS5 **4.03 – 13.60** |\n| Download | `OnionHEN.elf` · Release build · 1.69 MiB |\n| SHA-256 | `5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b` |\n\n---\n\n## What's new since v1.0.0-beta9\n\n### Auto-load cheats per game\n\nOnionHEN can now remember the cheats you use in each game and restore them the next time you play. **Auto-load** is off by default.\n\n- While playing, open **Game Tools → Cheats**, select the cheats you want, and turn on **Auto-load** just above the first cheat. Each successful change updates the saved selection.\n- About five seconds after launch, OnionHEN starts restoring your selection. Some games take longer. One notification shows how many saved cheats were applied, for example `Cheats auto-loaded 3/4`. If you saved no cheats, you won't see a notification.\n- You can turn off Auto-load even when the game is closed. Your selection stays saved, and any cheats already active in a running game keep their current state.\n\n**XML Game Patches** still apply at launch using their own saved settings. The Auto-load switch only affects cheats.\n\n### Choose which games and apps use 120Hz\n\n**Force 120Hz output**, **Unlock HFR/VRR attributes**, and the new **120Hz Allowlist** now share a submenu under **Game Tools → 120Hz & HFR/VRR**, just below **Cheats**.\n\nSelect up to 128 installed games and apps. With **Force 120Hz output** on..."
     },
     {
+      "id": "ps5-patchdl-patchdl_0.3.23-test1-prerelease",
+      "name": "ps5-patchdl [Pre-release]",
+      "filename": "patchdl_0.3.23-test1_v0.3.23-test1 [Pre-release].elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Pre-release/patchdl_0.3.23-test1_v0.3.23-test1%20%5BPre-release%5D.elf",
+      "source": "https://github.com/knutwurst/ps5-patchdl/releases",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.23-test1/patchdl_0.3.23-test1.elf",
+      "description": "PatchDL 0.3.23-test1 [Pre-release] by knutwurst",
+      "last_update": "2027-01-02",
+      "version": "v0.3.23-test1",
+      "author": "knutwurst",
+      "category": "Pre-release",
+      "checksum": "aa12e0fdd2282b6d314ec3844fcc47e96b1ee7cdba43d2b0dbeab201508ae275",
+      "release_notes": "This is a test version for everyone whose updates stop after the first 128 KB (#49, #54). It doesn't fix that yet. It records what the console's installer says, so I can see why it turns the update down.\n\n1. Start the test version and press Install on the card. PatchDL uses the download you already have.\n2. Wait until the card says that the install stopped. That can take five minutes.\n3. Press Details on the card, copy the report and paste it into your issue.\n\nIf your updates install fine, stay on 0.3.22.\n\nSend `patchdl_0.3.23-test1.elf` to your PS5 with your ELF loader and open the address from the notification.\n\nSHA-256 of `patchdl_0.3.23-test1.elf`: `aa12e0fdd2282b6d314ec3844fcc47e96b1ee7cdba43d2b0dbeab201508ae275`\n\n<sub>PatchDL downloads official, unmodified updates for games already installed on your console. Not affiliated with Sony Interactive Entertainment.</sub>\n"
+    },
+    {
       "id": "ps5-pkg-manager-pkgmgr_v1.2.1-prerelease",
       "name": "ps5-pkg-manager [Pre-release]",
       "filename": "pkgmgr_v1.2.1 [Pre-release].elf",
