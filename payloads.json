@@ -737,17 +737,17 @@
     {
       "id": "nexhen-nexhen-ps5",
       "name": "nexHEN",
-      "filename": "nexHEN-PS5_v1.50.elf",
-      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v1.50.elf",
+      "filename": "nexHEN-PS5_v2.00.elf",
+      "url": "https://raw.githubusercontent.com/h1z1z1h16584/PLDMGR_NG/main/payloads/Kernel%20%26%20Exploitation/nexHEN-PS5_v2.00.elf",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases",
-      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-      "description": "v1.50 RELEASE by ItsJokerZz",
-      "last_update": "2026-12-25",
-      "version": "v1.50",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
+      "description": "v2.00 RELEASE by ItsJokerZz",
+      "last_update": "2027-01-02",
+      "version": "v2.00",
       "author": "ItsJokerZz",
       "category": "Kernel & Exploitation",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
-      "release_notes": "## 🎄 Merry Christmas! 🎄\r\n\r\nThis release adds game patches next to cheats, with patch downloads and support for existing GoldHEN, ps-patch-system and PS-Game-Patch files. You can now rename games, track play time, choose which plugins load with each game, load plugins into system processes, and let nexHEN update itself. Downloads and package installs show their progress, packages can be installed from a disc, and every payload, plugin, package, cheat and patch folder is searched the same way.\r\n\r\nOn PS5, it adds full support for firmware 14.00 to 14.42, 120Hz and extra memory for PS4 games, a switch to hide the PSN tiles, and many folder and home screen fixes. It also fixes a freeze when switching games. On PS4, plugins and homebrew that need GoldHEN's syscalls now work, and it fixes a kernel panic with the FPS counter on, a USB Music Player crash and the home screen reloading in the background.\r\n\r\n**On a nightly build?** Nightly updates are down at the moment because nightly.link isn't responding. Choose **RELEASE** in **Update nexHEN** to get this version.\r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/release/CHANGELOG.md) for the full list of changes."
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e",
+      "release_notes": "## 🎆 Happy New Year! 🎆\n\n**Both consoles**\n- Plugins no longer crash games that take a long time to load\n- Cheats for Unity game libraries work\n- The clock can be set again after rest mode\n\n**PS5**\n- 14.00 to 14.42 no longer need their own kstuff loaded first\n- Loading a plugin no longer crashes the console on 14.xx\n- Turning on cheats and patches no longer freezes games\n- PS4 games with a 4K or 1440p patch can output it on every firmware\n- 120Hz for PS5 games, and extra memory in more PS4 games\n- Toolbox pages update while they are open\n\n**PS4**\n- Homebrew and fake packages no longer crash from leftover memory\n- Fixed a freeze when switching games and home screen crashes while loading\n- Toolbox switches no longer turn themselves back off\n- Packages can be installed over one you already have\n\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/release/CHANGELOG.md) for the full list of changes.\n"
     },
     {
       "id": "onionhen-onionhen",
